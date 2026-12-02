@@ -1,0 +1,111 @@
+{
+  "indexName": "search_autocomplete",
+  "description": "MongoDB Atlas Search autocomplete index definitions for My Peptide Guide across peptides (name, aliases), glossaryTerms (term, aka), and posts (title). Applied automatically to local mongodb-atlas-local via scripts/setup-search-index.ts and ready to create in Atlas UI for peptide-dev / peptide-prod.",
+  "indexes": [
+    {
+      "collection": "peptides",
+      "name": "search_autocomplete",
+      "type": "search",
+      "definition": {
+        "mappings": {
+          "dynamic": false,
+          "fields": {
+            "name": [
+              {
+                "type": "autocomplete",
+                "tokenization": "edgeGram",
+                "minGrams": 2,
+                "maxGrams": 15,
+                "foldDiacritics": true
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "aliases": [
+              {
+                "type": "autocomplete",
+                "tokenization": "edgeGram",
+                "minGrams": 2,
+                "maxGrams": 15,
+                "foldDiacritics": true
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "status": {
+              "type": "token"
+            }
+          }
+        }
+      }
+    },
+    {
+      "collection": "glossaryTerms",
+      "name": "search_autocomplete",
+      "type": "search",
+      "definition": {
+        "mappings": {
+          "dynamic": false,
+          "fields": {
+            "term": [
+              {
+                "type": "autocomplete",
+                "tokenization": "edgeGram",
+                "minGrams": 2,
+                "maxGrams": 15,
+                "foldDiacritics": true
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "aka": [
+              {
+                "type": "autocomplete",
+                "tokenization": "edgeGram",
+                "minGrams": 2,
+                "maxGrams": 15,
+                "foldDiacritics": true
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "status": {
+              "type": "token"
+            }
+          }
+        }
+      }
+    },
+    {
+      "collection": "posts",
+      "name": "search_autocomplete",
+      "type": "search",
+      "definition": {
+        "mappings": {
+          "dynamic": false,
+          "fields": {
+            "title": [
+              {
+                "type": "autocomplete",
+                "tokenization": "edgeGram",
+                "minGrams": 2,
+                "maxGrams": 15,
+                "foldDiacritics": true
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "status": {
+              "type": "token"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

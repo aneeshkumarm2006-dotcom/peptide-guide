@@ -1,0 +1,15 @@
+{
+  "title": "A randomized, placebo-controlled, single and multiple dose study of intravenous thymosin beta4 in healthy volunteers",
+  "slug": "ruff-2010-thymosin-beta-4",
+  "shortName": "Ruff et al. (IV thymosin beta-4 Phase 1)",
+  "authors": "Ruff D, Crockford D, Girardi G, Zhang Y.",
+  "journal": "Ann N Y Acad Sci",
+  "year": 2010,
+  "type": "RCT",
+  "sampleSize": "40",
+  "finding": "Ascending intravenous doses of full-length synthetic thymosin beta-4 (42 to 1,260 mg single and 14-day daily courses) showed dose-proportional kinetics and no dose-limiting toxicity; this trial tested full-length thymosin beta-4 rather than the LKKTETQ fragment sold as TB-500.",
+  "pmid": "20536472",
+  "doi": "10.1111/j.1749-6632.2010.05474.x",
+  "peptides": ["tb-500"],
+  "sample": true
+}

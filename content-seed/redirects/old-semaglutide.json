@@ -1,0 +1,7 @@
+{
+  "from": "/old-semaglutide",
+  "to": "/peptides/semaglutide",
+  "code": 301,
+  "note": "Sample redirect verifying cached proxy.ts redirect resolution in Stage 3.",
+  "sample": true
+}

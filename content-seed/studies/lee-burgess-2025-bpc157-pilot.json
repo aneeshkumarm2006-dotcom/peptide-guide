@@ -1,0 +1,15 @@
+{
+  "title": "Safety of Intravenous Infusion of BPC157 in Humans: A Pilot Study",
+  "slug": "lee-burgess-2025-bpc157-pilot",
+  "shortName": "Lee & Burgess (IV BPC-157 pilot)",
+  "authors": "Lee E, Burgess K.",
+  "journal": "Altern Ther Health Med",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "2",
+  "finding": "Two healthy adults received 10 mg (day 1) and 20 mg (day 2) of intravenous BPC-157 over 1 hour with no reported short-term adverse effects or biomarker shifts; the uncontrolled 2-person design cannot establish clinical safety or efficacy.",
+  "pmid": "40131143",
+  "doi": null,
+  "peptides": ["bpc-157"],
+  "sample": true
+}

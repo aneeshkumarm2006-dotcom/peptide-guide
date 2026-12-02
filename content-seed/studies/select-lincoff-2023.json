@@ -1,0 +1,15 @@
+{
+  "title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
+  "slug": "select-lincoff-2023",
+  "shortName": "SELECT (Lincoff et al.)",
+  "authors": "Lincoff AM, Brown-Frandsen K, Colhoun HM, Deanfield J, Emerson SS, et al. (SELECT Trial Investigators)",
+  "journal": "N Engl J Med",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "17,604",
+  "finding": "Over a mean 39.8-month follow-up in adults with preexisting cardiovascular disease and BMI >= 27 without diabetes, once-weekly semaglutide 2.4 mg lowered the composite of cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke (6.5% vs 8.0%; HR 0.80, 95% CI 0.72 to 0.90; P<0.001).",
+  "pmid": "37952131",
+  "doi": "10.1056/NEJMoa2307563",
+  "peptides": ["semaglutide"],
+  "sample": true
+}

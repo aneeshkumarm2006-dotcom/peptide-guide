@@ -1,0 +1,42 @@
+{
+  "peptide": "ipamorelin",
+  "slug": "ipamorelin",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved substance; ipamorelin acetate is listed in active Category 2 of the interim bulk drug substances compounding policies (added 29 Sep 2023) due to potential significant safety risks.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the 503A bulks list and not a component of an approved drug product.",
+  "compounding503B": "Placed in Category 2 (significant safety risks) on 29 Sep 2023; not eligible for interim enforcement discretion.",
+  "compoundingSummary": "Restricted under active Category 2 safety-risk policy (immunogenicity, impurity, and clinical safety concerns)",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited (S2, Growth Hormone Releasing Peptides)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA lists ipamorelin acetate under active 503B Category 2 (added 29 Sep 2023) on the compounding safety-risks page.",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-02",
+  "changeLog": [
+    {
+      "date": "2026-04-22",
+      "field": "checkedDate",
+      "from": "2023-09-29 listing",
+      "to": "Remains in active 503B Category 2 safety-risks table",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Confirmed ipamorelin acetate remains listed under active Category 2 on the updated compounding safety-risks page."
+    },
+    {
+      "date": "2023-09-29",
+      "field": "compounding503B",
+      "from": "Nominated bulk substance",
+      "to": "Added to 503B Category 2 (potential significant safety risks)",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Flagged for immunogenicity risk, unnatural amino acid characterisation complexity, and serious adverse events reported in intravenous motility research."
+    }
+  ],
+  "status": "published",
+  "sample": true
+}

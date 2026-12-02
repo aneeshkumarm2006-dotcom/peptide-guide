@@ -1,0 +1,15 @@
+{
+  "title": "Once-Weekly Semaglutide in Adults with Overweight or Obesity",
+  "slug": "step-1-wilding-2021",
+  "shortName": "STEP 1 (Wilding et al.)",
+  "authors": "Wilding JPH, Batterham RL, Calanna S, Davies M, Van Gaal LF, et al. (STEP 1 Study Group)",
+  "journal": "N Engl J Med",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "1,961",
+  "finding": "Once-weekly subcutaneous semaglutide 2.4 mg plus lifestyle intervention produced a mean body-weight change of -14.9% at 68 weeks versus -2.4% with placebo (treatment difference -12.4 percentage points; 95% CI, -13.4 to -11.5; P<0.001). Gastrointestinal events led to discontinuation in 4.5% versus 0.8%.",
+  "pmid": "33567185",
+  "doi": "10.1056/NEJMoa2032183",
+  "peptides": ["semaglutide"],
+  "sample": true
+}

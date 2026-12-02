@@ -1,0 +1,115 @@
+{
+  "generatedAt": "2026-12-02T20:16:01.499Z",
+  "source": "mongodb",
+  "documents": [
+    {
+      "type": "peptide",
+      "slug": "bpc-157",
+      "title": "BPC-157",
+      "aliases": [
+        "Body Protection Compound-157",
+        "Pentadecapeptide BPC 157",
+        "Bepecin"
+      ],
+      "subtitle": "Unapproved synthetic 15-amino-acid peptide studied mainly in animal models; lacks large human safety trials and is flagged for compounding safety concerns.",
+      "href": "/peptides/bpc-157",
+      "category": "Healing & recovery",
+      "evidenceGrade": "D",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "ipamorelin",
+      "title": "Ipamorelin",
+      "aliases": [
+        "Ipamorelin acetate",
+        "NNC 26-0161"
+      ],
+      "subtitle": "Unapproved synthetic pentapeptide growth hormone secretagogue placed in compounding Category 2 over immunogenicity, impurity, and serious adverse event concerns.",
+      "href": "/peptides/ipamorelin",
+      "category": "Growth hormone",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "mk-677",
+      "title": "MK-677",
+      "aliases": [
+        "Ibutamoren",
+        "Ibutamoren mesylate",
+        "L-163,191"
+      ],
+      "subtitle": "Oral small-molecule ghrelin mimetic (not a peptide) that stimulates growth hormone release; unapproved and placed in compounding Category 2 over congestive heart failure safety risks.",
+      "href": "/peptides/mk-677",
+      "category": "Growth hormone",
+      "evidenceGrade": "B",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "semaglutide",
+      "title": "Semaglutide",
+      "aliases": [
+        "GLP-1 receptor agonist",
+        "Ozempic",
+        "Wegovy",
+        "Rybelsus"
+      ],
+      "subtitle": "Prescription GLP-1 receptor agonist with Grade A human trial evidence for type 2 diabetes, chronic weight management, and cardiovascular risk reduction.",
+      "href": "/peptides/semaglutide",
+      "category": "GLP-1 & metabolic",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
+    },
+    {
+      "type": "peptide",
+      "slug": "sermorelin",
+      "title": "Sermorelin",
+      "aliases": [
+        "Sermorelin acetate",
+        "GHRH (1-29)",
+        "Geref"
+      ],
+      "subtitle": "Growth hormone-releasing hormone analogue formerly approved under the discontinued brand Geref and eligible for patient-specific prescription compounding.",
+      "href": "/peptides/sermorelin",
+      "category": "Growth hormone",
+      "evidenceGrade": "B",
+      "legalStatus": "compoundable"
+    },
+    {
+      "type": "peptide",
+      "slug": "tb-500",
+      "title": "TB-500",
+      "aliases": [
+        "Thymosin beta-4 fragment (LKKTETQ)",
+        "Tbeta4 active fragment"
+      ],
+      "subtitle": "Unapproved synthetic fragment of thymosin beta-4 sold for research; lacks controlled human exposure data for the LKKTETQ fragment and is flagged for compounding safety risks.",
+      "href": "/peptides/tb-500",
+      "category": "Healing & recovery",
+      "evidenceGrade": "D",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "glossary",
+      "slug": "reconstitution",
+      "title": "Reconstitution",
+      "aliases": [
+        "reconstituting",
+        "mixing lyophilized peptides"
+      ],
+      "subtitle": "Reconstitution is the process of dissolving a dry, freeze-dried (lyophilized) peptide powder in a measured volume of liquid diluent to produce a solution of known concentration.",
+      "href": "/glossary/reconstitution"
+    },
+    {
+      "type": "post",
+      "slug": "how-to-reconstitute-peptides",
+      "title": "How peptide reconstitution maths works",
+      "aliases": [],
+      "subtitle": "A clear, step-by-step walkthrough of concentration arithmetic — converting vial milligrams, diluent millilitres, and syringe units without guesswork.",
+      "href": "/guides/how-to-reconstitute-peptides",
+      "postType": "guide"
+    }
+  ]
+}

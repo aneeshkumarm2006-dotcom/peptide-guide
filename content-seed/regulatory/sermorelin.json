@@ -1,0 +1,42 @@
+{
+  "peptide": "sermorelin",
+  "slug": "sermorelin",
+  "legalStatus": "compoundable",
+  "fdaStatus": "Formerly approved as Geref (NDA 020443, approved 26 Sep 1997); commercial product discontinued, with a published determination that it was not withdrawn for safety or effectiveness reasons.",
+  "approvedBrands": ["Geref (discontinued)"],
+  "compounding503A": "Eligible for patient-specific prescription compounding as a component of a previously approved drug not withdrawn for safety or effectiveness reasons.",
+  "compounding503B": "Outsourcing facility compounding is restricted unless listed on the 503B bulks list or addressing an active shortage.",
+  "compoundingSummary": "Eligible for patient-specific prescription compounding (formerly approved product not withdrawn for safety)",
+  "rxRequired": true,
+  "wadaStatus": "Prohibited (S2, growth hormone-releasing factors)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "Drugs@FDA NDA 020443 lists Geref (sermorelin acetate) as discontinued with a Federal Register determination that it was not withdrawn for safety or effectiveness reasons.",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020443"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020443",
+  "sourceTitle": "Drugs@FDA: Geref (sermorelin acetate, NDA 020443)",
+  "checkedDate": "2026-12-02",
+  "changeLog": [
+    {
+      "date": "2026-12-02",
+      "field": "checkedDate",
+      "from": "Unverified",
+      "to": "Verified discontinued approval not withdrawn for safety or effectiveness (NDA 020443)",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020443",
+      "summary": "Confirmed Geref NDA 020443 discontinuation determination and section 503A compounding pathway."
+    },
+    {
+      "date": "2026-12-02",
+      "field": "compounding503A",
+      "from": "Unverified",
+      "to": "Confirmed section 503A statutory compounding criteria",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act",
+      "summary": "Verified section 503A bulk-substance eligibility framework."
+    }
+  ],
+  "status": "published",
+  "sample": true
+}
