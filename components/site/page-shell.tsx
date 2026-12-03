@@ -23,6 +23,8 @@ export interface PageShellProps {
   lastUpdated?: string;
   toc?: readonly TocItem[];
   currentPath?: string;
+  /** Full-width block between the header and the main column (e.g. a peptide browser above a TOC layout). */
+  beforeContent?: ReactNode;
   /** When true, hides outer shell chrome in @media print so a calculator print-card prints alone on one page. */
   printCardMode?: boolean;
   children: ReactNode;
@@ -43,6 +45,7 @@ export function PageShell({
   toc,
   currentPath,
   printCardMode = false,
+  beforeContent,
   children,
   className,
 }: PageShellProps) {
@@ -86,6 +89,12 @@ export function PageShell({
           </div>
         ) : null}
 
+        {beforeContent ? (
+          <div className={cn("mt-8 min-w-0", printChromeClass)}>
+            {beforeContent}
+          </div>
+        ) : null}
+
         {hasToc && toc ? (
           <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_248px] lg:gap-10">
             <aside
@@ -102,11 +111,26 @@ export function PageShell({
           <div className="mt-8 min-w-0 space-y-12">{children}</div>
         )}
 
+        <PageDisclaimer reportHref={reportHref} className={printChromeClass} />
+      </div>
+    </article>
+  );
+}
+
+/** The "educational reference only" note and report link shown at the foot of every page. */
+export function PageDisclaimer({
+  reportHref,
+  className,
+}: {
+  reportHref: string;
+  className?: string;
+}) {
+  return (
         <aside
           aria-label="Page disclaimer"
           className={cn(
             "mt-14 rounded-2xl border border-border bg-card px-5 py-4 text-[13.5px] leading-[1.55] text-eyebrow",
-            printChromeClass,
+            className,
           )}
         >
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
@@ -132,7 +156,5 @@ export function PageShell({
             </Link>
           </div>
         </aside>
-      </div>
-    </article>
   );
 }

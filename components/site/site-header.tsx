@@ -13,7 +13,7 @@ export const LAST_PUBLIC_PATH_STORAGE_KEY = "mpg:last-public-path" as const;
 
 export const PRIMARY_NAV_ITEMS: readonly NavItem[] = [
   { label: "Peptides", href: "/peptides" },
-  { label: "Goals", href: "/goals" },
+  { label: "Categories", href: "/categories" },
   { label: "Compare", href: "/compare" },
   { label: "Tools", href: "/tools" },
   { label: "Guides", href: "/guides" },

@@ -72,6 +72,34 @@ export async function getGoalBySlug(
   return serializeGoalDetail(doc);
 }
 
+/** A published goal hub with the ids of the peptides it lists. */
+export interface GoalMembershipDTO extends GoalRefDTO {
+  peptideIds: string[];
+}
+
+/**
+ * Published goal hubs in display order, each with its listed peptide ids.
+ * Drives the category filter and card chips on the peptide browser.
+ */
+export async function getGoalMemberships(): Promise<GoalMembershipDTO[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CACHE_TAGS.goals, CACHE_TAGS.peptides);
+
+  await connectToDatabase();
+  const docs = await GoalModel.find({ status: "published" })
+    .select({ name: 1, slug: 1, peptides: 1 })
+    .sort({ displayOrder: 1, name: 1 })
+    .lean();
+
+  return docs.map((doc) => ({
+    id: doc._id.toHexString(),
+    name: doc.name,
+    slug: doc.slug,
+    peptideIds: (doc.peptides ?? []).map((id) => String(id)),
+  }));
+}
+
 /**
  * Returns published goal hubs containing any of the given peptide IDs,
  * driving data-backed related links from guides, news, and comparisons.

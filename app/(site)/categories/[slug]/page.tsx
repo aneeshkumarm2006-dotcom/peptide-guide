@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Calculator, ShieldCheck } from "lucide-react";
+import { CatalogBrowser } from "@/components/site/catalog-browser";
 import { FaqAccordion } from "@/components/site/faq-accordion";
 import {
   GoalPeptidesTable,
@@ -13,6 +14,7 @@ import { serializeReconstitutionState, toQueryString } from "@/lib/calc";
 import {
   formatDisplayDate,
   getAutoLinkCatalog,
+  getCatalogData,
   getComparisonsForPeptides,
   getGoalBySlug,
   getPostsForPeptides,
@@ -53,23 +55,24 @@ export async function generateMetadata({
   const { slug } = await params;
   const goal = await getGoalBySlug(slug);
   if (!goal) {
-    return { title: "Goal hub not found" };
+    return { title: "Category not found" };
   }
 
   return {
     title: `Peptides for ${goal.name}`,
     description: goal.metaDescription?.trim() || goal.intro,
     alternates: {
-      canonical: absoluteUrl(`/goals/${goal.slug}`),
+      canonical: absoluteUrl(`/categories/${goal.slug}`),
     },
   };
 }
 
 export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
   const { slug } = await params;
-  const [goal, autoLinks] = await Promise.all([
+  const [goal, autoLinks, catalog] = await Promise.all([
     getGoalBySlug(slug),
     getAutoLinkCatalog(),
+    getCatalogData(),
   ]);
 
   if (!goal) {
@@ -79,6 +82,8 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
   // Enforce approved-medicines-first ordering explicitly in addition to serializer ordering.
   const orderedPeptides = orderGoalPeptides(goal.peptides);
   const peptideIds = orderedPeptides.map((p) => p.id);
+  const goalIdSet = new Set(peptideIds);
+  const catalogItems = catalog.items.filter((item) => goalIdSet.has(item.id));
 
   const [relatedComparisons, relatedPosts] = await Promise.all([
     getComparisonsForPeptides(peptideIds),
@@ -124,10 +129,10 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
     <PageShell
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: "Goals", href: "/goals" },
+        { label: "Categories", href: "/categories" },
         { label: goal.name },
       ]}
-      eyebrow="Goal hub"
+      eyebrow="Category"
       title={`Peptides for ${goal.name}`}
       subtitle={goal.intro}
       headerMeta={
@@ -167,7 +172,16 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
       lastReviewed={formatDisplayDate(goal.lastReviewed) ?? undefined}
       lastUpdated={formatDisplayDate(goal.updatedAt) ?? undefined}
       toc={toc}
-      currentPath={`/goals/${goal.slug}`}
+      currentPath={`/categories/${goal.slug}`}
+      beforeContent={
+        catalogItems.length > 0 ? (
+          <CatalogBrowser
+            items={catalogItems}
+            currentCategory={goal.slug}
+            label={`Peptides for ${goal.name.toLowerCase()}`}
+          />
+        ) : undefined
+      }
     >
       {/* 1. Compared table (approved medicines strictly first) */}
       {tableRows.length > 0 ? (
@@ -178,12 +192,12 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
         >
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="eyebrow">Approved medicines first</p>
+              <p className="eyebrow">At a glance</p>
               <h2
                 id="compared-compounds-heading"
                 className="heading-section mt-2"
               >
-                Compounds studied for {goal.name.toLowerCase()}
+                Side by side, approved medicines first
               </h2>
             </div>
             <Link
@@ -301,12 +315,12 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
 
         {goal.relatedGoals.length > 0 ? (
           <div className="space-y-3">
-            <h3 className="heading-sub">Related goal hubs</h3>
+            <h3 className="heading-sub">Related categories</h3>
             <div className="flex flex-wrap gap-2.5">
               {goal.relatedGoals.map((related) => (
                 <Link
                   key={related.id}
-                  href={`/goals/${related.slug}`}
+                  href={`/categories/${related.slug}`}
                   className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-4 py-2 text-[14.5px] font-medium text-ink transition-colors hover:border-primary/40 hover:bg-secondary hover:text-primary"
                 >
                   <span>{related.name}</span>

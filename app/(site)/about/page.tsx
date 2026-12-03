@@ -48,7 +48,7 @@ export default async function AboutPage() {
           </div>
           <div className="card-surface p-4">
             <p className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-eyebrow">
-              Goal hubs
+              Categories
             </p>
             <p className="mt-2 font-mono text-[28px] font-medium leading-none text-ink tabular-nums">
               {stats.totalGoals}

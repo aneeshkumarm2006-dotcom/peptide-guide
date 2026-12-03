@@ -39,7 +39,7 @@ export function getPublicPathsForEntity(target: PublicPathTarget): string[] {
     case "blends":
       return [normalizeRoutePath(`/peptides/blends/${cleanSlug}`)];
     case "goals":
-      return [normalizeRoutePath(`/goals/${cleanSlug}`)];
+      return [normalizeRoutePath(`/categories/${cleanSlug}`)];
     case "comparisons":
       return [normalizeRoutePath(`/compare/${cleanSlug}`)];
     case "glossary":

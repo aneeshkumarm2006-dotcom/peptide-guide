@@ -54,7 +54,7 @@ test.describe("Home page (D10)", () => {
     // Goal tiles show computed counts from DB
     for (const goal of db.goals) {
       const n = goal.publishedPeptides.length;
-      const tile = page.locator(`a[href="/goals/${goal.slug}"]`).first();
+      const tile = page.locator(`a[href="/categories/${goal.slug}"]`).first();
       await expect(tile).toContainText(
         `${n} ${n === 1 ? "peptide" : "peptides"}`,
       );

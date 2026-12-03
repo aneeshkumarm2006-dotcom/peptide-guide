@@ -20,10 +20,10 @@ const P0_TEMPLATE_ROUTES: readonly P0TemplateRoute[] = [
     path: "/peptides/semaglutide",
     expectedH1: /Semaglutide/i,
   },
-  { template: "Goal index", path: "/goals", expectedH1: /^Peptide goals$/i },
+  { template: "Category index", path: "/categories", expectedH1: /^Peptide categories$/i },
   {
     template: "Goal hub",
-    path: "/goals/weight-loss",
+    path: "/categories/weight-loss",
     expectedH1: /^Peptides for Weight loss$/i,
   },
   {

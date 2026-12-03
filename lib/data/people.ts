@@ -113,10 +113,10 @@ export async function getPersonContributions(
     })),
     ...goals.map((doc) => ({
       kind: "goal" as const,
-      kindLabel: "Goal hub",
+      kindLabel: "Category",
       title: `Peptides for ${doc.name}`,
       slug: doc.slug,
-      href: `/goals/${doc.slug}`,
+      href: `/categories/${doc.slug}`,
       date: toIsoString(field === "reviewer" ? doc.lastReviewed : doc.updatedAt),
     })),
     ...comparisons.map((doc) => ({

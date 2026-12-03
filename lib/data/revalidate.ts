@@ -74,8 +74,8 @@ export function revalidateGoal(
     options,
   );
   revalidatePath("/");
-  revalidatePath("/goals");
-  revalidatePath(`/goals/${slug}`);
+  revalidatePath("/categories");
+  revalidatePath(`/categories/${slug}`);
 }
 
 export function revalidateComparison(

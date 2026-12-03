@@ -152,9 +152,9 @@ export default async function CompareIndexPage() {
           </p>
         </div>
         <div className="flex flex-wrap gap-2.5 shrink-0">
-          <Link href="/goals" className="btn btn-light btn-sm">
+          <Link href="/categories" className="btn btn-light btn-sm">
             <Compass className="h-4 w-4" aria-hidden="true" />
-            Browse by goal
+            Browse by category
           </Link>
           <Link
             href="/tools/reconstitution-calculator"

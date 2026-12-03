@@ -19,7 +19,7 @@ const VIEWPORTS = [
 const FIXED_TEMPLATES = [
   "/",
   "/peptides",
-  "/goals",
+  "/categories",
   "/compare",
   "/glossary",
   "/guides",
@@ -47,7 +47,7 @@ const FIXED_TEMPLATES = [
 
 const DETAIL_TEMPLATES = [
   { index: "/peptides", prefix: "/peptides/" },
-  { index: "/goals", prefix: "/goals/" },
+  { index: "/categories", prefix: "/categories/" },
   { index: "/compare", prefix: "/compare/" },
   { index: "/glossary", prefix: "/glossary/" },
   { index: "/guides", prefix: "/guides/" },

@@ -60,7 +60,7 @@ export async function generateMetadata({
     title: `Alternatives to ${page.peptide.name}`,
     description:
       page.metaDescription?.trim() ||
-      `Other compounds listed under the same goals as ${page.peptide.name}, with approved medicines first and the evidence grade for each.`,
+      `Other compounds listed in the same categories as ${page.peptide.name}, with approved medicines first and the evidence grade for each.`,
     alternates: {
       canonical: absoluteUrl(alternativesHref(page.peptide.slug)),
     },
@@ -85,7 +85,7 @@ export default async function AlternativesPage({ params }: AlternativesPageProps
 
   const toc: TocItem[] = [
     ...extractMarkdownToc(page.body, 2),
-    { id: "same-goals", label: "Listed for the same goals" },
+    { id: "same-goals", label: "In the same categories" },
     ...(comparisons.length > 0
       ? [{ id: "comparisons", label: "Side-by-side comparisons" }]
       : []),
@@ -100,9 +100,9 @@ export default async function AlternativesPage({ params }: AlternativesPageProps
         { label: peptide.name, href: `/peptides/${peptide.slug}` },
         { label: "Alternatives" },
       ]}
-      eyebrow="Same goal, different compound"
+      eyebrow="Same category, different compound"
       title={`Alternatives to ${peptide.name}`}
-      subtitle={`Other compounds listed under the same goals as ${peptide.name}, approved medicines first. This compares evidence. It is not advice to switch.`}
+      subtitle={`Other compounds listed in the same categories as ${peptide.name}, approved medicines first. This compares evidence. It is not advice to switch.`}
       headerMeta={
         <div className="flex flex-wrap items-center gap-2">
           <EvidenceGradeBadge grade={peptide.evidenceGrade} showLabel />
@@ -133,14 +133,14 @@ export default async function AlternativesPage({ params }: AlternativesPageProps
         className="scroll-mt-24 space-y-4"
       >
         <div>
-          <p className="eyebrow">From the goal hubs</p>
+          <p className="eyebrow">From the categories</p>
           <h2 id="same-goals-heading" className="heading-section mt-2">
-            Listed for the same goals
+            In the same categories
           </h2>
           <p className="sub prose-measure mt-2">
-            These compounds share at least one goal hub with {peptide.name}.
-            Approved medicines come first, then the ones with the most goals in
-            common. Sharing a goal does not make two compounds interchangeable.
+            These compounds share at least one category with {peptide.name}.
+            Approved medicines come first, then the ones with the most categories in
+            common. Sharing a category does not make two compounds interchangeable.
           </p>
         </div>
 
@@ -153,7 +153,7 @@ export default async function AlternativesPage({ params }: AlternativesPageProps
             className="w-full border-collapse text-left text-[14.5px] leading-[1.5]"
           >
             <caption className="sr-only">
-              Compounds that share a goal with {peptide.name}
+              Compounds that share a category with {peptide.name}
             </caption>
             <thead className="border-b border-border bg-paper-2 font-mono text-[11.5px] uppercase tracking-[0.08em] text-eyebrow">
               <tr>
@@ -167,7 +167,7 @@ export default async function AlternativesPage({ params }: AlternativesPageProps
                   Evidence
                 </th>
                 <th scope="col" className="px-4 py-3 font-medium">
-                  Shared goals
+                  Shared categories
                 </th>
               </tr>
             </thead>
@@ -197,7 +197,7 @@ export default async function AlternativesPage({ params }: AlternativesPageProps
                       {candidate.sharedGoals.map((goal) => (
                         <li key={goal.slug}>
                           <Link
-                            href={`/goals/${goal.slug}`}
+                            href={`/categories/${goal.slug}`}
                             prefetch={false}
                             className="text-[13.5px] font-medium text-primary hover:text-primary-hover hover:underline underline-offset-3"
                           >

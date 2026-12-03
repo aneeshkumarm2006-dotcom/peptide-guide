@@ -20,9 +20,9 @@ const POPULAR_DESTINATIONS = [
     Icon: FlaskConical,
   },
   {
-    title: "Browse by goal",
-    description: "Compare compounds by goal, approved medicines listed first.",
-    href: "/goals",
+    title: "Browse by category",
+    description: "Peptides grouped by category, approved medicines listed first.",
+    href: "/categories",
     Icon: Target,
   },
   {

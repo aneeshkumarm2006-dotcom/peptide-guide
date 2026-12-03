@@ -49,7 +49,7 @@ Quality is a separate problem. Official medicines-control laboratories have foun
 
 ## Which one fits which goal
 
-For anxiety, Selank's studies are the only ones that address the question, but they are small and uncontrolled, and standard treatments have far better data. For focus, mood or stroke recovery, Semax is the one with human papers, and none of them is strong enough to rely on. The [focus and mood](/goals/focus-and-mood) page has the wider picture.
+For anxiety, Selank's studies are the only ones that address the question, but they are small and uncontrolled, and standard treatments have far better data. For focus, mood or stroke recovery, Semax is the one with human papers, and none of them is strong enough to rely on. The [focus and mood](/categories/focus-and-mood) page has the wider picture.
 
 ## Legal status and sport
 

@@ -261,7 +261,7 @@ export async function listAdminCollection(
         (doc) => ({
           id: doc._id.toHexString(),
           title: doc.name,
-          subtitle: `/goals/${doc.slug}`,
+          subtitle: `/categories/${doc.slug}`,
           status: doc.status,
           meta: `${doc.peptides.length} peptides · order #${doc.displayOrder}`,
           reviewedAt: toDateOnlyString(doc.lastReviewed),

@@ -10,8 +10,8 @@ const FOOTER_COLUMNS = [
   {
     heading: "Reference",
     links: [
-      { label: "Peptide index", href: "/peptides" },
-      { label: "Browse by goal", href: "/goals" },
+      { label: "All peptides", href: "/peptides" },
+      { label: "Categories", href: "/categories" },
       { label: "Comparisons", href: "/compare" },
       { label: "Glossary", href: "/glossary" },
     ],

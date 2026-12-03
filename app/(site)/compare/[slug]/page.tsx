@@ -345,7 +345,7 @@ export default async function ComparisonDetailPage({
         <div>
           <p className="eyebrow">Continue reading</p>
           <h2 id="compare-related-heading" className="heading-section mt-2">
-            Full profiles, goals &amp; tools
+            Full profiles, categories &amp; tools
           </h2>
         </div>
 
@@ -426,12 +426,12 @@ export default async function ComparisonDetailPage({
         ) : null}
 
         <div className="space-y-3">
-          <h3 className="heading-sub">Goal hubs &amp; tools</h3>
+          <h3 className="heading-sub">Categories &amp; tools</h3>
           <div className="flex flex-wrap gap-2.5">
             {sharedGoals.map((goal) => (
               <Link
                 key={goal.id}
-                href={`/goals/${goal.slug}`}
+                href={`/categories/${goal.slug}`}
                 className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-4 py-2 text-[14px] font-medium text-ink transition-colors hover:border-primary/40 hover:bg-secondary hover:text-primary"
               >
                 <span>Peptides for {goal.name}</span>

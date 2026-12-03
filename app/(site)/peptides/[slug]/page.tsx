@@ -1346,12 +1346,12 @@ export default async function PeptideProfilePage({
 
           {peptide.goals.length > 0 ? (
             <div className="space-y-3">
-              <h3 className="heading-sub">Goal hubs</h3>
+              <h3 className="heading-sub">Categories</h3>
               <div className="flex flex-wrap gap-2.5">
                 {peptide.goals.map((goal) => (
                   <Link
                     key={goal.id}
-                    href={`/goals/${goal.slug}`}
+                    href={`/categories/${goal.slug}`}
                     className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-4 py-2 text-[14.5px] font-medium text-ink transition-colors hover:border-primary/40 hover:bg-secondary hover:text-primary"
                   >
                     <span>{goal.name}</span>

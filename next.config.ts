@@ -18,6 +18,17 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Category pages lived at /goals until 3 Dec 2026. Keep old links working.
+  async redirects() {
+    return [
+      { source: "/goals", destination: "/categories", permanent: true },
+      {
+        source: "/goals/:slug",
+        destination: "/categories/:slug",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       // Every route: HSTS, nosniff, referrer and permissions policies, framing.

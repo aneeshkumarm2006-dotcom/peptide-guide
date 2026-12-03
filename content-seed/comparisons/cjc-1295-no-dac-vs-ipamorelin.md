@@ -53,4 +53,4 @@ More growth hormone is not automatically better. A review that set the clinical 
 
 Both are unapproved. Compounding regulators have placed each on safety-risk notices, and both are prohibited at all times for tested athletes. Laboratories can detect ipamorelin in urine through the parent peptide and an ipamorelin(1-4) metabolite that outlasts it,[^pmid-25869809] and a validated urine method also covers the GHRH analogues including both forms of CJC-1295.[^pmid-34665524] Our [legal status tool](/tools/legal-status) shows where each one stands.
 
-Neither has evidence for the uses they are marketed for, such as body composition, sleep or recovery. The [growth hormone support](/goals/growth-hormone-support) page has the wider context. Any vial sold as a "research" version has not been checked for identity, sterility or dose.
+Neither has evidence for the uses they are marketed for, such as body composition, sleep or recovery. The [growth hormone support](/categories/growth-hormone-support) page has the wider context. Any vial sold as a "research" version has not been checked for identity, sterility or dose.

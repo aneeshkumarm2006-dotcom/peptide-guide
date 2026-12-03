@@ -17,13 +17,15 @@ import {
   LegalStatusBadge,
   type LegalStatus,
 } from "@/components/site/legal-status-badge";
-import { PeptideCard } from "@/components/site/peptide-card";
+import { CatalogCard } from "@/components/site/catalog-card";
+import { CategoryCard } from "@/components/site/category-card";
 import { SearchCombobox } from "@/components/site/search-combobox";
 import { SiteImage } from "@/components/site/site-image";
 import { SourceMarquee } from "@/components/site/source-marquee";
 import {
   formatDisplayDate,
   formatUpdatedLabel,
+  getCatalogData,
   getPopularPeptides,
   getPublishedComparisons,
   getPublishedGoals,
@@ -31,6 +33,7 @@ import {
   getPublishedPosts,
   getSiteStats,
 } from "@/lib/data/index";
+import { sortCatalog } from "@/lib/peptides/catalog";
 import { LEGAL_STATUSES } from "@/lib/schemas/index";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -113,6 +116,7 @@ export default async function HomePage() {
     latestGuides,
     latestNews,
     stats,
+    catalog,
   ] = await Promise.all([
     getPopularPeptides(8),
     getPublishedGoals(),
@@ -121,9 +125,20 @@ export default async function HomePage() {
     getPublishedPosts("guide", 3),
     getPublishedPosts("news", 3),
     getSiteStats(),
+    getCatalogData(),
   ]);
 
   const visibleGoals = goals.slice(0, 11);
+  const catalogById = new Map(catalog.items.map((item) => [item.id, item]));
+  const popularItems = popularPeptides.flatMap((peptide) => {
+    const item = catalogById.get(peptide.id);
+    return item ? [item] : [];
+  });
+  const approvedFirst = sortCatalog(catalog.items, "approved-first");
+  const goalMembers = (slug: string) =>
+    approvedFirst
+      .filter((item) => item.categories.some((c) => c.slug === slug))
+      .map((item) => ({ name: item.name, legalStatus: item.legalStatus }));
   const trackerUpdatedLabel = formatUpdatedLabel(
     stats.latestRegulatoryCheckedDate ?? stats.latestUpdatedAt,
   );
@@ -133,7 +148,7 @@ export default async function HomePage() {
   );
 
   const popularGridCols =
-    popularPeptides.length <= 6 && popularPeptides.length % 3 === 0
+    popularItems.length <= 6 && popularItems.length % 3 === 0
       ? "sm:grid-cols-2 lg:grid-cols-3"
       : "sm:grid-cols-2 lg:grid-cols-4";
 
@@ -216,7 +231,7 @@ export default async function HomePage() {
       </section>
 
       {/* 2. POPULAR PEPTIDES (up to 8; renders only what exists in DB) */}
-      {popularPeptides.length > 0 ? (
+      {popularItems.length > 0 ? (
         <section
           aria-labelledby="popular-peptides-heading"
           className="sec-tight"
@@ -238,7 +253,7 @@ export default async function HomePage() {
               </div>
               <Link href="/peptides" className="btn btn-light btn-sm shrink-0">
                 Browse all {stats.totalPeptides}{" "}
-                {stats.totalPeptides === 1 ? "compound" : "compounds"}
+                {stats.totalPeptides === 1 ? "peptide" : "peptides"}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
@@ -249,124 +264,51 @@ export default async function HomePage() {
                 popularGridCols,
               )}
             >
-              {popularPeptides.map((peptide) => (
-                <PeptideCard
-                  key={peptide.id}
-                  name={peptide.name}
-                  slug={peptide.slug}
-                  category={peptide.category}
-                  summary={peptide.summary}
-                  legalStatus={peptide.legalStatus}
-                  evidenceGrade={peptide.evidenceGrade}
-                  isPeptide={peptide.isPeptide}
-                  route={peptide.routes[0]}
-                  halfLife={peptide.halfLife}
-                />
+              {popularItems.map((item) => (
+                <CatalogCard key={item.id} item={item} />
               ))}
             </div>
           </div>
         </section>
       ) : null}
 
-      {/* 3. BROWSE BY GOAL (up to 11, computed peptide counts from DB) */}
+      {/* 3. BROWSE BY CATEGORY (goal hubs, counts computed from DB) */}
       {visibleGoals.length > 0 ? (
         <section aria-labelledby="goals-heading" className="sec-tight">
           <div className="wrap">
             <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
               <div>
-                <p className="eyebrow">Browse by goal</p>
+                <p className="eyebrow">Browse by category</p>
                 <h2 id="goals-heading" className="heading-section mt-2.5">
-                  Start with the goal you are checking
+                  Start with what you are reading about
                 </h2>
                 <p className="sub mt-2.5 max-w-[54ch]">
-                  Each goal hub compares relevant compounds with approved
-                  medicines listed first and research compounds separated
-                  clearly.
+                  Each category lists the relevant compounds with approved
+                  medicines first and research compounds marked clearly.
                 </p>
               </div>
               <Link
-                href="/goals"
+                href="/categories"
                 prefetch={false}
                 className="btn btn-light btn-sm shrink-0"
               >
-                All goals
+                All categories
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
 
-            {visibleGoals.length === 1 ? (
-              <div className="mt-7">
-                {visibleGoals.map((goal) => {
-                  const count =
-                    stats.peptideCountsByGoal[goal.slug] ?? goal.peptideCount;
-                  return (
-                    <Link
-                      key={goal.id}
-                      href={`/goals/${goal.slug}`}
-                      prefetch={false}
-                      className="group card-interactive flex flex-col justify-between gap-5 p-6 sm:flex-row sm:items-center sm:p-7"
-                    >
-                      <div className="space-y-2 max-w-[64ch]">
-                        <div className="flex flex-wrap items-center gap-2.5">
-                          <h3 className="font-serif text-[25px] font-normal leading-[1.18] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
-                            {goal.name}
-                          </h3>
-                          <span className="inline-flex items-center rounded-full border border-border bg-paper-2 px-2.5 py-0.5 font-mono text-[12px] text-eyebrow tabular-nums">
-                            {count} {count === 1 ? "peptide" : "peptides"}
-                          </span>
-                        </div>
-                        <p className="text-[15px] leading-[1.58] text-body">
-                          {goal.intro}
-                        </p>
-                      </div>
-                      <span className="inline-flex shrink-0 items-center gap-1.5 text-[14.5px] font-medium text-primary">
-                        Open goal hub
-                        <ArrowRight
-                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                    </Link>
-                  );
-                })}
-              </div>
-            ) : (
-              <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {visibleGoals.map((goal) => {
-                  const count =
-                    stats.peptideCountsByGoal[goal.slug] ?? goal.peptideCount;
-                  return (
-                    <Link
-                      key={goal.id}
-                      href={`/goals/${goal.slug}`}
-                      prefetch={false}
-                      className="group card-interactive flex flex-col justify-between p-5 sm:p-6"
-                    >
-                      <div>
-                        <div className="flex items-start justify-between gap-3">
-                          <h3 className="font-serif text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
-                            {goal.name}
-                          </h3>
-                          <span className="shrink-0 rounded-full border border-border bg-paper-2 px-2.5 py-0.5 font-mono text-[12px] text-eyebrow tabular-nums">
-                            {count} {count === 1 ? "peptide" : "peptides"}
-                          </span>
-                        </div>
-                        <p className="mt-2.5 text-[14.5px] leading-[1.55] text-body">
-                          {goal.intro}
-                        </p>
-                      </div>
-                      <span className="mt-4 inline-flex items-center gap-1.5 border-t border-border-subtle pt-3 text-[13.5px] font-medium text-primary">
-                        Explore goal
-                        <ArrowRight
-                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                    </Link>
-                  );
-                })}
-              </div>
-            )}
+            <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
+              {visibleGoals.map((goal) => (
+                <CategoryCard
+                  key={goal.id}
+                  name={goal.name}
+                  slug={goal.slug}
+                  intro={goal.intro}
+                  peptides={goalMembers(goal.slug)}
+                  headingLevel="h3"
+                />
+              ))}
+            </div>
           </div>
         </section>
       ) : null}

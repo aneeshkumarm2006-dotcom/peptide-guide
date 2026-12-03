@@ -64,7 +64,7 @@ Evidence for the remaining longevity peptides is weaker still:
 - Exogenous MOTS-c improved glucose handling and late-life treadmill performance in mice[^pmid-25738459][^pmid-33473109], yet no clinical trial has given native MOTS-c to humans[^pmid-36761202], and incubation in human whole blood produces degradation fragments quickly[^pmid-30394592].
 - Human trials of GHK-Cu are sparse, and systemic longevity claims rest on cell-culture gene signatures and rodent models[^pmid-42797253].
 
-Peptide medicines with real outcome data on heart events and death are approved drugs such as semaglutide (covered in the [weight loss hub](/goals/weight-loss)). SELECT showed fewer major cardiovascular events in adults with heart disease and overweight[^pmid-37952131], and FLOW showed lower all-cause mortality in people with type 2 diabetes and kidney disease[^pmid-38785209]. Those are disease-treatment results, not anti-aging claims.
+Peptide medicines with real outcome data on heart events and death are approved drugs such as semaglutide (covered in the [weight loss hub](/categories/weight-loss)). SELECT showed fewer major cardiovascular events in adults with heart disease and overweight[^pmid-37952131], and FLOW showed lower all-cause mortality in people with type 2 diabetes and kidney disease[^pmid-38785209]. Those are disease-treatment results, not anti-aging claims.
 
 ## Lifestyle and standard-care context
 

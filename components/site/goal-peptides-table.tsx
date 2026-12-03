@@ -27,7 +27,7 @@ export interface GoalPeptidesTableProps {
 }
 
 /**
- * Compared table of compounds for a goal hub (`/goals/{slug}`).
+ * Compared table of compounds for a goal hub (`/categories/{slug}`).
  * Rows arrive ordered approved-medicines-first from the data layer; sorting is
  * disabled by default so that clinical evidence hierarchy is preserved.
  */

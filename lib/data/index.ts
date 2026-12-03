@@ -18,3 +18,4 @@ export * from "@/lib/data/corrections";
 export * from "@/lib/data/redirects";
 export * from "@/lib/data/stats";
 export * from "@/lib/data/autolink";
+export * from "@/lib/data/catalog";

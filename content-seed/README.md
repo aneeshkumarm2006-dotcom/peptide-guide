@@ -231,7 +231,7 @@ Rules the seed loader and `pnpm content:check` enforce on **published** peptides
 | `peptides` | slug[] | No (`[]`) | Ordered list (public reads enforce approved medicines first) |
 | `relatedGoals` | slug[] | No (`[]`) | Slugs in `goals/` |
 | `faqs` | FaqItem[] | No (`[]`) | |
-| `displayOrder` | integer ≥ 0 | No (`0`) | Sort position on `/goals` and Home |
+| `displayOrder` | integer ≥ 0 | No (`0`) | Sort position on `/categories` and Home |
 | `author`, `reviewer` | slug \| null | No (`null`) | |
 | `lastReviewed` | ISO date \| null | No (`null`) | |
 | `status` | `"draft"\|"published"` | No (`"draft"`) | |

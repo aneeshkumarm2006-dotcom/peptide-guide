@@ -12,21 +12,21 @@ interface RouteCheck {
 
 const S6B_ROUTES: readonly RouteCheck[] = [
   {
-    path: "/goals",
-    titlePattern: /Peptide Goals/i,
-    canonicalSuffix: /\/goals$/,
-    expectedH1: /^Peptide goals$/i,
+    path: "/categories",
+    titlePattern: /Peptide Categories/i,
+    canonicalSuffix: /\/categories$/,
+    expectedH1: /^Peptide categories$/i,
   },
   {
-    path: "/goals/weight-loss",
+    path: "/categories/weight-loss",
     titlePattern: /Peptides for Weight loss/i,
-    canonicalSuffix: /\/goals\/weight-loss$/,
+    canonicalSuffix: /\/categories\/weight-loss$/,
     expectedH1: /^Peptides for Weight loss$/i,
   },
   {
-    path: "/goals/growth-hormone-support",
+    path: "/categories/growth-hormone-support",
     titlePattern: /Peptides for Growth hormone support/i,
-    canonicalSuffix: /\/goals\/growth-hormone-support$/,
+    canonicalSuffix: /\/categories\/growth-hormone-support$/,
     expectedH1: /^Peptides for Growth hormone support$/i,
   },
   {
@@ -172,7 +172,7 @@ test.describe("Stage 6b public page templates", () => {
     const wlCount = weightLoss!.publishedPeptides.length;
     const ghCount = ghSupport!.publishedPeptides.length;
 
-    await page.goto("/goals");
+    await page.goto("/categories");
     await expect(page.getByTestId("goals-total-count")).toContainText(
       `${totalGoals} ${totalGoals === 1 ? "goal hub" : "goal hubs"}`,
     );
@@ -184,7 +184,7 @@ test.describe("Stage 6b public page templates", () => {
     ).toContainText(`${ghCount} ${ghCount === 1 ? "compound" : "compounds"}`);
 
     // Weight loss goal: approved compounds listed first, inline citations converted, related links present
-    await page.goto("/goals/weight-loss");
+    await page.goto("/categories/weight-loss");
     await expect(page.getByText("Medical review pending")).toBeVisible();
     await expect(page.getByTestId("goal-compound-count")).toContainText(
       `${wlCount} ${wlCount === 1 ? "compound" : "compounds"} compared`,
@@ -209,7 +209,7 @@ test.describe("Stage 6b public page templates", () => {
     ).toBeVisible();
 
     // Growth hormone support goal: approved -> compoundable -> research-only -> restricted ordering enforced
-    await page.goto("/goals/growth-hormone-support");
+    await page.goto("/categories/growth-hormone-support");
     const ghRows = await page
       .locator("[data-goal-peptide-row]")
       .evaluateAll((els) => ({
@@ -355,7 +355,7 @@ test.describe("Stage 6b public page templates", () => {
       related.getByRole("link", { name: /Semaglutide vs Tirzepatide/i }),
     ).toBeVisible();
     await expect(
-      related.locator('a[href="/goals/weight-loss"]'),
+      related.locator('a[href="/categories/weight-loss"]'),
     ).toBeVisible();
     await expect(
       related.getByRole("link", { name: /What 503A vs 503B/i }),

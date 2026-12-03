@@ -138,7 +138,7 @@ export function buildGoalToc(
   const toc: TocItem[] = [];
 
   if (goal.peptides.length > 0) {
-    toc.push({ id: "compared-compounds", label: "Compared compounds" });
+    toc.push({ id: "compared-compounds", label: "At a glance" });
   }
 
   for (const heading of extractMarkdownToc(goal.body, 2)) {

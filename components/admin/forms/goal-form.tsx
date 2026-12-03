@@ -225,7 +225,7 @@ export function GoalForm({
               isNew={!id}
               isSubmitting={isPending}
               checklist={checklist}
-              publicHref={watched.slug ? `/goals/${watched.slug}` : undefined}
+              publicHref={watched.slug ? `/categories/${watched.slug}` : undefined}
               updatedAt={initialData.updatedAt}
               reviewable={{
                 reviewerId: watched.reviewer ?? null,

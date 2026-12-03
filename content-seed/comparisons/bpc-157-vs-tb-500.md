@@ -57,6 +57,6 @@ The pairing is common online and untested. The only human exposure to anything l
 
 ## Which one fits which goal
 
-For injury recovery, the honest answer is that neither has earned a place. If the question is which one has more reason to be studied properly for tendon problems, it is BPC-157, based on the rodent tendon and vessel work. If the question is which one has better human evidence, neither does. Anyone with a real injury is better served by established care. Our [injury recovery](/goals/injury-recovery-and-healing) page has the wider picture for this goal.
+For injury recovery, the honest answer is that neither has earned a place. If the question is which one has more reason to be studied properly for tendon problems, it is BPC-157, based on the rodent tendon and vessel work. If the question is which one has better human evidence, neither does. Anyone with a real injury is better served by established care. Our [injury recovery](/categories/injury-recovery-and-healing) page has the wider picture for this goal.
 
 Neither is an approved medicine. Both are on the prohibited list for tested athletes, and laboratories have published urine methods for BPC-157 and its metabolites[^pmid-37959764] as well as for TB-500 and its fragments.[^pmid-27569051] The [legal status tool](/tools/legal-status) lists where each one stands, and anything labelled for research use only is not tested for identity, sterility or dose.

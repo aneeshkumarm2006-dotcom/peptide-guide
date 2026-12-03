@@ -501,7 +501,7 @@ export async function saveAdminDocumentAction(input: {
           createdRedirects,
           message:
             createdRedirects.length > 0
-              ? `Saved goal and created 301 redirect from /goals/${oldSlug}.`
+              ? `Saved goal and created 301 redirect from /categories/${oldSlug}.`
               : value.status === "published"
                 ? "Goal saved and published."
                 : "Goal draft saved.",

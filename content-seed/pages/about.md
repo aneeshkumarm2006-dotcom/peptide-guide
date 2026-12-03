@@ -16,7 +16,7 @@ My Peptide Guide is published and run by **Davnoot**. Many pages that answer pep
 
 ## What you will find
 
-There is a [profile](/peptides) for each compound, written around what human trials measured as opposed to what animal or cell work suggests. [Goal pages](/goals) group compounds by what people hope to achieve with them, and [comparisons](/compare) set two compounds side by side. The [guides](/guides) cover practical topics such as reading a syringe, and the [tools](/tools) do the unit arithmetic. Approved medicines are listed ahead of unapproved substances everywhere, and each legal status and price range carries the date we last checked it.
+There is a [profile](/peptides) for each compound, written around what human trials measured as opposed to what animal or cell work suggests. [Goal pages](/categories) group compounds by what people hope to achieve with them, and [comparisons](/compare) set two compounds side by side. The [guides](/guides) cover practical topics such as reading a syringe, and the [tools](/tools) do the unit arithmetic. Approved medicines are listed ahead of unapproved substances everywhere, and each legal status and price range carries the date we last checked it.
 
 ## Maths, not prescriptions
 
