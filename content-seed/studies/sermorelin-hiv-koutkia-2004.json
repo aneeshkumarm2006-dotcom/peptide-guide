@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone-releasing hormone in HIV-infected men with lipodystrophy: a randomized controlled trial",
+  "slug": "sermorelin-hiv-koutkia-2004",
+  "shortName": "Koutkia et al. (JAMA)",
+  "authors": "Koutkia P, Canavan B, Breu J, et al.",
+  "journal": "JAMA",
+  "year": 2004,
+  "type": "RCT",
+  "sampleSize": "31",
+  "finding": "In 31 HIV-infected men with lipodystrophy randomised to subcutaneous sermorelin (GHRH 1-29) 1 mg twice daily or placebo for 12 weeks, mean IGF-1 rose +104 vs +6 ng/mL (P=0.004), lean body mass rose +0.9 vs -0.3 kg (P=0.04), and trunk fat fell -0.4 vs +0.2 kg (P=0.03) without significant glucose, insulin, or lipid changes.",
+  "pmid": "15249570",
+  "doi": "10.1001/jama.292.2.210",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

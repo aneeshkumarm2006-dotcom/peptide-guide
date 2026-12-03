@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { readPublishedDbSnapshot } from "./helpers/db-counts";
 
 test.describe("Peptide index (/peptides)", () => {
   test("renders A–Z index with metadata, single H1, badges, Not a peptide flag, zero console errors, and passes axe", async ({
@@ -37,9 +38,12 @@ test.describe("Peptide index (/peptides)", () => {
       page.getByRole("link", { name: "Report an error" }).first(),
     ).toBeVisible();
 
-    // All 6 seeded compounds rendered with MK-677 marked "Not a peptide"
+    // All published compounds rendered with MK-677 marked "Not a peptide"
+    const db = await readPublishedDbSnapshot();
+    const total = db.peptides.length;
+    const totalLabel = total === 1 ? "compound" : "compounds";
     await expect(page.getByTestId("peptide-index-count")).toContainText(
-      "Showing 6 of 6 compounds",
+      `Showing ${total} of ${total} ${totalLabel}`,
     );
     const mkCard = page.getByRole("link", { name: /MK-677/i }).first();
     await expect(mkCard).toBeVisible();
@@ -65,51 +69,88 @@ test.describe("Peptide index (/peptides)", () => {
   test("filters by category, legal status, evidence grade, and alias text, and resets cleanly", async ({
     page,
   }) => {
+    const db = await readPublishedDbSnapshot();
+    const total = db.peptides.length;
+    const totalLabel = total === 1 ? "compound" : "compounds";
+    const ghCount = db.peptides.filter(
+      (p) => p.category === "Growth hormone",
+    ).length;
+    const ghRestrictedCount = db.peptides.filter(
+      (p) => p.category === "Growth hormone" && p.legalStatus === "restricted",
+    ).length;
+    const ghRestrictedGradeBCount = db.peptides.filter(
+      (p) =>
+        p.category === "Growth hormone" &&
+        p.legalStatus === "restricted" &&
+        p.evidenceGrade === "B",
+    ).length;
+    const ibutamorenCount = db.peptides.filter(
+      (p) =>
+        /ibutamoren/i.test(p.name) ||
+        p.aliases.some((alias) => /ibutamoren/i.test(alias)),
+    ).length;
+
     await page.goto("/peptides");
 
     const groups = page.getByTestId("peptide-index-groups");
     const count = page.getByTestId("peptide-index-count");
 
-    // Filter by category: Growth hormone -> Ipamorelin, MK-677, Sermorelin
+    // Filter by category: Growth hormone
     await page.getByLabel("Category").selectOption("Growth hormone");
-    await expect(count).toContainText("Showing 3 of 6 compounds");
-    await expect(groups.getByRole("link", { name: /MK-677/i })).toBeVisible();
+    await expect(count).toContainText(
+      `Showing ${ghCount} of ${total} ${totalLabel}`,
+    );
     await expect(
-      groups.getByRole("link", { name: /Semaglutide/i }),
+      groups.locator('a[href="/peptides/mk-677"]'),
+    ).toBeVisible();
+    await expect(
+      groups.locator('a[href="/peptides/semaglutide"]'),
     ).toBeHidden();
 
-    // Combine with legal status: Restricted -> Ipamorelin, MK-677
+    // Combine with legal status: Restricted
     await page
       .getByRole("group", { name: "Filter by legal status" })
       .getByRole("button", { name: "Restricted" })
       .click();
-    await expect(count).toContainText("Showing 2 of 6 compounds");
+    await expect(count).toContainText(
+      `Showing ${ghRestrictedCount} of ${total} ${totalLabel}`,
+    );
     await expect(
-      groups.getByRole("link", { name: /Sermorelin/i }),
+      groups.locator('a[href="/peptides/sermorelin"]'),
     ).toBeHidden();
 
-    // Combine with evidence grade: Grade B -> MK-677 only
+    // Combine with evidence grade: Grade B
     await page
       .getByRole("group", { name: "Filter by evidence grade" })
       .getByRole("button", { name: "Grade B" })
       .click();
-    await expect(count).toContainText("Showing 1 of 6 compounds");
-    await expect(groups.getByRole("link", { name: /MK-677/i })).toBeVisible();
+    await expect(count).toContainText(
+      `Showing ${ghRestrictedGradeBCount} of ${total} ${totalLabel}`,
+    );
     await expect(
-      groups.getByRole("link", { name: /Ipamorelin/i }),
+      groups.locator('a[href="/peptides/mk-677"]'),
+    ).toBeVisible();
+    await expect(
+      groups.locator('a[href="/peptides/ipamorelin"]'),
     ).toBeHidden();
 
-    // Reset filters -> all 6 back
+    // Reset filters -> all published compounds back
     await page.getByRole("button", { name: "Reset filters" }).click();
-    await expect(count).toContainText("Showing 6 of 6 compounds");
+    await expect(count).toContainText(
+      `Showing ${total} of ${total} ${totalLabel}`,
+    );
     await expect(
-      groups.getByRole("link", { name: /Semaglutide/i }),
+      groups.locator('a[href="/peptides/semaglutide"]'),
     ).toBeVisible();
 
     // Alias text search -> "ibutamoren" finds MK-677
     await page.getByLabel("Quick filter").fill("ibutamoren");
-    await expect(count).toContainText("Showing 1 of 6 compounds");
-    await expect(groups.getByRole("link", { name: /MK-677/i })).toBeVisible();
+    await expect(count).toContainText(
+      `Showing ${ibutamorenCount} of ${total} ${totalLabel}`,
+    );
+    await expect(
+      groups.locator('a[href="/peptides/mk-677"]'),
+    ).toBeVisible();
   });
 
   test("/peptides has zero horizontal overflow at 375 px", async ({ page }) => {

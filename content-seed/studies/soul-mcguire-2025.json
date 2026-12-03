@@ -1,0 +1,15 @@
+{
+  "title": "Oral Semaglutide and Cardiovascular Outcomes in High-Risk Type 2 Diabetes",
+  "slug": "soul-mcguire-2025",
+  "shortName": "SOUL (McGuire et al.)",
+  "authors": "McGuire DK, Marx N, Mulvagh SL, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "9,650",
+  "finding": "Over a median 49.5-month follow-up in adults with type 2 diabetes and atherosclerotic cardiovascular disease, chronic kidney disease, or both, once-daily oral semaglutide up to 14 mg reduced major adverse cardiovascular events versus placebo (12.0% vs 13.8%; HR 0.86, 95% CI 0.77 to 0.96; P=0.006).",
+  "pmid": "40162642",
+  "doi": "10.1056/NEJMoa2501006",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

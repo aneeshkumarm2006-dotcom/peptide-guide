@@ -83,6 +83,17 @@ function getSectionFilters(section: AdminSectionKey): {
         typeLabel: "Post type",
         showReviewedColumn: true,
       };
+    case "pages":
+      return {
+        statusOptions: CONTENT_STATUS_OPTIONS,
+        typeOptions: [
+          { value: "trust", label: "Trust" },
+          { value: "legal", label: "Legal" },
+          { value: "utility", label: "Utility" },
+        ],
+        typeLabel: "Category",
+        showReviewedColumn: false,
+      };
     case "regulatory":
       return {
         statusOptions: CONTENT_STATUS_OPTIONS,

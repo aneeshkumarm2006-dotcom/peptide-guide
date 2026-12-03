@@ -1,0 +1,17 @@
+{
+  "title": "The peptide semax affects the expression of genes related to the immune and vascular systems in rat brain focal ischemia: genome-wide transcriptional analysis",
+  "slug": "semax-ischemia-transcriptome-medvedeva-2014",
+  "shortName": "Medvedeva et al. (2014)",
+  "authors": "Medvedeva EV, Dmitrieva VG, Povarova OV, et al.",
+  "journal": "BMC Genomics",
+  "year": 2014,
+  "type": "Animal",
+  "sampleSize": "Rats (permanent MCAO focal cerebral ischaemia)",
+  "finding": "Genome-wide cortical profiling 3 and 24 hours after permanent middle cerebral artery occlusion showed Semax predominantly altered immune-response genes (>50% of shifted transcripts, including chemokines and immunoglobulins) plus vascular-remodelling genes.",
+  "pmid": "24661604",
+  "doi": "10.1186/1471-2164-15-228",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

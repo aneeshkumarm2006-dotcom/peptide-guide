@@ -13,6 +13,10 @@ import {
   type OutboundLinkViolation,
 } from "@/lib/content/outbound-links";
 import { countWords } from "@/lib/data/formatters";
+import {
+  PRICE_CHECK_MAX_AGE_DAYS,
+  daysSincePriceCheck,
+} from "@/lib/peptides/cost";
 import { COMPARISON_MIN_WORDS } from "@/lib/schemas/comparison";
 
 export type PrePublishEntityType =
@@ -22,16 +26,19 @@ export type PrePublishEntityType =
   | "comparisons"
   | "glossary"
   | "posts"
+  | "pages"
   | "regulatory"
   | "people"
   | "corrections"
-  | "per-vial";
+  | "per-vial"
+  | "cost";
 
 export type PrePublishCheckId =
   | "single-h1"
   | "meta-description"
   | "comparison-word-count"
   | "per-vial-word-count"
+  | "cost-price-data"
   | "no-empty-sections"
   | "medical-review"
   | "outbound-links";
@@ -75,6 +82,13 @@ export interface PrePublishDocumentInput {
   lastReviewed?: Date | string | null;
   /** Required structured sections checked for empty strings. */
   requiredSections?: ReadonlyArray<{ label: string; value?: string | null }>;
+  /** Cost explainers: the price ranges the page shows, each with its source. */
+  priceRanges?: ReadonlyArray<{
+    sourceUrl?: string | null;
+    sourceLabel?: string | null;
+  }>;
+  /** Cost explainers: the date the prices were checked. */
+  priceCheckedDate?: Date | string | null;
 }
 
 export interface PrePublishChecklistOptions {
@@ -82,6 +96,8 @@ export interface PrePublishChecklistOptions {
   requireReviewerToPublish?: boolean;
   /** Optional allowlist override for tests. */
   allowedSourceDomains?: readonly string[];
+  /** Today, for the cost-explainer price-age check. Defaults to the current time. */
+  now?: Date;
 }
 
 const PAGE_ENTITIES = new Set<PrePublishEntityType>([
@@ -91,7 +107,9 @@ const PAGE_ENTITIES = new Set<PrePublishEntityType>([
   "comparisons",
   "glossary",
   "posts",
+  "pages",
   "per-vial",
+  "cost",
 ]);
 
 const HEALTH_ENTITIES = new Set<PrePublishEntityType>([
@@ -101,7 +119,9 @@ const HEALTH_ENTITIES = new Set<PrePublishEntityType>([
   "comparisons",
   "glossary",
   "posts",
+  "pages",
   "per-vial",
+  "cost",
 ]);
 
 function extractNodeText(node: {
@@ -299,6 +319,66 @@ export function runPrePublishChecklist(
         label: "Per-vial unique copy",
         status: "pass",
         message: `${combinedWordCount} words (meets ${PER_VIAL_MIN_WORDS}-word minimum).`,
+      });
+    }
+  }
+
+  // 4b. Cost explainers: price ranges, a checked date, and a named non-seller source for each range
+  if (input.entityType === "cost") {
+    const ranges = input.priceRanges ?? [];
+    const problems: string[] = [];
+    if (ranges.length === 0) {
+      problems.push("add at least one price range");
+    }
+    const checkedAge = daysSincePriceCheck(
+      input.priceCheckedDate instanceof Date
+        ? input.priceCheckedDate
+        : input.priceCheckedDate
+          ? new Date(input.priceCheckedDate)
+          : null,
+      options.now ?? new Date(),
+    );
+    if (checkedAge === null) {
+      problems.push("set the date the prices were checked");
+    }
+    // Every range names a public, non-seller source, by link or by name.
+    const unsourced = ranges.filter(
+      (range) => !range.sourceUrl?.trim() && !range.sourceLabel?.trim(),
+    ).length;
+    if (ranges.length > 0 && unsourced > 0) {
+      problems.push(
+        `${unsourced} price range${unsourced === 1 ? " has" : "s have"} no named source (add a public, non-seller source name or link)`,
+      );
+    }
+    const unlinked = ranges.filter((range) => !range.sourceUrl?.trim()).length;
+
+    if (problems.length > 0) {
+      checks.push({
+        id: "cost-price-data",
+        label: "Cost data",
+        status: "fail",
+        message: `Cost page needs price data: ${problems.join("; ")}.`,
+      });
+    } else if (checkedAge !== null && checkedAge > PRICE_CHECK_MAX_AGE_DAYS) {
+      checks.push({
+        id: "cost-price-data",
+        label: "Cost data",
+        status: "warning",
+        message: `Prices were last checked ${checkedAge} days ago (over ${PRICE_CHECK_MAX_AGE_DAYS}). Re-check them and update the date.`,
+      });
+    } else if (unlinked > 0) {
+      checks.push({
+        id: "cost-price-data",
+        label: "Cost data",
+        status: "warning",
+        message: `${unlinked} price range${unlinked === 1 ? " has" : "s have"} a source name but no link. Add one where the source has a stable public page.`,
+      });
+    } else {
+      checks.push({
+        id: "cost-price-data",
+        label: "Cost data",
+        status: "pass",
+        message: `${ranges.length} price range${ranges.length === 1 ? "" : "s"}, each with a source and a checked date.`,
       });
     }
   }

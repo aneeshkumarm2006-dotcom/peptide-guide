@@ -1,0 +1,15 @@
+{
+  "title": "Effect of Intra-articular Injection of AOD9604 with or without Hyaluronic Acid in Rabbit Osteoarthritis Model",
+  "slug": "aod9604-rabbit-oa-kwon-2015",
+  "shortName": "Kwon & Park (Ann Clin Lab Sci)",
+  "authors": "Kwon DR, Park GY",
+  "journal": "Ann Clin Lab Sci",
+  "year": 2015,
+  "type": "Animal",
+  "sampleSize": "32 rabbits",
+  "finding": "In 32 mature laboratory rabbits with collagenase-induced knee osteoarthritis, weekly intra-articular injections of 0.25 mg AOD9604 for 4 to 7 weeks lowered cartilage degeneration scores and lameness duration versus saline, with larger gains when paired with hyaluronic acid; no human knee trials have replicated this model.",
+  "pmid": "26275694",
+  "doi": null,
+  "peptides": ["aod-9604"],
+  "sample": false
+}

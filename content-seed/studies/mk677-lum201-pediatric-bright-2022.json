@@ -1,0 +1,15 @@
+{
+  "title": "A GH Secretagogue Receptor Agonist (LUM-201) Elicits Greater GH Responses than Standard GH Secretagogues in Subjects of a Pediatric GH Deficiency Trial",
+  "slug": "mk677-lum201-pediatric-bright-2022",
+  "shortName": "Bright & Thorner (Horm Res Paediatr)",
+  "authors": "Bright GM, Thorner MO",
+  "journal": "Horm Res Paediatr",
+  "year": 2022,
+  "type": "Observational",
+  "sampleSize": "68",
+  "finding": "In 68 children evaluated for paediatric growth hormone deficiency, a single oral dose of LUM-201 (ibutamoren) produced a higher median GH peak (15.0 ng/mL vs 5.5 ng/mL, P<0.0001) than conventional diagnostic stimuli, with the strongest responses in children retaining higher baseline IGF-1.",
+  "pmid": "35354138",
+  "doi": "10.1159/000524244",
+  "peptides": ["mk-677"],
+  "sample": false
+}

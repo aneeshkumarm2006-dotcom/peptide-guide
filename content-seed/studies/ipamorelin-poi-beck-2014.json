@@ -1,0 +1,15 @@
+{
+  "title": "Prospective, randomized, controlled, proof-of-concept study of the Ghrelin mimetic ipamorelin for the management of postoperative ileus in bowel resection patients",
+  "slug": "ipamorelin-poi-beck-2014",
+  "shortName": "Beck et al. (Int J Colorectal Dis)",
+  "authors": "Beck DE, Sweeney WB, McCarter MD, Ipamorelin 201 Study Group",
+  "journal": "Int J Colorectal Dis",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "114",
+  "finding": "In 114 analysed bowel-resection inpatients randomised to intravenous ipamorelin 0.03 mg/kg twice daily or placebo for up to 7 days, median time to first tolerated solid meal did not differ significantly (25.3 vs 32.6 hours, P=0.15), and overall treatment-emergent adverse events occurred in 87.5% vs 94.8%.",
+  "pmid": "25331030",
+  "doi": "10.1007/s00384-014-2030-8",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

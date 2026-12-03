@@ -1,0 +1,15 @@
+{
+  "title": "Synthesis and characterization of the N-terminal acetylated 17-23 fragment of thymosin beta 4 identified in TB-500, a product suspected to possess doping potential",
+  "slug": "tb500-synthesis-esposito-2012",
+  "shortName": "Esposito et al. (Drug Test Anal)",
+  "authors": "Esposito S, Deventer K, Goeman J, et al.",
+  "journal": "Drug Test Anal",
+  "year": 2012,
+  "type": "In vitro",
+  "sampleSize": "Analytical characterisation",
+  "finding": "Used high-resolution Orbitrap mass spectrometry to identify commercial TB-500 vials as the synthetic N-terminally acetylated 17-23 fragment of thymosin beta-4 (Ac-LKKTETQ), synthesised an authentic standard, and outlined triple-quadrupole LC-MS/MS detection for plasma and urine.",
+  "pmid": "22962027",
+  "doi": "10.1002/dta.1402",
+  "peptides": ["tb-500"],
+  "sample": false
+}

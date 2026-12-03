@@ -1,0 +1,17 @@
+{
+  "title": "Targeting mitochondrial cardiolipin and the cytochrome c/cardiolipin complex to promote electron transport and optimize mitochondrial ATP synthesis",
+  "slug": "ss31-cytochrome-c-birk-2014",
+  "shortName": "Birk et al. (2014)",
+  "authors": "Birk AV, Chao WM, Bracken C, et al.",
+  "journal": "Br J Pharmacol",
+  "year": 2014,
+  "type": "In vitro",
+  "sampleSize": "Liposomes, bicelles, NMR & isolated mitochondria",
+  "finding": "Showed SS-31 binds cardiolipin-containing bilayers selectively (~1:1 ratio), inserts aromatic residues into the membrane, preserves cytochrome c electron transfer, and increases state 3 respiration and ATP synthesis efficiency in fresh mitochondria.",
+  "pmid": "24134698",
+  "doi": "10.1111/bph.12468",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Melanocortin receptor agonists, penile erection, and sexual motivation: human studies with Melanotan II",
+  "slug": "mt2-ed-review-wessells-2000",
+  "shortName": "Wessells et al. (Pooled ED crossover)",
+  "authors": "Wessells H, Levine N, Hadley ME, et al.",
+  "journal": "Int J Impot Res",
+  "year": 2000,
+  "type": "RCT",
+  "sampleSize": "20 men (pooled crossover)",
+  "finding": "Across 20 men with psychogenic or organic ED without sexual stimulation, 0.025 mg/kg SC Melanotan II produced erections in 17 of 20 men (mean 41 min rigidity >80%) and raised desire after 68% vs 19% of placebo doses (P < 0.01), with severe nausea in 12.9%.",
+  "pmid": "11035391",
+  "doi": "10.1038/sj.ijir.3900582",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

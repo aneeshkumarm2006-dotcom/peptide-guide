@@ -1,0 +1,17 @@
+{
+  "title": "Nicotinamide Riboside for Patients With Early-Stage Parkinson Disease: The NOPARK Randomized Clinical Trial",
+  "slug": "nad-nopark-jama-brakedal-2026",
+  "shortName": "NOPARK (Brakedal et al., 2026)",
+  "authors": "Brakedal B, Skeie GO, Derad C, et al.",
+  "journal": "JAMA",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "410 randomised (393 analysed) early Parkinson disease",
+  "finding": "In a 52-week multicentre double-blind phase 3 trial, oral nicotinamide riboside 500 mg twice daily failed to slow early Parkinson disease and yielded worse total MDS-UPDRS scores than placebo (+2.45 vs -0.27 points; adjusted difference +2.72, P = 0.02) and worse non-motor symptom scores (+4.22 points, P = 0.009).",
+  "pmid": "42848371",
+  "doi": "10.1001/jama.2026.18828",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

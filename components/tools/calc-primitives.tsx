@@ -349,16 +349,20 @@ async function copyTextToClipboard(text: string): Promise<boolean> {
 
 export interface CalcActionBarProps {
   getCopyText: () => string | null;
-  getShareUrl: () => string;
+  /** Leave out (with `showLink={false}`) for tools that keep nothing in the URL. */
+  getShareUrl?: () => string;
   onReset: () => void;
   disableCopy?: boolean;
+  /** Show the "Copy link" button. Defaults to true. */
+  showLink?: boolean;
 }
 
 export function CalcActionBar({
   getCopyText,
-  getShareUrl,
+  getShareUrl = () => "",
   onReset,
   disableCopy = false,
+  showLink = true,
 }: CalcActionBarProps) {
   const [copiedState, setCopiedState] = useState<"idle" | "result" | "link">(
     "idle",
@@ -410,23 +414,25 @@ export function CalcActionBar({
         )}
       </button>
 
-      <button
-        type="button"
-        onClick={handleCopyLink}
-        className="btn btn-light btn-sm"
-      >
-        {copiedState === "link" ? (
-          <>
-            <Check className="h-4 w-4 text-teal-text" aria-hidden="true" />
-            Link copied
-          </>
-        ) : (
-          <>
-            <Link2 className="h-4 w-4" aria-hidden="true" />
-            Copy link
-          </>
-        )}
-      </button>
+      {showLink ? (
+        <button
+          type="button"
+          onClick={handleCopyLink}
+          className="btn btn-light btn-sm"
+        >
+          {copiedState === "link" ? (
+            <>
+              <Check className="h-4 w-4 text-teal-text" aria-hidden="true" />
+              Link copied
+            </>
+          ) : (
+            <>
+              <Link2 className="h-4 w-4" aria-hidden="true" />
+              Copy link
+            </>
+          )}
+        </button>
+      ) : null}
 
       <button
         type="button"

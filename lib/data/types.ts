@@ -2,10 +2,14 @@ import type {
   CountryNote,
   EvidenceGrade,
   FaqItemInput,
+  HalfLifeData,
   ImageAsset,
   InteractionItem,
   LabelDose,
   LegalStatus,
+  MixedShelfLife,
+  PageCategory,
+  PerVialNote,
   PersonRole,
   PostType,
   PriceRange,
@@ -140,6 +144,12 @@ export interface PeptideDetailDTO extends PeptideSummaryDTO {
   regulatoryEntry: RegulatoryEntryDTO | null;
   priceRanges: PriceRange[];
   priceCheckedDate: string | null;
+  /** Markdown for the cost explainer; the cost page exists only when this is filled in. */
+  costNotes?: string;
+  costMetaDescription?: string;
+  halfLifeData: HalfLifeData | null;
+  mixedShelfLife: MixedShelfLife[];
+  perVialNotes: PerVialNote[];
   legalAccessSummary?: string;
   goals: GoalRefDTO[];
   relatedPeptides: PeptideSummaryDTO[];
@@ -149,6 +159,47 @@ export interface PeptideDetailDTO extends PeptideSummaryDTO {
   reviewer: PersonSummaryDTO | null;
   lastReviewed: string | null;
   createdAt: string;
+}
+
+/** One published per-vial reconstitution page. */
+export interface PerVialPageSummaryDTO {
+  /** URL segment after `/tools/reconstitution-calculator/`. */
+  slug: string;
+  peptideSlug: string;
+  peptideName: string;
+  legalStatus: LegalStatus;
+  vialMg: number;
+}
+
+export interface PerVialPageDTO extends PerVialPageSummaryDTO {
+  peptide: PeptideDetailDTO;
+  note: PerVialNote;
+}
+
+/** A peptide with a cited half-life, for the half-life tool. */
+export interface HalfLifeToolEntryDTO {
+  slug: string;
+  name: string;
+  legalStatus: LegalStatus;
+  halfLifeText: string;
+  data: HalfLifeData;
+}
+
+/** A peptide with cited storage limits after mixing, for the shelf-life tool. */
+export interface ShelfLifeToolEntryDTO {
+  slug: string;
+  name: string;
+  legalStatus: LegalStatus;
+  limits: MixedShelfLife[];
+}
+
+/** A peptide with a published cost explainer. */
+export interface CostExplainerSummaryDTO {
+  slug: string;
+  name: string;
+  category: string;
+  legalStatus: LegalStatus;
+  priceCheckedDate: string | null;
 }
 
 export interface GoalSummaryDTO {
@@ -162,10 +213,17 @@ export interface GoalSummaryDTO {
   updatedAt: string;
 }
 
+export interface GoalPeptideRowDTO extends PeptideSummaryDTO {
+  priceRanges: PriceRange[];
+  priceCheckedDate: string | null;
+  reconstitutionPreset: ReconstitutionPreset | null;
+  studies: StudyDTO[];
+}
+
 export interface GoalDetailDTO extends GoalSummaryDTO {
   metaDescription?: string;
   body: string;
-  peptides: PeptideSummaryDTO[];
+  peptides: GoalPeptideRowDTO[];
   relatedGoals: GoalRefDTO[];
   faqs: FaqItemInput[];
   author: PersonSummaryDTO | null;
@@ -185,6 +243,8 @@ export interface ComparisonSummaryDTO {
 }
 
 export interface ComparisonDetailDTO extends ComparisonSummaryDTO {
+  peptideA: PeptideDetailDTO;
+  peptideB: PeptideDetailDTO;
   metaDescription?: string;
   body: string;
   faqs: FaqItemInput[];
@@ -213,6 +273,12 @@ export interface BlendSummaryDTO {
 export interface BlendDetailDTO extends BlendSummaryDTO {
   metaDescription?: string;
   notes: string;
+  /** Plain text on what is known about the combination; empty when nothing is. */
+  combinationEvidence?: string;
+  /** Studies that tested the combination itself. */
+  studies: StudyDTO[];
+  /** Components that were dropped because their peptide page is not published. */
+  hiddenComponentCount: number;
   faqs: FaqItemInput[];
   author: PersonSummaryDTO | null;
   reviewer: PersonSummaryDTO | null;
@@ -270,6 +336,29 @@ export interface PostDetailDTO extends PostSummaryDTO {
   }>;
   faqs: FaqItemInput[];
   studies: StudyDTO[];
+}
+
+export interface PersonContributionDTO {
+  kind: "peptide" | "goal" | "comparison" | "glossary" | "guide" | "news";
+  kindLabel: string;
+  title: string;
+  slug: string;
+  href: string;
+  date: string | null;
+}
+
+export interface SitePageDTO {
+  id: string;
+  title: string;
+  slug: string;
+  eyebrow?: string;
+  subtitle: string;
+  metaDescription?: string;
+  category: PageCategory;
+  body: string;
+  faqs: FaqItemInput[];
+  sample: boolean;
+  updatedAt: string;
 }
 
 export interface CorrectionDTO {

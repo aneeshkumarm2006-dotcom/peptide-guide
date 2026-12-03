@@ -9,6 +9,7 @@ import { formatCalcNumber } from "@/components/tools/calc-format";
 import { CalculatorSkeleton } from "@/components/tools/calculator-skeleton";
 import { ToolCrossLinks } from "@/components/tools/tool-cross-links";
 import { UnitConverter } from "@/components/tools/unit-converter";
+import { NuqsProvider } from "@/components/tools/nuqs-provider";
 import {
   IU_SUBSTANCES,
   IU_SUBSTANCE_IDS,
@@ -107,7 +108,9 @@ export default function UnitConverterPage() {
       printCardMode
     >
       <Suspense fallback={<CalculatorSkeleton label="unit converter" />}>
-        <UnitConverter />
+        <NuqsProvider>
+          <UnitConverter />
+        </NuqsProvider>
       </Suspense>
 
       <div className="print-hide">

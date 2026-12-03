@@ -1,0 +1,15 @@
+{
+  "title": "Identification of CJC-1295, a growth-hormone-releasing peptide, in an unknown pharmaceutical preparation",
+  "slug": "cjc1295-seized-henninge-2010",
+  "shortName": "Henninge et al. (Drug Test Anal)",
+  "authors": "Henninge J, Pepaj M, Hullstein I, Hemmersbach P",
+  "journal": "Drug Test Anal",
+  "year": 2010,
+  "type": "In vitro",
+  "sampleSize": "One unknown preparation submitted by police and customs authorities",
+  "finding": "Liquid chromatography with high-resolution tandem mass spectrometry of an unknown pharmaceutical preparation, submitted in 2009 at the request of police and customs authorities, found a 29-amino-acid peptide with a C-terminal amide. The proposed sequence was consistent with a peptide marketed as CJC-1295, a growth hormone releasing factor on the anti-doping prohibited list (section S2). The abstract does not say whether the peptide carried the DAC group.",
+  "pmid": "21204297",
+  "doi": "10.1002/dta.233",
+  "peptides": ["cjc-1295-no-dac", "cjc-1295-dac"],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Vitamin D supplementation to prevent acute respiratory tract infections: systematic review and meta-analysis of individual participant data",
+  "slug": "vitamin-d-ari-martineau-2017",
+  "shortName": "Martineau et al. (2017)",
+  "authors": "Martineau AR, Jolliffe DA, Hooper RL, et al.",
+  "journal": "BMJ",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "25 RCTs (10,933 IPD participants of 11,321)",
+  "finding": "Individual-participant-data meta-analysis showed daily or weekly vitamin D supplementation lowered acute respiratory tract infection risk (adjusted OR 0.81), with the largest protection in participants with severe baseline deficiency below 25 nmol/L (adjusted OR 0.30) and no benefit from large bolus doses.",
+  "pmid": "28202713",
+  "doi": "10.1136/bmj.i6583",
+  "peptides": [],
+  "sample": false
+}

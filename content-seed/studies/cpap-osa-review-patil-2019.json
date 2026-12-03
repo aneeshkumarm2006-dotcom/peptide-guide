@@ -1,0 +1,15 @@
+{
+  "title": "Treatment of Adult Obstructive Sleep Apnea With Positive Airway Pressure: An American Academy of Sleep Medicine Systematic Review, Meta-Analysis, and GRADE Assessment",
+  "slug": "cpap-osa-review-patil-2019",
+  "shortName": "Patil et al. (2019)",
+  "authors": "Patil SP, Ayappa IA, Caples SM, et al.",
+  "journal": "J Clin Sleep Med",
+  "year": 2019,
+  "type": "RCT",
+  "sampleSize": "184 studies in meta-analyses (336 included)",
+  "finding": "Positive airway pressure therapy compared with no treatment produced clinically significant reductions in obstructive sleep apnoea severity, daytime sleepiness, blood pressure, and motor vehicle crash risk, alongside improved sleep-related quality of life.",
+  "pmid": "30736888",
+  "doi": "10.5664/jcsm.7638",
+  "peptides": [],
+  "sample": false
+}

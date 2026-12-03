@@ -1,0 +1,15 @@
+{
+  "title": "Intra-Articular Injection of BPC 157 for Multiple Types of Knee Pain",
+  "slug": "bpc157-knee-pain-lee-2021",
+  "shortName": "Lee & Padgett (Altern Ther Health Med)",
+  "authors": "Lee E, Padgett B",
+  "journal": "Altern Ther Health Med",
+  "year": 2021,
+  "type": "Observational",
+  "sampleSize": "16 (phone follow-up)",
+  "finding": "In an uncontrolled retrospective phone survey of 16 patients 6 to 12 months after intra-articular knee injections (12 BPC-157 alone; 4 combined with thymosin beta-4), 11 of 12 BPC-157-only patients reported pain relief, without placebo controls, validated functional tools, or follow-up MRI.",
+  "pmid": "34324435",
+  "doi": null,
+  "peptides": ["bpc-157"],
+  "sample": false
+}

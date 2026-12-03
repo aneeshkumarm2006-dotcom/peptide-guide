@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone (GH)-independent stimulation of adiposity by GH secretagogues",
+  "slug": "ipamorelin-adiposity-lall-2001",
+  "shortName": "Lall et al. (BBRC)",
+  "authors": "Lall S, Tung LY, Ohlsson C, Jansson JO, Dickson SL",
+  "journal": "Biochem Biophys Res Commun",
+  "year": 2001,
+  "type": "Animal",
+  "sampleSize": "GH-intact & lit/lit mice",
+  "finding": "Twice-daily subcutaneous ipamorelin increased body weight by about 15% over 2 weeks and raised relative body fat and food intake in both GH-intact and GH-deficient mice, showing a GH-independent adipogenic effect opposite to exogenous GH.",
+  "pmid": "11162489",
+  "doi": "10.1006/bbrc.2000.4065",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

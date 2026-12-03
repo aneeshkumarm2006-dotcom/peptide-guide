@@ -1,0 +1,15 @@
+{
+  "title": "Skin and subcutaneous adipose layer thickness in adults with diabetes at sites used for insulin injections: implications for needle length recommendations",
+  "slug": "sc-adipose-thickness-gibney-2010",
+  "shortName": "Gibney et al. (2010)",
+  "authors": "Gibney MA, Arce CH, Byron KJ, Hirsch LJ",
+  "journal": "Curr Med Res Opin",
+  "year": 2010,
+  "type": "Observational",
+  "sampleSize": "388 adults",
+  "finding": "Ultrasound measurements across arm, thigh, abdomen, and buttocks showed mean skin thickness of 1.9 to 2.4 mm and subcutaneous adipose thickness of 10.4 to 15.4 mm; 4 to 5 mm needles inserted at 90 degrees reached subcutaneous tissue reliably, while needles 8 mm or longer risked intramuscular injection in leaner limbs.",
+  "pmid": "20429833",
+  "doi": "10.1185/03007995.2010.481203",
+  "peptides": [],
+  "sample": false
+}

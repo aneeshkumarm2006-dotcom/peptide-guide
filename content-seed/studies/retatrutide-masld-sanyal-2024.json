@@ -1,0 +1,15 @@
+{
+  "title": "Triple hormone receptor agonist retatrutide for metabolic dysfunction-associated steatotic liver disease: a randomized phase 2a trial",
+  "slug": "retatrutide-masld-sanyal-2024",
+  "shortName": "MASLD Substudy (Sanyal et al.)",
+  "authors": "Sanyal AJ, Kaplan LM, Frias JP, et al.",
+  "journal": "Nat Med",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "98",
+  "finding": "In adults with metabolic dysfunction-associated steatotic liver disease (>=10% baseline liver fat), once-weekly retatrutide cut mean relative liver fat at week 24 by -42.9% (1 mg), -57.0% (4 mg), -81.4% (8 mg), and -82.4% (12 mg) versus +0.3% on placebo (P<0.001 for all), with 86% on 12 mg reaching normal liver fat (<5%).",
+  "pmid": "38858523",
+  "doi": "10.1038/s41591-024-03018-2",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

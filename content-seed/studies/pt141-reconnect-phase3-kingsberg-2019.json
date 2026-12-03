@@ -1,0 +1,17 @@
+{
+  "title": "Bremelanotide for the Treatment of Hypoactive Sexual Desire Disorder: Two Randomized Phase 3 Trials",
+  "slug": "pt141-reconnect-phase3-kingsberg-2019",
+  "shortName": "RECONNECT 301 & 302 (Kingsberg et al.)",
+  "authors": "Kingsberg SA, Clayton AH, Portman D, et al.",
+  "journal": "Obstet Gynecol",
+  "year": 2019,
+  "type": "RCT",
+  "sampleSize": "1,267 randomised (1,247 safety; 1,202 MITT)",
+  "finding": "Across two identical 24-week phase 3 RCTs in premenopausal women with HSDD, as-needed SC bremelanotide 1.75 mg improved FSFI desire scores (+0.30 and +0.42 vs placebo, P < 0.001) and lowered FSDS-DAO item 13 distress (-0.37 and -0.29, P <= 0.005), with higher nausea, flushing, and headache.",
+  "pmid": "31599840",
+  "doi": "10.1097/AOG.0000000000003500",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

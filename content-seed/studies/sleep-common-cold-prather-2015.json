@@ -1,0 +1,15 @@
+{
+  "title": "Behaviorally Assessed Sleep and Susceptibility to the Common Cold",
+  "slug": "sleep-common-cold-prather-2015",
+  "shortName": "Prather et al. (2015)",
+  "authors": "Prather AA, Janicki-Deverts D, Hall MH, et al.",
+  "journal": "Sleep",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "164 healthy adults (experimental rhinovirus challenge)",
+  "finding": "Following 7 days of wrist-actigraphy monitoring and quarantined rhinovirus exposure, adults averaging under 5 hours (OR 4.50) or 5 to 6 hours of sleep (OR 4.24) had over four times higher odds of developing a clinical cold than those sleeping over 7 hours per night.",
+  "pmid": "26118561",
+  "doi": "10.5665/sleep.4968",
+  "peptides": [],
+  "sample": false
+}

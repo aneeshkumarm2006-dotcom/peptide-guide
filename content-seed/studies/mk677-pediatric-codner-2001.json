@@ -1,0 +1,15 @@
+{
+  "title": "Effects of oral administration of ibutamoren mesylate, a nonpeptide growth hormone secretagogue, on the growth hormone-insulin-like growth factor I axis in growth hormone-deficient children",
+  "slug": "mk677-pediatric-codner-2001",
+  "shortName": "Codner et al. (Clin Pharmacol Ther)",
+  "authors": "Codner E, Cassorla F, Tiulpakov AN, et al.",
+  "journal": "Clin Pharmacol Ther",
+  "year": 2001,
+  "type": "RCT",
+  "sampleSize": "18",
+  "finding": "In 18 prepubertal children with idiopathic growth hormone deficiency given 0.2 or 0.8 mg/kg/day oral ibutamoren mesylate for 7 to 8 days, 0.8 mg/kg/day significantly increased median peak GH (+3.8 mcg/L), GH AUC (+4.3 mcg*h/L), serum IGF-1 (+12 mcg/L), and IGFBP-3 (+0.4 mcg/L) without shifting glucose, insulin, prolactin, or cortisol.",
+  "pmid": "11452249",
+  "doi": "10.1067/mcp.2001.116514",
+  "peptides": ["mk-677"],
+  "sample": false
+}

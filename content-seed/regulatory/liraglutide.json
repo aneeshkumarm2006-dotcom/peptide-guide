@@ -1,0 +1,42 @@
+{
+  "peptide": "liraglutide",
+  "slug": "liraglutide",
+  "legalStatus": "approved",
+  "fdaStatus": "Approved prescription medicine for type 2 diabetes (adults and pediatric patients aged 10 years and older) and cardiovascular risk reduction in adults with type 2 diabetes and established cardiovascular disease (Victoza NDA 022341; multiple approved generic liraglutide ANDAs), and for chronic weight management (Saxenda NDA 206321).",
+  "approvedBrands": ["Victoza", "Saxenda"],
+  "compounding503A": "Brand liraglutide pens remained listed with limited availability on official drug-shortage records in late 2026 while multiple approved generic injections were available; patient-specific compounding remains subject to statutory rules governing commercially available copies.",
+  "compounding503B": "Outsourcing facility compounding is strictly bound to active official shortage-list status and federal quality standards.",
+  "compoundingSummary": "Approved brand and generic injections available; brand pens remained on active shortage records in late 2026",
+  "rxRequired": true,
+  "wadaStatus": "Not prohibited",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "Approved under NDA 022341 (Victoza, approved 2010), NDA 206321 (Saxenda, approved 2014), and multiple generic ANDAs (including ANDA 214568, ANDA 215421, ANDA 215503). FDA Drug Shortages database lists liraglutide injection; brand and generic availability should be checked on that page.",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/drugshortages/default.cfm"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022341",
+  "sourceTitle": "Drugs@FDA: Victoza (Liraglutide, NDA 022341)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified NDA 022341, NDA 206321, approved generic ANDAs, and late-2026 shortage status",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/drugshortages/default.cfm",
+      "summary": "Confirmed Victoza and Saxenda NDA records, multiple approved generic liraglutide injections, and the liraglutide injection entries on the drug-shortage list. The planned Saxenda discontinuation first noted here could not be confirmed and was removed on 3 Dec 2026."
+    },
+    {
+      "date": "2026-06-15",
+      "field": "fdaStatus",
+      "from": "Prior Saxenda prescribing label",
+      "to": "Updated Saxenda DailyMed prescribing label verified",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143",
+      "summary": "Confirmed current Saxenda daily escalation, storage, and safety sections on DailyMed."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

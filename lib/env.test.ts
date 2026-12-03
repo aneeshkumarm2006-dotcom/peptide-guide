@@ -65,5 +65,10 @@ describe("site helpers", () => {
     expect(normalizeSiteUrl("https://example.test///")).toBe(
       "https://example.test",
     );
+    expect(normalizeSiteUrl("  http://127.0.0.1:3100/ ")).toBe(
+      "http://127.0.0.1:3100",
+    );
+    expect(() => normalizeSiteUrl("not a url")).toThrow(/not a valid URL/);
+    expect(() => normalizeSiteUrl("ftp://example.test")).toThrow(/http/);
   });
 });

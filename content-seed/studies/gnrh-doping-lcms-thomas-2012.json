@@ -1,0 +1,17 @@
+{
+  "title": "Determination of prohibited, small peptides in urine for sports drug testing by means of nano-liquid chromatography/benchtop quadrupole orbitrap tandem-mass spectrometry",
+  "slug": "gnrh-doping-lcms-thomas-2012",
+  "shortName": "Thomas et al. (2012)",
+  "authors": "Thomas A, Walpurgis K, Krug O, et al.",
+  "journal": "J Chromatogr A",
+  "year": 2012,
+  "type": "In vitro",
+  "sampleSize": "Validated urine assay + human excretion samples",
+  "finding": "Validated nano-UHPLC high-resolution tandem mass spectrometry detected prohibited small peptides including gonadorelin (LH-RH) in human doping-control urine down to 2-10 pg/mL.",
+  "pmid": "22901302",
+  "doi": "10.1016/j.chroma.2012.07.022",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

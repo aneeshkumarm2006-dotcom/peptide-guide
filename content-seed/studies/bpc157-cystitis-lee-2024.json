@@ -1,0 +1,15 @@
+{
+  "title": "Effect of BPC-157 on Symptoms in Patients with Interstitial Cystitis: A Pilot Study",
+  "slug": "bpc157-cystitis-lee-2024",
+  "shortName": "Lee et al. (Altern Ther Health Med)",
+  "authors": "Lee E, Walker C, Ayadi B",
+  "journal": "Altern Ther Health Med",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "12",
+  "finding": "In an uncontrolled single-clinic pilot of 12 women with refractory interstitial cystitis given 10 mg intravesical BPC-157 injections around bladder inflammation during cystoscopy, all 12 scored 5/5 on the Global Response Assessment (10 reported 100% and 2 reported 80% symptom resolution) with no adverse events reported, without blinding or a control arm.",
+  "pmid": "39325560",
+  "doi": null,
+  "peptides": ["bpc-157"],
+  "sample": false
+}

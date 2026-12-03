@@ -1,0 +1,17 @@
+{
+  "title": "MOTS-c inhibits Osteolysis in the Mouse Calvaria by affecting osteocyte-osteoclast crosstalk and inhibiting inflammation",
+  "slug": "motsc-osteolysis-yan-2019",
+  "shortName": "Yan et al. (2019)",
+  "authors": "Yan Z, Zhu S, Wang H, et al.",
+  "journal": "Pharmacol Res",
+  "year": 2019,
+  "type": "Animal",
+  "sampleSize": "Mouse calvarial osteolysis model + primary bone cells",
+  "finding": "Local MOTS-c reduced polyethylene particle-induced calvarial bone erosion in mice by raising the osteocyte OPG/RANKL ratio and suppressing macrophage NF-kappaB and STAT1 inflammation via an AMPK-PGC-1alpha-ROS pathway.",
+  "pmid": "31369811",
+  "doi": "10.1016/j.phrs.2019.104381",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

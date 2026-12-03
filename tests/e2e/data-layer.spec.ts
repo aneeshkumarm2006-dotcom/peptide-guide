@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { readPublishedDbSnapshot } from "./helpers/db-counts";
 
 test("dev data-test page renders seeded MongoDB docs, Markdown custom blocks, auto-links, local image fallback, and passes axe", async ({
   page,
@@ -21,11 +22,17 @@ test("dev data-test page renders seeded MongoDB docs, Markdown custom blocks, au
   await expect(page.locator("h1")).toHaveCount(1);
 
   // Seeded documents rendered via lib/data
+  const db = await readPublishedDbSnapshot();
+  const weightLossCount =
+    db.goalsBySlug["weight-loss"]?.publishedPeptides.length ?? 0;
   await expect(
     page.getByRole("heading", { name: "Semaglutide", level: 2, exact: true }),
   ).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: /Weight loss \(1\)/i, level: 2 }),
+    page.getByRole("heading", {
+      name: new RegExp(`Weight loss \\(${weightLossCount}\\)`, "i"),
+      level: 2,
+    }),
   ).toBeVisible();
   await expect(
     page.getByRole("heading", { name: "Reconstitution", level: 2, exact: true }),

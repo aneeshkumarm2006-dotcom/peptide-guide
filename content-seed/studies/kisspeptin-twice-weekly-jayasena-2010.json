@@ -1,0 +1,17 @@
+{
+  "title": "Twice-weekly administration of kisspeptin-54 for 8 weeks stimulates release of reproductive hormones in women with hypothalamic amenorrhea",
+  "slug": "kisspeptin-twice-weekly-jayasena-2010",
+  "shortName": "Jayasena et al. (Twice-weekly 8-wk RCT)",
+  "authors": "Jayasena CN, Nijher GM, Abbara A, et al.",
+  "journal": "Clin Pharmacol Ther",
+  "year": 2010,
+  "type": "RCT",
+  "sampleSize": "Women with hypothalamic amenorrhoea",
+  "finding": "Unlike twice-daily dosing (which nearly abolished FSH response by day 2), twice-weekly SC kisspeptin-54 produced only partial desensitisation and sustained significant gonadotropin elevation over 8 weeks with no observed adverse effects.",
+  "pmid": "20980998",
+  "doi": "10.1038/clpt.2010.204",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

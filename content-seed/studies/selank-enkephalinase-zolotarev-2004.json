@@ -1,0 +1,17 @@
+{
+  "title": "[Leu-enkephalin homogeneously labeled with tritium in studying the Selank inhibiting effect on the enkephalin-degrading enzymes of human plasma]",
+  "slug": "selank-enkephalinase-zolotarev-2004",
+  "shortName": "Zolotarev et al. (2004)",
+  "authors": "Zolotarev IuA, Sokolov OIu, Kost NV, et al.",
+  "journal": "Bioorg Khim",
+  "year": 2004,
+  "type": "In vitro",
+  "sampleSize": "Human plasma [3H]-Leu-enkephalin proteolysis assays",
+  "finding": "Using homogeneously tritium-labelled Leu-enkephalin in human plasma, Selank preferentially inhibited carboxypeptidases and dicarboxypeptidases rather than the broad aminopeptidase spectrum targeted by bestatin.",
+  "pmid": "15344652",
+  "doi": null,
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

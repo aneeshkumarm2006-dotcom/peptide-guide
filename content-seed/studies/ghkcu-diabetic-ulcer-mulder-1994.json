@@ -1,0 +1,17 @@
+{
+  "title": "Enhanced healing of ulcers in patients with diabetes by topical treatment with glycyl-l-histidyl-l-lysine copper",
+  "slug": "ghkcu-diabetic-ulcer-mulder-1994",
+  "shortName": "Mulder et al. (Diabetic ulcer gel RCT)",
+  "authors": "Mulder GD, Patt LM, Sanders L, et al.",
+  "journal": "Wound Repair Regen",
+  "year": 1994,
+  "type": "RCT",
+  "sampleSize": "Multicentre diabetic foot ulcer cohort",
+  "finding": "Daily topical GHK-Cu gel (Iamin Gel) after sharp debridement achieved 98.5% median plantar ulcer area closure versus 60.8% for vehicle (P < 0.05), tripled closure speed, and cut ulcer infection rates from 34% to 7% (P < 0.05).",
+  "pmid": "17147644",
+  "doi": "10.1046/j.1524-475X.1994.20406.x",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

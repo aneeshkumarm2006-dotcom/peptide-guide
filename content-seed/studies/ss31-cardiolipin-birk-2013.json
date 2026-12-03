@@ -1,0 +1,17 @@
+{
+  "title": "The mitochondrial-targeted compound SS-31 re-energizes ischemic mitochondria by interacting with cardiolipin",
+  "slug": "ss31-cardiolipin-birk-2013",
+  "shortName": "Birk et al. (2013)",
+  "authors": "Birk AV, Liu S, Soong Y, et al.",
+  "journal": "J Am Soc Nephrol",
+  "year": 2013,
+  "type": "Animal",
+  "sampleSize": "Biophysical assays + rat renal ischaemia model",
+  "finding": "Demonstrated high-affinity SS-31 binding to inner-mitochondrial-membrane cardiolipin, blocking cytochrome c peroxidase cardiolipin damage, preserving cristae, and accelerating ATP recovery during rat renal ischaemia-reperfusion.",
+  "pmid": "23813215",
+  "doi": "10.1681/ASN.2012121216",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

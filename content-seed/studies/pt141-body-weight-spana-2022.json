@@ -1,0 +1,17 @@
+{
+  "title": "Effect of bremelanotide on body weight of obese women: Data from two phase 1 randomized controlled trials",
+  "slug": "pt141-body-weight-spana-2022",
+  "shortName": "Spana et al. (Phase 1 weight RCTs)",
+  "authors": "Spana C, Jordan R, Fischkoff S",
+  "journal": "Diabetes Obes Metab",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "Two phase 1 trials (Study A n = 30 treated)",
+  "finding": "In premenopausal women with obesity (BMI >30 kg/m2), three-times-daily SC bremelanotide for 15 days reduced caloric intake by ~400 kcal/day and body weight by -1.3 kg vs placebo at day 16 (P < 0.0001).",
+  "pmid": "35170192",
+  "doi": "10.1111/dom.14672",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

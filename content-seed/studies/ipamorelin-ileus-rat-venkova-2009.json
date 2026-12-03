@@ -1,0 +1,15 @@
+{
+  "title": "Efficacy of ipamorelin, a novel ghrelin mimetic, in a rodent model of postoperative ileus",
+  "slug": "ipamorelin-ileus-rat-venkova-2009",
+  "shortName": "Venkova et al. (JPET)",
+  "authors": "Venkova K, Mann W, Nelson R, Greenwood-Van Meerveld B",
+  "journal": "J Pharmacol Exp Ther",
+  "year": 2009,
+  "type": "Animal",
+  "sampleSize": "Male rats",
+  "finding": "In rats undergoing abdominal surgery and intestinal manipulation, repetitive intravenous ipamorelin (0.1 or 1 mg/kg four times daily over 2 days) accelerated postsurgical colonic transit and increased faecal pellet output, food intake, and body weight gain.",
+  "pmid": "19289567",
+  "doi": "10.1124/jpet.108.149211",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

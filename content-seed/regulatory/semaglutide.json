@@ -2,33 +2,41 @@
   "peptide": "semaglutide",
   "slug": "semaglutide",
   "legalStatus": "approved",
-  "fdaStatus": "Approved prescription medicine for type 2 diabetes (Ozempic NDA 209637; Rybelsus) and chronic weight management / cardiovascular risk reduction (Wegovy NDA 215256).",
+  "fdaStatus": "Approved prescription medicine for type 2 diabetes, cardiovascular risk reduction, and chronic kidney disease progression in type 2 diabetes (Ozempic NDA 209637; Rybelsus and Ozempic tablets NDA 213051), and for chronic weight management, cardiovascular risk reduction, and noncirrhotic MASH with F2-F3 liver fibrosis (Wegovy NDA 215256, injection and tablets).",
   "approvedBrands": ["Ozempic", "Wegovy", "Rybelsus"],
-  "compounding503A": "Limited to patient-specific prescriptions meeting narrow statutory exceptions when a commercial formulation is unavailable or clinically unsuitable.",
-  "compounding503B": "Not permitted for essentially copying commercially available approved drug products outside declared shortage periods.",
-  "compoundingSummary": "Limited to specific statutory exceptions outside approved manufactured pens and tablets",
+  "compounding503A": "Semaglutide injection shortage was resolved; 503A compounding is limited to narrow patient-specific statutory exceptions and cannot use unapproved salt forms such as semaglutide sodium or semaglutide acetate.",
+  "compounding503B": "Not permitted for essentially copying commercially available approved semaglutide drug products outside a declared shortage.",
+  "compoundingSummary": "Approved medicine; shortage resolved, compounding restricted to narrow patient-specific exceptions (no salt forms)",
   "rxRequired": true,
-  "wadaStatus": "Not prohibited (monitored)",
+  "wadaStatus": "Not prohibited (2026 WADA Monitoring Program — in and out of competition)",
   "countryNotes": [
     {
       "region": "United States",
-      "note": "Approved under NDA 209637 (Ozempic) and NDA 215256 (Wegovy); prescription-only.",
-      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637"
+      "note": "Approved under NDA 209637 (Ozempic injection), NDA 213051 (Rybelsus / Ozempic tablets), and NDA 215256 (Wegovy injection and tablets). FDA unapproved GLP-1 safety advisory logged over 1,150 adverse event reports tied to compounded semaglutide through 31 Oct 2026 and warns against semaglutide salt forms.",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     }
   ],
-  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637",
-  "sourceTitle": "Drugs@FDA: Semaglutide (NDA 209637)",
-  "checkedDate": "2026-12-01",
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215256",
+  "sourceTitle": "Drugs@FDA: Wegovy (Semaglutide, NDA 215256)",
+  "checkedDate": "2026-12-03",
   "changeLog": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "field": "checkedDate",
-      "from": "Unverified",
-      "to": "Verified approved prescription status (NDA 209637 / NDA 215256)",
-      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215256",
-      "summary": "Initial sample baseline check recorded for Stage 3 seed verification."
+      "from": "Sample baseline check",
+      "to": "Verified 2026 prescribing labels (injectable and oral Wegovy/Ozempic/Rybelsus) and unapproved GLP-1 safety advisory",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "summary": "Confirmed approved indications including MASH F2-F3, chronic kidney disease in type 2 diabetes, oral Wegovy 25 mg, Wegovy 7.2 mg injection, and over 1,150 adverse event reports tied to compounded semaglutide through Oct 2026."
+    },
+    {
+      "date": "2026-06-30",
+      "field": "fdaStatus",
+      "from": "Injectable Wegovy 2.4 mg only",
+      "to": "Updated Wegovy label adding oral tablets (up to 25 mg daily), 7.2 mg injection option, and MASH F2-F3 indication",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+      "summary": "DailyMed prescribing label reflects expanded Wegovy formulations and indications."
     }
   ],
   "status": "published",
-  "sample": true
+  "sample": false
 }

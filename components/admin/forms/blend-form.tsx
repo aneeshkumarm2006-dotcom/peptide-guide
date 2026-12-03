@@ -23,7 +23,10 @@ import {
 } from "@/components/admin/form-helpers";
 import { MarkdownEditor } from "@/components/admin/markdown-editor";
 import { PublishPanel } from "@/components/admin/publish-panel";
-import { SingleReferencePicker } from "@/components/admin/reference-picker";
+import {
+  MultiReferencePicker,
+  SingleReferencePicker,
+} from "@/components/admin/reference-picker";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
@@ -40,7 +43,11 @@ import { blendToChecklistInput } from "@/lib/admin/checklist-mappers";
 import { runPrePublishChecklist } from "@/lib/admin/pre-publish";
 import type { AdminReferenceBundle } from "@/lib/admin/queries";
 import type { AutoLinkEntry } from "@/lib/data/types";
-import { blendSchema, type ContentStatus } from "@/lib/schemas/index";
+import {
+  BLEND_MAX_COMPONENTS,
+  blendSchema,
+  type ContentStatus,
+} from "@/lib/schemas/index";
 
 interface BlendFormValues {
   name: string;
@@ -50,6 +57,8 @@ interface BlendFormValues {
   components: Array<{ peptide: string; mg: number }>;
   commonVialSizes: string[];
   notes: string;
+  combinationEvidence: string;
+  studies: string[];
   faqs: Array<{ question: string; answer: string }>;
   author: string | null;
   reviewer: string | null;
@@ -94,6 +103,8 @@ export function BlendForm({
       ],
       commonVialSizes: initialData.commonVialSizes ?? [],
       notes: initialData.notes ?? "",
+      combinationEvidence: initialData.combinationEvidence ?? "",
+      studies: initialData.studies ?? [],
       faqs: initialData.faqs ?? [],
       author: initialData.author ?? null,
       reviewer: initialData.reviewer ?? null,
@@ -118,6 +129,7 @@ export function BlendForm({
           metaDescription: watched.metaDescription,
           summary: watched.summary,
           notes: watched.notes,
+          combinationEvidence: watched.combinationEvidence,
           faqs: (watched.faqs ?? []).map((f) => ({
             question: f.question ?? "",
             answer: f.answer ?? "",
@@ -228,7 +240,7 @@ export function BlendForm({
           backHref="/admin/blends"
           backLabel="Blends"
           title={id ? "Edit blend" : "New blend"}
-          subtitle="Multi-peptide blend containing 2–6 component peptides."
+          subtitle="Multi-peptide blend containing 2–4 component peptides."
           feedback={feedback}
           sidebar={
             <PublishPanel
@@ -355,7 +367,7 @@ export function BlendForm({
 
           <Card>
             <CardHeader>
-              <CardTitle>Component peptides (2–6)</CardTitle>
+              <CardTitle>Component peptides (2–4)</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               {componentFields.fields.map((item, index) => (
@@ -423,7 +435,7 @@ export function BlendForm({
                 variant="light"
                 shape="compact"
                 size="compact"
-                disabled={componentFields.fields.length >= 6}
+                disabled={componentFields.fields.length >= BLEND_MAX_COMPONENTS}
                 onClick={() => componentFields.append({ peptide: "", mg: 5 })}
               >
                 <Plus className="h-3.5 w-3.5" aria-hidden="true" />
@@ -449,6 +461,47 @@ export function BlendForm({
                       onChange={field.onChange}
                       autoLinks={autoLinks}
                       ariaLabel="Blend Markdown notes"
+                    />
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle>Evidence for the combination</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <FormField
+                control={form.control}
+                name="combinationEvidence"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>What is known about the mix itself</FormLabel>
+                    <FormControl>
+                      <Textarea
+                        rows={4}
+                        placeholder="Leave empty when no study has tested this combination. The page then says so."
+                        {...field}
+                      />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              <FormField
+                control={form.control}
+                name="studies"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Studies of the combination</FormLabel>
+                    <MultiReferencePicker
+                      values={field.value}
+                      onChange={field.onChange}
+                      options={references.studies}
+                      placeholder="Search studies by title, short name, or PMID..."
                     />
                     <FormMessage />
                   </FormItem>

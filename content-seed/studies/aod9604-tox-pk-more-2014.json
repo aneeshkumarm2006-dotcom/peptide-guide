@@ -1,0 +1,15 @@
+{
+  "title": "Safety and Metabolism of AOD9604, a Novel Nutraceutical Ingredient for Improved Metabolic Health",
+  "slug": "aod9604-tox-pk-more-2014",
+  "shortName": "Moré & Kenley (J Endocrinol Metab)",
+  "authors": "Moré MI, Kenley D",
+  "journal": "J Endocrinol Metab",
+  "year": 2014,
+  "type": "Animal",
+  "sampleSize": "Rats, monkeys, 6 pigs",
+  "finding": "In non-clinical toxicology and pharmacokinetic studies, AOD9604 showed no genotoxicity in Ames, CHO chromosomal aberration, or rat micronucleus assays, no major organ toxicity across 6-month rat and 9-month monkey oral gavage studies, and a roughly 3-minute plasma half-life after intravenous injection in pigs due to rapid enzymatic cleavage.",
+  "pmid": null,
+  "doi": "10.14740/jem213w",
+  "peptides": ["aod-9604"],
+  "sample": false
+}

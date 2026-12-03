@@ -1,0 +1,15 @@
+{
+  "title": "HPLC analysis and purification of peptides.",
+  "slug": "mant-hplc-peptides-2007",
+  "shortName": "Mant 2007 (HPLC of peptides)",
+  "authors": "Mant CT, Chen Y, Yan Z, et al.",
+  "journal": "Methods Mol Biol",
+  "year": 2007,
+  "type": "Observational",
+  "sampleSize": "Methods review",
+  "finding": "Methods review covering the main HPLC modes used for peptides (size-exclusion, ion-exchange and reversed-phase), describing HPLC as extremely versatile for isolating and purifying peptides and as a tool for characterising their structure.",
+  "pmid": "18604941",
+  "doi": "10.1007/978-1-59745-430-8_1",
+  "peptides": [],
+  "sample": false
+}

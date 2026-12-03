@@ -1,0 +1,17 @@
+{
+  "title": "Oxytocin: physiology, pharmacology, and clinical application for labor management",
+  "slug": "oxytocin-labor-review-hermesch-2024",
+  "shortName": "Hermesch et al. (2024)",
+  "authors": "Hermesch AC, Kernberg AS, Layoun VR, et al.",
+  "journal": "Am J Obstet Gynecol",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "Obstetric pharmacology clinical review",
+  "finding": "Reviewed clinical trials of titrated IV oxytocin regimens in labour management, noting active management and high-dose protocols can shorten labour and reduce chorioamnionitis without raising caesarean or neonatal morbidity rates when closely monitored.",
+  "pmid": "37460365",
+  "doi": "10.1016/j.ajog.2023.06.041",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

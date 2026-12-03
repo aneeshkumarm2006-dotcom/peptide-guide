@@ -17,6 +17,9 @@ import {
   type SideEffectItem,
   type StudyDoseRange,
   type FaqItemInput,
+  type HalfLifeData,
+  type MixedShelfLife,
+  type PerVialNote,
 } from "@/lib/schemas/index";
 import { faqItemSubSchema } from "@/lib/models/shared";
 
@@ -51,6 +54,11 @@ export interface PeptideDocument {
   regulatoryEntry: Types.ObjectId | null;
   priceRanges: PriceRange[];
   priceCheckedDate: Date | null;
+  costNotes?: string;
+  costMetaDescription?: string;
+  halfLifeData: HalfLifeData | null;
+  mixedShelfLife: MixedShelfLife[];
+  perVialNotes: PerVialNote[];
   legalAccessSummary?: string;
   goals: Types.ObjectId[];
   relatedPeptides: Types.ObjectId[];
@@ -118,6 +126,46 @@ const priceRangeSubSchema = new Schema(
     highUsd: { type: Number, required: true, min: 0 },
     unit: { type: String, required: true, trim: true },
     notes: { type: String, trim: true },
+    sourceUrl: { type: String, trim: true },
+    sourceLabel: { type: String, trim: true },
+  },
+  { _id: false },
+);
+
+const halfLifeDataSubSchema = new Schema(
+  {
+    hours: { type: Number, required: true, min: 0.0001, max: 100000 },
+    citation: { type: String, required: true, trim: true },
+    sourceUrl: { type: String, trim: true },
+    pmid: { type: String, trim: true },
+    doi: { type: String, trim: true },
+    notes: { type: String, trim: true },
+  },
+  { _id: false },
+);
+
+const mixedShelfLifeSubSchema = new Schema(
+  {
+    condition: { type: String, required: true, trim: true },
+    days: { type: Number, required: true, min: 0.0001, max: 3650 },
+    citation: { type: String, required: true, trim: true },
+    sourceUrl: { type: String, trim: true },
+    pmid: { type: String, trim: true },
+    doi: { type: String, trim: true },
+    notes: { type: String, trim: true },
+  },
+  { _id: false },
+);
+
+const perVialNoteSubSchema = new Schema(
+  {
+    vialMg: { type: Number, required: true, min: 0.001 },
+    waterMl: { type: Number, min: 0.01 },
+    targetDoseMcg: { type: Number, min: 0.01 },
+    syringeType: { type: String, enum: SYRINGE_TYPES },
+    metaDescription: { type: String, trim: true, maxlength: 320 },
+    notes: { type: String, trim: true, default: "" },
+    status: { type: String, enum: CONTENT_STATUSES, default: "draft" },
   },
   { _id: false },
 );
@@ -192,6 +240,11 @@ const peptideMongooseSchema = new Schema<PeptideDocument>(
     },
     priceRanges: { type: [priceRangeSubSchema], default: [] },
     priceCheckedDate: { type: Date, default: null },
+    costNotes: { type: String, trim: true },
+    costMetaDescription: { type: String, trim: true, maxlength: 320 },
+    halfLifeData: { type: halfLifeDataSubSchema, default: null },
+    mixedShelfLife: { type: [mixedShelfLifeSubSchema], default: [] },
+    perVialNotes: { type: [perVialNoteSubSchema], default: [] },
     legalAccessSummary: { type: String, trim: true },
     goals: [{ type: Schema.Types.ObjectId, ref: "Goal" }],
     relatedPeptides: [{ type: Schema.Types.ObjectId, ref: "Peptide" }],

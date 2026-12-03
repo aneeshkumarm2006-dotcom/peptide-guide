@@ -1,0 +1,17 @@
+{
+  "title": "Pharmacokinetics of thymosin alpha1 after subcutaneous injection of three different formulations in healthy volunteers",
+  "slug": "ta1-pk-humans-rost-1999",
+  "shortName": "Rost et al. (1999)",
+  "authors": "Rost KL, Wierich W, Masayuki F, et al.",
+  "journal": "Int J Clin Pharmacol Ther",
+  "year": 1999,
+  "type": "RCT",
+  "sampleSize": "9 healthy adult volunteers (3-way crossover PK)",
+  "finding": "Single and 5-day subcutaneous 900 mcg/m2 doses across three thymosin alpha-1 formulations showed rapid absorption (Tmax 1-2 h), Cmax 30-80 mcg/L, extracellular distribution (30-40 L), short elimination half-life under 3 hours (1.8-2.6 h), and no accumulation with daily dosing.",
+  "pmid": "10027483",
+  "doi": null,
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

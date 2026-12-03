@@ -1,0 +1,15 @@
+{
+  "title": "New Insulin Delivery Recommendations",
+  "slug": "frid-insulin-delivery-recommendations-2016",
+  "shortName": "Frid et al. (Mayo Clin Proc)",
+  "authors": "Frid AH, Kreugel G, Grassi G, et al.",
+  "journal": "Mayo Clin Proc",
+  "year": 2016,
+  "type": "Observational",
+  "sampleSize": "Consensus recommendations from 183 diabetes experts",
+  "finding": "The panel recommends the shortest needles (4 mm pen needles and 6 mm syringe needles) as first choice, says intramuscular injection should be avoided, especially with long-acting insulins because severe hypoglycaemia may result, and states that lipohypertrophy distorts insulin absorption, so injections should not be given into these lesions and correct site rotation helps prevent them.",
+  "pmid": "27594187",
+  "doi": "10.1016/j.mayocp.2016.06.010",
+  "peptides": [],
+  "sample": false
+}

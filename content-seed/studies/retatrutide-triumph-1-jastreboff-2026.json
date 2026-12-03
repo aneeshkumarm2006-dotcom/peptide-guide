@@ -1,0 +1,15 @@
+{
+  "title": "Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity",
+  "slug": "retatrutide-triumph-1-jastreboff-2026",
+  "shortName": "TRIUMPH-1 (Jastreboff et al.)",
+  "authors": "Jastreboff AM, Kaplan LM, Davies MJ, et al.",
+  "journal": "N Engl J Med",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "2,339",
+  "finding": "Over 80 weeks in adults with obesity without diabetes, once-weekly retatrutide achieved mean body-weight changes of -17.6% (4 mg), -23.7% (9 mg), and -25.0% (12 mg) versus -3.9% with placebo (P<0.001 for 9 mg and 12 mg), alongside reductions in knee osteoarthritis WOMAC pain scores (n=574) and sleep apnoea AHI events (n=243).",
+  "pmid": "42814954",
+  "doi": "10.1056/NEJMoa2604169",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

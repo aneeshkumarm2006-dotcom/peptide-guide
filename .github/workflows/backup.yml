@@ -1,0 +1,44 @@
+# Weekly logical backup of the production database (Atlas also keeps its own
+# snapshots; this is an independent copy you control).
+#
+# Needs one repository secret:
+#   MONGODB_URI_BACKUP  connection string for a read-only Atlas user on peptide-prod
+#
+# The dump is gzipped and kept as a private workflow artifact for 28 days.
+# Download it from the run page to restore with `mongorestore --gzip --archive=<file>`.
+name: Weekly database backup
+
+on:
+  schedule:
+    - cron: "0 3 * * 0" # Sundays 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mongodump:
+    runs-on: ubuntu-22.04 # matches the ubuntu2204 database-tools build below
+    timeout-minutes: 30
+    steps:
+      - name: Install MongoDB Database Tools
+        run: |
+          curl -fsSL -o tools.tgz https://fastdl.mongodb.org/tools/db/mongodb-database-tools-ubuntu2204-x86_64-100.10.0.tgz
+          tar -xzf tools.tgz
+          echo "$PWD/mongodb-database-tools-ubuntu2204-x86_64-100.10.0/bin" >> "$GITHUB_PATH"
+
+      - name: Dump the database
+        env:
+          MONGODB_URI_BACKUP: ${{ secrets.MONGODB_URI_BACKUP }}
+        run: |
+          test -n "$MONGODB_URI_BACKUP" || { echo "MONGODB_URI_BACKUP secret is not set"; exit 1; }
+          mongodump --uri "$MONGODB_URI_BACKUP" --gzip --archive="peptide-prod-$(date -u +%F).archive.gz"
+          ls -lh peptide-prod-*.archive.gz
+
+      - name: Keep the archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: peptide-prod-backup
+          path: peptide-prod-*.archive.gz
+          retention-days: 28
+          if-no-files-found: error

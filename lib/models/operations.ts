@@ -120,6 +120,7 @@ export interface SubscriberDocument {
   email: string;
   status: SubscriberStatus;
   confirmToken: string | null;
+  confirmTokenExpiresAt: Date | null;
   unsubscribeToken: string;
   sourcePage?: string;
   confirmedAt: Date | null;
@@ -138,6 +139,7 @@ const subscriberMongooseSchema = new Schema<SubscriberDocument>(
       required: true,
     },
     confirmToken: { type: String, trim: true, default: null },
+    confirmTokenExpiresAt: { type: Date, default: null },
     unsubscribeToken: { type: String, required: true, trim: true },
     sourcePage: { type: String, trim: true, maxlength: 500 },
     confirmedAt: { type: Date, default: null },
@@ -154,6 +156,7 @@ subscriberMongooseSchema.index(
   { confirmToken: 1 },
   { partialFilterExpression: { confirmToken: { $type: "string" } } },
 );
+subscriberMongooseSchema.index({ unsubscribeToken: 1 });
 subscriberMongooseSchema.index({ status: 1 });
 
 export const SubscriberModel: Model<SubscriberDocument> =

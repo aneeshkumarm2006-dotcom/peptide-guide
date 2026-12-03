@@ -1,0 +1,63 @@
+{
+  "peptide": "thymosin-alpha-1",
+  "slug": "thymosin-alpha-1",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved synthetic 28-amino-acid peptide (thymalfasin); listed on the official compounding safety-risks page under substances previously placed in Category 2 whose nominations were withdrawn, citing significant immunogenicity risk, peptide-related impurities, API characterisation complexities, and inadequate safety data. On 4 December 2024, the Pharmacy Compounding Advisory Committee voted 17 to 4 against placing both thymosin alpha-1 free base and acetate on the 503A bulks list. Four historical orphan drug designations represent development incentives only and do not constitute approval.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the statutory 503A bulks list, not a component of an approved drug, and not among the six peptides in the appendix to the October 2026 draft HHS 503A enforcement-discretion policy. Previously in Category 2 before nomination withdrawal; on 4 December 2024, PCAC voted 17 No to 4 Yes against adding thymosin alpha-1 free base and 17 No to 4 Yes against adding thymosin alpha-1 acetate to the 503A bulks list (minutes approved 21 February 2025).",
+  "compounding503B": "Listed as Thymosin alpha-1 in 503B Category 3 (Bulk Drug Substances Nominated Without Adequate Support) on the 21 March 2025 categories list; not eligible for 503B outsourcing-facility compounding.",
+  "compoundingSummary": "Unapproved; safety-risks listing (withdrawn Category 2), 17-4 PCAC vote against 503A inclusion (Dec 2024), 503B Category 3, and not among the six peptides in the Oct 2026 draft HHS policy",
+  "rxRequired": false,
+  "wadaStatus": "Not named on the 2026 WADA Prohibited List (distinct from S2-prohibited thymosin beta-4 / TB-500). S0 (Non-Approved Substances) applies only to substances with no governmental approval anywhere, and thymalfasin is reported as approved in some jurisdictions (per the regulator's briefing, not independently verified), so S0 is not assumed to apply. Athletes should confirm with their anti-doping organisation",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "Not FDA-approved (four historical FDA orphan drug designations are development incentives only, not marketing approval). FDA safety-risks page (current as of 22 Apr 2026) lists Thymosin-alpha 1 (Ta1) under bulk drug substances nominated but withdrawn (previously Category 2), citing significant immunogenicity risk, peptide-related impurities, API characterization complexities, and inadequate safety data. Following FDA's 15 Nov 2024 scientific evaluation across 13 proposed uses, the Pharmacy Compounding Advisory Committee voted 17 No to 4 Yes on 4 Dec 2024 against placing either Ta1 free base or Ta1 acetate on the 503A Bulks List (final summary minutes approved 21 Feb 2025). Listed in 503B Category 3 (nominated without adequate support) on the 21 Mar 2025 503B categories PDF and not among the six peptides in the appendix to the October 2026 draft HHS policy.",
+      "sourceUrl": "https://www.fda.gov/media/185642/download"
+    },
+    {
+      "region": "International markets",
+      "note": "FDA's 15 November 2024 briefing cites a 2014 company annual report saying thymalfasin (Zadaxin) is approved in countries across the Asia-Pacific, Latin America, Eastern Europe and Middle East regions, mainly for chronic hepatitis B and as an influenza-vaccine adjuvant, and notes approvals listed in Italy, India and Hong Kong; FDA could not independently verify these approvals. No monograph exists in the European or Japanese pharmacopoeias, and FDA records an EMA orphan designation for hepatocellular carcinoma, which is not a marketing authorisation.",
+      "sourceUrl": "https://www.fda.gov/media/183820/download"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified FDA safety-risks listing (Apr 2026), 503B Category 3 status (Mar 2025), 17-4 PCAC vote against 503A inclusion (Dec 2024), absence from the Oct 2026 draft HHS policy appendix, and 2026 WADA status",
+      "sourceUrl": "https://www.fda.gov/media/185642/download",
+      "summary": "Confirmed Thymosin Alpha-1 remains unapproved, excluded from 503A and 503B compounding, and not among the six peptides in the October 2026 draft HHS policy."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Category 2 interim listing",
+      "to": "Retained on compounding safety-risks page under substances nominated but withdrawn",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Updated compounding safety-risks page retains Thymosin-alpha 1 (Ta1) warning of significant immunogenicity risk, peptide-related impurities, API characterisation complexities, and inadequate safety data."
+    },
+    {
+      "date": "2025-03-21",
+      "field": "compounding503B",
+      "from": "Prior 503B interim categories listing",
+      "to": "Listed in 503B Category 3 (Bulk Drug Substances Nominated Without Adequate Support)",
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Updated 503B nominated bulk drug substances list places Thymosin alpha-1 in Category 3."
+    },
+    {
+      "date": "2024-12-04",
+      "field": "compounding503A",
+      "from": "FDA scientific review recommending against 503A inclusion (15 Nov 2024 briefing)",
+      "to": "PCAC voted 17 No to 4 Yes against adding both Ta1 free base and Ta1 acetate to the 503A Bulks List",
+      "sourceUrl": "https://www.fda.gov/media/185642/download",
+      "summary": "Majority of PCAC members agreed evidence failed to demonstrate compelling clinical effectiveness or adequate characterisation/safety for 13 evaluated uses; final minutes approved 21 February 2025."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

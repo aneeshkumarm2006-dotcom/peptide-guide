@@ -1,0 +1,17 @@
+{
+  "title": "A second dose of kisspeptin-54 improves oocyte maturation in women at high risk of ovarian hyperstimulation syndrome: a Phase 2 randomized controlled trial",
+  "slug": "kisspeptin-ivf-double-dose-abbara-2017",
+  "shortName": "Abbara et al. (Phase 2 double-dose RCT)",
+  "authors": "Abbara A, Clarke S, Islam R, et al.",
+  "journal": "Hum Reprod",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "62 high-OHSS-risk IVF women",
+  "finding": "Adding a second 9.6 nmol/kg SC kisspeptin-54 dose 10 hours after the first raised the share reaching >=60% oocyte yield from 45% (14/31) to 71% (21/31; P = 0.042) with 0% moderate OHSS in the double-dose group.",
+  "pmid": "28854728",
+  "doi": "10.1093/humrep/dex253",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

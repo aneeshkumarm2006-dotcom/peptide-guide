@@ -1,0 +1,17 @@
+{
+  "title": "Intranasal Oxytocin: Myths and Delusions",
+  "slug": "oxytocin-myths-leng-2016",
+  "shortName": "Leng & Ludwig (2016)",
+  "authors": "Leng G, Ludwig M",
+  "journal": "Biol Psychiatry",
+  "year": 2016,
+  "type": "Observational",
+  "sampleSize": "Pharmacological critique",
+  "finding": "Highlighted that only a tiny fraction of intranasally sprayed oxytocin enters cerebrospinal fluid while peripheral blood reaches supraphysiological levels, urging preregistration, dose-response trials, and peripheral antagonist controls.",
+  "pmid": "26049207",
+  "doi": "10.1016/j.biopsych.2015.05.003",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

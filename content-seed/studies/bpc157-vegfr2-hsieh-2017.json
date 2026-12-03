@@ -1,0 +1,15 @@
+{
+  "title": "Therapeutic potential of pro-angiogenic BPC157 is associated with VEGFR2 activation and up-regulation",
+  "slug": "bpc157-vegfr2-hsieh-2017",
+  "shortName": "Hsieh et al. (J Mol Med)",
+  "authors": "Hsieh MJ, Liu HT, Wang CN, et al.",
+  "journal": "J Mol Med (Berl)",
+  "year": 2017,
+  "type": "Animal",
+  "sampleSize": "Rats, CAM & endothelial cells",
+  "finding": "BPC-157 accelerated blood-flow recovery and vessel density in rat hind-limb ischaemia and upregulated vascular endothelial growth factor receptor 2 (VEGFR2) expression, internalisation, and VEGFR2-Akt-eNOS signalling in vascular endothelial cells.",
+  "pmid": "27847966",
+  "doi": "10.1007/s00109-016-1488-y",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

@@ -7,6 +7,13 @@ import {
   slugSchema,
 } from "@/lib/schemas/common";
 
+/**
+ * A blend holds 2 to 4 peptides. Four is the most `calculateBlend` accepts
+ * (`MAX_BLEND_PEPTIDES` in `lib/calc/blend.ts`), so the schema stops there too.
+ */
+export const BLEND_MIN_COMPONENTS = 2;
+export const BLEND_MAX_COMPONENTS = 4;
+
 const blendBaseFields = {
   name: z.string().trim().min(1, "Blend name is required"),
   slug: slugSchema,
@@ -14,6 +21,11 @@ const blendBaseFields = {
   metaDescription: z.string().trim().max(320).optional(),
   commonVialSizes: z.array(z.string().trim().min(1)).default([]),
   notes: z.string().trim().min(1, "Blend notes (Markdown) are required"),
+  /**
+   * What is known about the combination itself, as plain text. Leave empty
+   * when no study has tested it: the page then says so.
+   */
+  combinationEvidence: z.string().trim().optional(),
   faqs: z.array(faqItemSchema).default([]),
   lastReviewed: nullableDateSchema.default(null),
   status: contentStatusSchema.default("draft"),
@@ -34,8 +46,10 @@ export const blendSchema = z.object({
   ...blendBaseFields,
   components: z
     .array(blendComponentSchema)
-    .min(2, "A blend must contain at least 2 peptides")
-    .max(6),
+    .min(BLEND_MIN_COMPONENTS, "A blend must contain at least 2 peptides")
+    .max(BLEND_MAX_COMPONENTS, "A blend can contain at most 4 peptides"),
+  /** Studies that tested the combination itself, not its single ingredients. */
+  studies: z.array(objectIdSchema).default([]),
   author: objectIdSchema.nullable().default(null),
   reviewer: objectIdSchema.nullable().default(null),
 });
@@ -44,8 +58,9 @@ export const blendSeedSchema = z.object({
   ...blendBaseFields,
   components: z
     .array(blendSeedComponentSchema)
-    .min(2, "A blend must contain at least 2 peptides")
-    .max(6),
+    .min(BLEND_MIN_COMPONENTS, "A blend must contain at least 2 peptides")
+    .max(BLEND_MAX_COMPONENTS, "A blend can contain at most 4 peptides"),
+  studies: z.array(slugSchema).default([]),
   author: slugSchema.nullable().default(null),
   reviewer: slugSchema.nullable().default(null),
 });

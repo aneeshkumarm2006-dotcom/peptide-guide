@@ -1,0 +1,15 @@
+{
+  "title": "Relative Efficacy of Minoxidil and the 5-α Reductase Inhibitors in Androgenetic Alopecia Treatment of Male Patients: A Network Meta-analysis",
+  "slug": "alopecia-minoxidil-5ari-gupta-2022",
+  "shortName": "Gupta et al. (2022)",
+  "authors": "Gupta AK, Venkataraman M, Talukder M, et al.",
+  "journal": "JAMA Dermatol",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "23 clinical trials (male androgenetic alopecia)",
+  "finding": "Bayesian network meta-analysis across 23 monotherapy trials ranked oral dutasteride 0.5 mg/day highest for 24-week total hair count, oral minoxidil 5 mg/day highest for 24-week terminal hair count, and oral finasteride 1 to 5 mg/day ahead of topical 2% and 5% minoxidil at 48 weeks.",
+  "pmid": "35107565",
+  "doi": "10.1001/jamadermatol.2021.5743",
+  "peptides": [],
+  "sample": false
+}

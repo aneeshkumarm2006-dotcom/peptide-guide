@@ -1,0 +1,17 @@
+{
+  "title": "Combination therapy with thymosin alpha1 and interferon for the treatment of chronic hepatitis C infection: a randomized, placebo-controlled double-blind trial",
+  "slug": "ta1-hcv-rct-sherman-1998",
+  "shortName": "Sherman et al. (1998)",
+  "authors": "Sherman KE, Sjogren M, Creager RL, et al.",
+  "journal": "Hepatology",
+  "year": 1998,
+  "type": "RCT",
+  "sampleSize": "109 adults with chronic hepatitis C",
+  "finding": "In the pre-direct-acting-antiviral era, adding 1.6 mg SC thymosin alpha-1 twice weekly to interferon increased end-of-treatment ALT normalisation versus interferon alone (37.1% vs 16.2%, P = 0.04; placebo 2.7%) and HCV RNA clearance (37.1% vs 18.9%).",
+  "pmid": "9537454",
+  "doi": "10.1002/hep.510270430",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Pharmacokinetics, distribution, metabolism, and excretion of body-protective compound 157, a potential drug for treating various wounds, in rats and dogs",
+  "slug": "bpc157-pk-he-2022",
+  "shortName": "He et al. (Front Pharmacol)",
+  "authors": "He L, Feng D, Guo H, et al.",
+  "journal": "Front Pharmacol",
+  "year": 2022,
+  "type": "Animal",
+  "sampleSize": "Rats & beagle dogs",
+  "finding": "After single IV and single or repeated IM injections in rats and beagle dogs, prototype BPC-157 showed linear kinetics with an elimination half-life under 30 minutes, mean IM bioavailability of 14% to 19% in rats and 45% to 51% in dogs, rapid proteolysis into amino acids, and excretion via urine and bile.",
+  "pmid": "36588717",
+  "doi": "10.3389/fphar.2022.1026182",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

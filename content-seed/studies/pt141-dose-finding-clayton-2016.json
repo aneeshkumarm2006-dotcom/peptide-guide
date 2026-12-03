@@ -1,0 +1,17 @@
+{
+  "title": "Bremelanotide for female sexual dysfunctions in premenopausal women: a randomized, placebo-controlled dose-finding trial",
+  "slug": "pt141-dose-finding-clayton-2016",
+  "shortName": "Clayton et al. (Phase 2b dose-finding)",
+  "authors": "Clayton AH, Althof SE, Kingsberg S, et al.",
+  "journal": "Womens Health (Lond)",
+  "year": 2016,
+  "type": "RCT",
+  "sampleSize": "327 efficacy population",
+  "finding": "Over 12 weeks, pooled SC bremelanotide 1.25 and 1.75 mg versus placebo increased satisfying sexual events (+0.7 vs +0.2/month, P = 0.018), raised FSFI total score (+3.6 vs +1.9, P = 0.0017), and reduced FSDS-DAO distress (-11.1 vs -6.8, P = 0.0014).",
+  "pmid": "27181790",
+  "doi": "10.2217/whe-2016-0018",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

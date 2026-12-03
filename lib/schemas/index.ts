@@ -8,4 +8,7 @@ export * from "@/lib/schemas/regulatory";
 export * from "@/lib/schemas/person";
 export * from "@/lib/schemas/glossary";
 export * from "@/lib/schemas/post";
+export * from "@/lib/schemas/page";
+export * from "@/lib/schemas/alternative";
 export * from "@/lib/schemas/operations";
+export * from "@/lib/schemas/forms";

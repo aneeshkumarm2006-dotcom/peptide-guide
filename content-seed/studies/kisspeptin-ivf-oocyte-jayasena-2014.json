@@ -1,0 +1,17 @@
+{
+  "title": "Kisspeptin-54 triggers egg maturation in women undergoing in vitro fertilization",
+  "slug": "kisspeptin-ivf-oocyte-jayasena-2014",
+  "shortName": "Jayasena et al. (IVF oocyte trigger)",
+  "authors": "Jayasena CN, Abbara A, Comninos AN, et al.",
+  "journal": "J Clin Invest",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "53 women undergoing IVF",
+  "finding": "A single SC injection of kisspeptin-54 (1.6 to 12.8 nmol/kg) triggered endogenous LH surges and egg maturation across all doses, achieving embryo transfer in 92% (49/53), biochemical pregnancy in 40% (21/53), and clinical pregnancy in 23% (12/53).",
+  "pmid": "25036713",
+  "doi": "10.1172/JCI75730",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

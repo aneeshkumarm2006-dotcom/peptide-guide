@@ -1,0 +1,148 @@
+# CI for My Peptide Guide (techstack §14).
+#
+# verify          every pull request and push to main: typecheck, lint, Vitest, build,
+#                 Playwright (including axe, headers and consent) and Lighthouse CI,
+#                 all against a throwaway Atlas-local MongoDB seeded from content-seed/.
+# preview-smoke   when Vercel reports a successful Preview deployment: the P0 smoke
+#                 spec against that live URL (it needs no database access).
+#
+# No repository secrets are needed for `verify`; every value below is a throwaway
+# CI value. Real credentials only exist in Vercel and in the backup workflow.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  deployment_status:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    if: github.event_name != 'deployment_status'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      mongo:
+        image: mongodb/mongodb-atlas-local:latest
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ ping: 1 })'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      MONGODB_URI: mongodb://localhost:27017/peptide-ci?directConnection=true
+      SITE_URL: http://127.0.0.1:3100
+      # Cloudflare's published always-pass Turnstile test keys.
+      NEXT_PUBLIC_TURNSTILE_SITE_KEY: 1x00000000000000000000AA
+      TURNSTILE_SECRET_KEY: 1x0000000000000000000000000000000AA
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Throwaway secrets for this run
+        run: |
+          echo "SESSION_SECRET=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+          echo "REVALIDATE_SECRET=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Unit tests (Vitest, calculator coverage bar)
+        run: pnpm test
+
+      - name: Seed the CI database
+        run: pnpm seed
+
+      - name: Create the Atlas Search indexes (search e2e needs them)
+        run: pnpm search:setup
+
+      - name: Build
+        run: pnpm build
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Create the admin test fixture
+        run: pnpm create-admin -- --dev-fixture
+
+      - name: Playwright (starts `next start` on 3100 itself)
+        run: pnpm test:e2e
+
+      - name: Lighthouse CI (home, peptide profile, calculator)
+        run: pnpm lighthouse
+
+      - name: Upload Playwright report and traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-results
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7
+
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci/
+          retention-days: 14
+          if-no-files-found: ignore
+
+  preview-smoke:
+    if: >-
+      github.event_name == 'deployment_status' &&
+      github.event.deployment_status.state == 'success' &&
+      github.event.deployment.environment == 'Preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PLAYWRIGHT_BASE_URL: ${{ github.event.deployment_status.environment_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm exec playwright install --with-deps chromium
+
+      - name: Smoke every P0 template on the preview URL
+        run: pnpm exec playwright test tests/e2e/smoke-p0.spec.ts
+
+      - name: Upload Playwright traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-smoke-results
+          path: test-results/
+          retention-days: 7

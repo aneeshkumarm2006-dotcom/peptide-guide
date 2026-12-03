@@ -1,0 +1,15 @@
+{
+  "title": "Why most published research findings are false",
+  "slug": "ioannidis-false-findings-2005",
+  "shortName": "Ioannidis (PLoS Med)",
+  "authors": "Ioannidis JP",
+  "journal": "PLoS Med",
+  "year": 2005,
+  "type": "Observational",
+  "sampleSize": "Methods essay with simulations",
+  "finding": "Essay arguing, with simulations, that a research finding is less likely to be true when studies in a field are smaller, effect sizes are smaller, many relationships are tested with little preselection, designs and outcomes are flexible, financial and other interests are greater, and more teams chase statistical significance. It concludes that for most study designs and settings a claim is more likely to be false than true.",
+  "pmid": "16060722",
+  "doi": "10.1371/journal.pmed.0020124",
+  "peptides": [],
+  "sample": false
+}

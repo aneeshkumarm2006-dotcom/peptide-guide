@@ -1,0 +1,17 @@
+{
+  "title": "A randomized placebo-controlled clinical trial of nicotinamide riboside in obese men: safety, insulin-sensitivity, and lipid-mobilizing effects",
+  "slug": "nad-nr-obese-dollerup-2018",
+  "shortName": "Dollerup et al. (2018)",
+  "authors": "Dollerup OL, Christensen B, Svart M, et al.",
+  "journal": "Am J Clin Nutr",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "40 obese insulin-resistant men",
+  "finding": "Twelve weeks of oral nicotinamide riboside (1,000 mg twice daily) in 40 obese, insulin-resistant men caused no serious adverse events but did not improve clamp insulin sensitivity, endogenous glucose production, glucose disposal or oxidation, resting energy expenditure, lipolysis, lipid oxidation or body composition.",
+  "pmid": "29992272",
+  "doi": "10.1093/ajcn/nqy132",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

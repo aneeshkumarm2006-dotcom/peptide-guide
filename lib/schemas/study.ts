@@ -33,6 +33,14 @@ const studyBaseFields = {
     .optional()
     .default(null),
   url: httpUrlSchema.optional(),
+  /**
+   * Plain-English write-up of the study (Markdown). `/research/{slug}` publishes
+   * only for a study that has one.
+   */
+  summary: z.string().trim().optional(),
+  /** Page headline for the write-up; the study title is used when blank. */
+  summaryHeadline: z.string().trim().max(160).optional(),
+  summaryMetaDescription: z.string().trim().max(320).optional(),
   sample: z.boolean().default(false),
 };
 

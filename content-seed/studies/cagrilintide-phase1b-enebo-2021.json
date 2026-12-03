@@ -1,0 +1,15 @@
+{
+  "title": "Safety, tolerability, pharmacokinetics, and pharmacodynamics of concomitant administration of multiple doses of cagrilintide with semaglutide 2.4 mg for weight management: a randomised, controlled, phase 1b trial",
+  "slug": "cagrilintide-phase1b-enebo-2021",
+  "shortName": "Phase 1b PK/Combination (Enebo et al.)",
+  "authors": "Enebo LB, Berthelsen KK, Kankam M, et al.",
+  "journal": "Lancet",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "96",
+  "finding": "Across 20 weeks in healthy adults with overweight or obesity, once-weekly cagrilintide (0.16 to 4.5 mg) showed an elimination half-life of 159 to 195 hours (median Tmax 24 to 72 hours) without altering semaglutide exposure, and cagrilintide 2.4 mg plus semaglutide 2.4 mg reduced weight by 17.1% versus 9.8% with semaglutide plus placebo.",
+  "pmid": "33894838",
+  "doi": "10.1016/S0140-6736(21)00845-X",
+  "peptides": ["cagrilintide", "semaglutide"],
+  "sample": false
+}

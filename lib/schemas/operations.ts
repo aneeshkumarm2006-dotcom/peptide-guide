@@ -43,6 +43,7 @@ export const subscriberSchema = z.object({
   email: z.string().trim().toLowerCase().pipe(z.email("Valid email is required")),
   status: subscriberStatusSchema.default("pending"),
   confirmToken: z.string().trim().min(16).nullable().default(null),
+  confirmTokenExpiresAt: nullableDateSchema.default(null),
   unsubscribeToken: z.string().trim().min(16),
   sourcePage: z.string().trim().max(500).optional(),
   confirmedAt: nullableDateSchema.default(null),

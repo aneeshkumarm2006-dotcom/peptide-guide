@@ -43,7 +43,8 @@ import {
   revalidateRedirects,
   sortPeptidesApprovedFirst,
 } from "@/lib/data/index";
-import { PeptideModel, RedirectModel } from "@/lib/models/index";
+import { serializeSitePage } from "@/lib/data/serializers";
+import { PeptideModel, RedirectModel, type SitePageDocument } from "@/lib/models/index";
 import {
   clearProxyRedirectCache,
   getCachedProxyRedirectMap,
@@ -151,6 +152,29 @@ describe("Data formatters and computed stats", () => {
       ":::takeaways[Title]\n- One two three\n:::\n\n{{calculator peptide=\"semaglutide\"}}\n\nFour five six.";
     expect(countWords(sample)).toBe(6);
     expect(estimateReadingTimeMinutes(sample)).toBe(1);
+  });
+
+  it("omits internal legalReviewStatus from public SitePageDTO", () => {
+    const fakeDoc: SitePageDocument = {
+      _id: new mongoose.Types.ObjectId(),
+      title: "Privacy policy",
+      slug: "privacy",
+      eyebrow: "Legal",
+      subtitle: "Plain privacy policy.",
+      metaDescription: "Privacy policy summary.",
+      category: "legal",
+      body: "## Overview\n\nMinimal data.",
+      faqs: [],
+      legalReviewStatus: "Draft pending legal review",
+      status: "published",
+      sample: false,
+      createdAt: new Date("2026-12-03T00:00:00.000Z"),
+      updatedAt: new Date("2026-12-03T00:00:00.000Z"),
+    };
+
+    const dto = serializeSitePage(fakeDoc);
+    expect(dto.slug).toBe("privacy");
+    expect("legalReviewStatus" in dto).toBe(false);
   });
 });
 

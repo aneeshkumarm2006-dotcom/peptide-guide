@@ -1,0 +1,17 @@
+{
+  "title": "Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults",
+  "slug": "nad-nr-chronic-martens-2018",
+  "shortName": "Martens et al. (2018)",
+  "authors": "Martens CR, Denman BA, Mazzo MR, et al.",
+  "journal": "Nat Commun",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "24 completers of 30 randomised healthy middle-aged and older adults (crossover)",
+  "finding": "In a 26-week randomised, double-blind, placebo-controlled crossover trial of 24 healthy middle-aged and older adults, chronic oral nicotinamide riboside was well tolerated, stimulated NAD+ metabolism, and gave early signals of lower blood pressure and arterial stiffness that the authors said need further trials.",
+  "pmid": "29599478",
+  "doi": "10.1038/s41467-018-03421-7",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

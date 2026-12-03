@@ -1,0 +1,15 @@
+{
+  "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations.",
+  "slug": "guyatt-grade-2008",
+  "shortName": "Guyatt 2008 (GRADE)",
+  "authors": "Guyatt GH, Oxman AD, Vist GE, et al.",
+  "journal": "BMJ",
+  "year": 2008,
+  "type": "Observational",
+  "sampleSize": "Methods article",
+  "finding": "Introduced the GRADE system for rating the quality of evidence and the strength of recommendations, a single approach designed to replace the inconsistent ratings used across clinical guidelines and increasingly adopted by organisations.",
+  "pmid": "18436948",
+  "doi": "10.1136/bmj.39489.470347.AD",
+  "peptides": [],
+  "sample": false
+}

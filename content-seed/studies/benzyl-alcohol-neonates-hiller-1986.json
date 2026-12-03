@@ -1,0 +1,15 @@
+{
+  "title": "Benzyl alcohol toxicity: impact on mortality and intraventricular hemorrhage among very low birth weight infants",
+  "slug": "benzyl-alcohol-neonates-hiller-1986",
+  "shortName": "Hiller et al. (1986)",
+  "authors": "Hiller JL, Benda GI, Rahatzad M, Allen JR, Culver DH, Carlson CV, Reynolds JW",
+  "journal": "Pediatrics",
+  "year": 1986,
+  "type": "Observational",
+  "sampleSize": "Very low birth weight infants (<1,250 g) over 26 months",
+  "finding": "Discontinuing intravascular solutions preserved with benzyl alcohol in a neonatal intensive care unit reduced mortality in infants under 1,000 g from 80.7% to 45.7% and lowered grade III/IV intraventricular haemorrhage from 46% to 19%.",
+  "pmid": "3515306",
+  "doi": null,
+  "peptides": [],
+  "sample": false
+}

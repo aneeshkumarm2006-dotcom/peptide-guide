@@ -1,0 +1,17 @@
+{
+  "title": "The efficacy of thymosin alpha 1 for severe sepsis (ETASS): a multicenter, single-blind, randomized and controlled trial",
+  "slug": "ta1-etass-sepsis-wu-2013",
+  "shortName": "ETASS (Wu et al., 2013)",
+  "authors": "Wu J, Zhou L, Liu J, et al.",
+  "journal": "Crit Care",
+  "year": 2013,
+  "type": "RCT",
+  "sampleSize": "361 ICU adults with severe sepsis (6 centres)",
+  "finding": "Multicentre single-blind trial reported 28-day mortality of 26.0% on thymosin alpha-1 versus 35.0% in controls (non-stratified P = 0.062; log-rank P = 0.049; RR 0.74) with improved monocyte HLA-DR expression on days 3 and 7 and no serious drug-related adverse events.",
+  "pmid": "23327199",
+  "doi": "10.1186/cc11932",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Delta sleep-inducing peptide crosses the blood-brain-barrier in dogs: some correlations with protein binding",
+  "slug": "dsip-bbb-dogs-banks-1982",
+  "shortName": "Banks et al. (1982)",
+  "authors": "Banks WA, Kastin AJ, Coy DH",
+  "journal": "Pharmacol Biochem Behav",
+  "year": 1982,
+  "type": "Animal",
+  "sampleSize": "Anaesthetised dogs (100 mcg/kg IV bolus)",
+  "finding": "Intact DSIP and desTrp1-DSIP appeared in cerebrospinal fluid after IV bolus dosing with higher CSF/plasma ratios than insulin, consistent with free peptide crossing the blood-brain barrier via a potentially saturable process.",
+  "pmid": "6897451",
+  "doi": "10.1016/0091-3057(82)90486-5",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

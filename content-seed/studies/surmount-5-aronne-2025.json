@@ -1,0 +1,15 @@
+{
+  "title": "Tirzepatide as Compared with Semaglutide for the Treatment of Obesity",
+  "slug": "surmount-5-aronne-2025",
+  "shortName": "SURMOUNT-5 (Aronne et al.)",
+  "authors": "Aronne LJ, Horn DB, le Roux CW, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "751",
+  "finding": "In a 72-week open-label randomised trial in adults with obesity without type 2 diabetes, maximum tolerated tirzepatide (10 mg or 15 mg) achieved -20.2% mean body-weight change versus -13.7% with maximum tolerated semaglutide (1.7 mg or 2.4 mg) (P<0.001) and -18.4 cm versus -13.0 cm in waist circumference (P<0.001).",
+  "pmid": "40353578",
+  "doi": "10.1056/NEJMoa2416394",
+  "peptides": ["semaglutide", "tirzepatide"],
+  "sample": false
+}

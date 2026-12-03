@@ -1,0 +1,17 @@
+{
+  "title": "Degradation and aggregation of delta sleep-inducing peptide (DSIP) and two analogs in plasma and serum",
+  "slug": "dsip-serum-degradation-graf-1987",
+  "shortName": "Graf et al. (1987)",
+  "authors": "Graf MV, Saegesser B, Schoenenberger GA",
+  "journal": "Peptides",
+  "year": 1987,
+  "type": "In vitro",
+  "sampleSize": "Human and rat blood/serum stability assays",
+  "finding": "Incubating DSIP in human or rat blood released products that co-eluted with free tryptophan, with formation depending on temperature, time and species; two analogues degraded more slowly and formed complexes, and the authors concluded the rapid disappearance of injected DSIP reflects degradation.",
+  "pmid": "3628078",
+  "doi": "10.1016/0196-9781(87)90031-3",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

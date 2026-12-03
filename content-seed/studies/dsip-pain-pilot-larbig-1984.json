@@ -1,0 +1,17 @@
+{
+  "title": "Therapeutic effects of delta-sleep-inducing peptide (DSIP) in patients with chronic, pronounced pain episodes. A clinical pilot study",
+  "slug": "dsip-pain-pilot-larbig-1984",
+  "shortName": "Larbig et al. (1984)",
+  "authors": "Larbig W, Gerber WD, Kluck M, et al.",
+  "journal": "Eur Neurol",
+  "year": 1984,
+  "type": "Observational",
+  "sampleSize": "7 patients with chronic pronounced pain episodes",
+  "finding": "Pilot in 7 patients with migraine, vasomotor headache, chronic tinnitus and psychogenic pain: pain levels fell significantly in 6 of 7 after IV DSIP on 5 consecutive days followed by 5 injections every 48 to 72 hours, with a significant fall in depressive symptoms, compared with each patient's own baseline period.",
+  "pmid": "6548970",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

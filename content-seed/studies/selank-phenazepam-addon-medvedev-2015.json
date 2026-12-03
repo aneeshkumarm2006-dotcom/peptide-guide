@@ -1,0 +1,17 @@
+{
+  "title": "[Optimization of the treatment of anxiety disorders with selank]",
+  "slug": "selank-phenazepam-addon-medvedev-2015",
+  "shortName": "Medvedev et al. (2015)",
+  "authors": "Medvedev VE, Tereshchenko ON, Kost NV, et al.",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "70 patients with anxiety-spectrum disorders (40 combo, 30 monotherapy)",
+  "finding": "Adding Selank to phenazepam produced earlier HDRS improvement and fewer benzodiazepine side effects on the UKU scale (sedation, attention/memory impairment, asthenia, sexual dysfunction, orthostasis) than phenazepam monotherapy.",
+  "pmid": "26356395",
+  "doi": "10.17116/jnevro20151156133-40",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

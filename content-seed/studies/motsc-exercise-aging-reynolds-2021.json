@@ -1,0 +1,17 @@
+{
+  "title": "MOTS-c is an exercise-induced mitochondrial-encoded regulator of age-dependent physical decline and muscle homeostasis",
+  "slug": "motsc-exercise-aging-reynolds-2021",
+  "shortName": "Reynolds et al. (2021, Nat Commun)",
+  "authors": "Reynolds JC, Lai RW, Woodhead JST, et al.",
+  "journal": "Nat Commun",
+  "year": 2021,
+  "type": "Animal",
+  "sampleSize": "Young, middle-aged & aged mice + human exercise biopsy cohort",
+  "finding": "Acute exercise raised endogenous MOTS-c in human skeletal muscle and circulation, while exogenous IP MOTS-c improved treadmill performance across mouse ages and late-life intermittent dosing (starting at 23.5 months, 3x/week) extended physical capacity and healthspan.",
+  "pmid": "33473109",
+  "doi": "10.1038/s41467-020-20790-0",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

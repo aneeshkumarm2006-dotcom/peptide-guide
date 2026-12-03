@@ -1,0 +1,15 @@
+{
+  "title": "Trends in peptide drug discovery",
+  "slug": "peptide-drug-discovery-muttenthaler-2021",
+  "shortName": "Muttenthaler et al. (2021)",
+  "authors": "Muttenthaler M, King GF, Adams DJ, Alewood PF",
+  "journal": "Nat Rev Drug Discov",
+  "year": 2021,
+  "type": "Observational",
+  "sampleSize": "Perspective review of >80 marketed peptide therapeutics",
+  "finding": "Reviewed more than 80 marketed peptide therapeutics since insulin, examining medicinal-chemistry strategies used to overcome short native plasma half-lives and oral breakdown while retaining receptor selectivity.",
+  "pmid": "33536635",
+  "doi": "10.1038/s41573-020-00135-8",
+  "peptides": [],
+  "sample": false
+}

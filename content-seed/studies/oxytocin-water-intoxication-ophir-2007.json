@@ -1,0 +1,17 @@
+{
+  "title": "Water intoxication-a dangerous condition in labor and delivery rooms",
+  "slug": "oxytocin-water-intoxication-ophir-2007",
+  "shortName": "Ophir et al. (2007)",
+  "authors": "Ophir E, Solt I, Odeh M, et al.",
+  "journal": "Obstet Gynecol Surv",
+  "year": 2007,
+  "type": "Observational",
+  "sampleSize": "Obstetric clinical review",
+  "finding": "Detailed how oxytocin structural similarity to vasopressin causes antidiuretic water retention and acute hyponatraemia (water intoxication) during prolonged hypotonic fluid infusion in labour, placing both mother and neonate at risk of seizures.",
+  "pmid": "17925046",
+  "doi": "10.1097/01.ogx.0000286583.98141.a2",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

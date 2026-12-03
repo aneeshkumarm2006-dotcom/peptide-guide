@@ -1,0 +1,15 @@
+{
+  "title": "Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: A histopathological and biomechanical study",
+  "slug": "bpc157-tb500-achilles-rat-bicer-2026",
+  "shortName": "Biçer et al. (Jt Dis Relat Surg)",
+  "authors": "Biçer O, Adanir O, Güleryüz Y, et al.",
+  "journal": "Jt Dis Relat Surg",
+  "year": 2026,
+  "type": "Animal",
+  "sampleSize": "32 rats (8 per group)",
+  "finding": "In rats with a transected and repaired Achilles tendon, four weeks of intraperitoneal BPC-157 (10 mcg/kg per day), TB-500 (60 mcg/kg per day) or both together were compared with no treatment. TB-500 alone raised maximum load to failure, and TB-500 and the combination lowered tendon degeneration scores. The combination gave no added benefit over either peptide alone.",
+  "pmid": "42542926",
+  "doi": "10.52312/jdrs.2026.2951",
+  "peptides": ["bpc-157", "tb-500"],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "A pro-diabetogenic mtDNA polymorphism in the mitochondrial-derived peptide, MOTS-c",
+  "slug": "motsc-k14q-diabetes-zempo-2021",
+  "shortName": "Zempo et al. (2021)",
+  "authors": "Zempo H, Kim SJ, Fuku N, et al.",
+  "journal": "Aging (Albany NY)",
+  "year": 2021,
+  "type": "Observational",
+  "sampleSize": "27,527 humans across 3 cohorts + HFD mice",
+  "finding": "Meta-analysis of 27,527 adults linked the K14Q (m.1382A>C) MOTS-c variant to higher type 2 diabetes prevalence in sedentary men (not women), and mutant K14Q-MOTS-c lost the weight-lowering and glucose-sensitising effects of wild-type MOTS-c in male HFD mice.",
+  "pmid": "33468709",
+  "doi": "10.18632/aging.202529",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "[The efficacy of semax in the tretament of patients at different stages of ischemic stroke]",
+  "slug": "semax-stroke-bdnf-gusev-2018",
+  "shortName": "Gusev et al. (2018)",
+  "authors": "Gusev EI, Martynov MY, Kostenko EV, et al.",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 2018,
+  "type": "Observational",
+  "sampleSize": "110 post-ischaemic stroke patients",
+  "finding": "In 110 patients after ischaemic stroke, two 10-day courses of Semax (6,000 mcg/day, 20-day interval) were associated with higher plasma BDNF that stayed high through the study and with faster and better recovery on the Barthel index than in patients not given Semax; early rehabilitation also correlated with better motor recovery.",
+  "pmid": "29798983",
+  "doi": "10.17116/jnevro20181183261-68",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

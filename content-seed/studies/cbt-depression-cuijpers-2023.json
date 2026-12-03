@@ -1,0 +1,15 @@
+{
+  "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients",
+  "slug": "cbt-depression-cuijpers-2023",
+  "shortName": "Cuijpers et al. (2023)",
+  "authors": "Cuijpers P, Miguel C, Harrer M, et al.",
+  "journal": "World Psychiatry",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "409 RCTs (52,702 patients)",
+  "finding": "Cognitive behavioural therapy produced moderate-to-large reductions in depression versus control conditions (Hedges g 0.79, 95% CI 0.70-0.89), matched pharmacotherapy in the short term, outperformed pharmacotherapy alone at 6 to 12 months (g 0.34), and improved outcomes further when combined with medication.",
+  "pmid": "36640411",
+  "doi": "10.1002/wps.21069",
+  "peptides": [],
+  "sample": false
+}

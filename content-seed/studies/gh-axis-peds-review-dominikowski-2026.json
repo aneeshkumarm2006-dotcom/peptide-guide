@@ -1,0 +1,15 @@
+{
+  "title": "The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration",
+  "slug": "gh-axis-peds-review-dominikowski-2026",
+  "shortName": "Dominikowski et al. (Front Endocrinol)",
+  "authors": "Dominikowski A, Rękoś Z, Olejarz M, et al.",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Evidence synthesis",
+  "finding": "Contrasted peer-reviewed clinical evidence with online self-administration protocols for GH-axis peptides including sermorelin, tesamorelin, CJC-1295 with and without DAC, ipamorelin, and AOD-9604, highlighting major evidence gaps, unapproved supply risks, dysglycaemia, fluid retention, and musculoskeletal adverse effects.",
+  "pmid": "42395176",
+  "doi": "10.3389/fendo.2026.1822475",
+  "peptides": ["aod-9604", "ipamorelin", "cjc-1295-no-dac", "cjc-1295-dac"],
+  "sample": false
+}

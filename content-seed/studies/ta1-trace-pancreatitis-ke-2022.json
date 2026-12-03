@@ -1,0 +1,17 @@
+{
+  "title": "Immune enhancement in patients with predicted severe acute necrotising pancreatitis: a multicentre double-blind randomised controlled trial",
+  "slug": "ta1-trace-pancreatitis-ke-2022",
+  "shortName": "TRACE (Ke et al., 2022)",
+  "authors": "Ke L, Zhou J, Mao W, et al.",
+  "journal": "Intensive Care Med",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "508 adults with predicted severe acute necrotising pancreatitis",
+  "finding": "Multicentre double-blind placebo-controlled trial (1.6 mg SC every 12 hours for 7 days then daily for 7 days) found no reduction in infected pancreatic necrosis (15.7% vs 18.1%; difference -2.4%, P = 0.48) or major complications.",
+  "pmid": "35713670",
+  "doi": "10.1007/s00134-022-06745-7",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

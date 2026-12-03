@@ -1,0 +1,17 @@
+{
+  "title": "Effects of Kisspeptin on Sexual Brain Processing and Penile Tumescence in Men With Hypoactive Sexual Desire Disorder: A Randomized Clinical Trial",
+  "slug": "kisspeptin-hsdd-men-mills-2023",
+  "shortName": "Mills et al. (Male HSDD RCT)",
+  "authors": "Mills EG, Ertl N, Wall MB, et al.",
+  "journal": "JAMA Netw Open",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "37 randomised (32 completed)",
+  "finding": "In a double-blind crossover RCT in men with HSDD, 75-min IV kisspeptin-54 (1 nmol/kg/h) significantly modulated sexual-processing brain activity on fMRI (Cohen d = 0.81, P = 0.003), increased penile tumescence by up to 56% over placebo (P = 0.02), and raised happiness about sex (P = 0.02).",
+  "pmid": "36735255",
+  "doi": "10.1001/jamanetworkopen.2022.54313",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

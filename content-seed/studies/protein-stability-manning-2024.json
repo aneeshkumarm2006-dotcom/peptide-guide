@@ -1,0 +1,15 @@
+{
+  "title": "Stability of Protein Pharmaceuticals: Recent Advances",
+  "slug": "protein-stability-manning-2024",
+  "shortName": "Manning et al. (Pharm Res)",
+  "authors": "Manning MC, Holcomb RE, Payne RW, et al.",
+  "journal": "Pharm Res",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "Comprehensive pharmaceutical formulation stability review",
+  "finding": "Review of chemical degradation (hydrolysis, deamidation, oxidation), physical aggregation at interfaces and excipient strategies for liquid protein medicines; the principles are applied to therapeutic proteins generally.",
+  "pmid": "38937372",
+  "doi": "10.1007/s11095-024-03726-x",
+  "peptides": [],
+  "sample": false
+}

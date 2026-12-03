@@ -1,0 +1,50 @@
+{
+  "peptide": "pt-141",
+  "slug": "pt-141",
+  "legalStatus": "approved",
+  "fdaStatus": "Approved prescription medicine (NDA 210557, initially approved 21 Jun 2019; SUPPL-5 labeling update approved 22 Oct 2026) marketed as Vyleesi (1.75 mg/0.3 mL subcutaneous single-dose prefilled autoinjector) for premenopausal women with acquired, generalised hypoactive sexual desire disorder (HSDD). Not approved for postmenopausal women, men, or sexual performance enhancement.",
+  "approvedBrands": ["Vyleesi"],
+  "compounding503A": "Not on the 503A bulks list. Because bremelanotide is the active ingredient of a commercially available approved drug (Vyleesi), routine compounding of essentially a copy of the commercial product is not permitted outside narrow patient-specific statutory exceptions.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for routine outsourcing-facility compounding while the commercial product is not in official shortage.",
+  "compoundingSummary": "Approved prescription autoinjector (Vyleesi, NDA 210557); routine compounding of copies is not permitted",
+  "rxRequired": true,
+  "wadaStatus": "Not prohibited on the 2026 WADA Prohibited List (approved prescription medicine; athletes should avoid unregulated research vials due to contamination and strict liability)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA approved Vyleesi (bremelanotide injection, NDA 210557, 1.75 mg/0.3 mL subcutaneous autoinjector) on 21 Jun 2019 for premenopausal women with acquired, generalized HSDD. Ownership transitioned from AMAG/Palatin to Cosette Pharmaceuticals, Inc. (acquisition Dec 2023). FDA approved labeling supplement SUPPL-5 on 22 Oct 2026 updating Section 8 Lactation based on completed post-marketing clinical lactation study PMR 3635-3 (DailyMed SPL updated 9 Nov 2026).",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210557"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210557",
+  "sourceTitle": "Drugs@FDA: Vyleesi (Bremelanotide Acetate, NDA 210557)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified NDA 210557 active approval, Oct 2026 SUPPL-5 label update, Nov 2026 DailyMed SPL, and 2026 WADA status",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf",
+      "summary": "Confirmed current Vyleesi 1.75 mg/0.3 mL prescribing information, updated lactation transfer data (0.132% relative infant dose)."
+    },
+    {
+      "date": "2026-10-22",
+      "field": "fdaStatus",
+      "from": "2020 prescribing information (SUPPL-2) with no human lactation data",
+      "to": "Approved SUPPL-5 updating Section 8 (Lactation) from completed PMR 3635-3 study",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf",
+      "summary": "Added clinical lactation study data from 10 lactating women showing clinically insignificant milk transfer (0.000152 mg over 24 h; 0.132% relative infant dose; undetectable by 24 h)."
+    },
+    {
+      "date": "2019-06-21",
+      "field": "legalStatus",
+      "from": "Investigational peptide (PT-141)",
+      "to": "Approved prescription medicine (Vyleesi, NDA 210557)",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210557",
+      "summary": "Initial marketing approval for premenopausal women with acquired, generalised HSDD based on RECONNECT Studies 301 and 302."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

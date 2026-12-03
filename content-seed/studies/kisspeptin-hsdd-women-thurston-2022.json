@@ -1,0 +1,17 @@
+{
+  "title": "Effects of Kisspeptin Administration in Women With Hypoactive Sexual Desire Disorder: A Randomized Clinical Trial",
+  "slug": "kisspeptin-hsdd-women-thurston-2022",
+  "shortName": "Thurston et al. (Female HSDD RCT)",
+  "authors": "Thurston L, Hunjan T, Ertl N, et al.",
+  "journal": "JAMA Netw Open",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "40 randomised (32 completed)",
+  "finding": "In a double-blind crossover RCT in premenopausal women with HSDD, 75-min IV kisspeptin-54 (1 nmol/kg/h) modulated sexual and facial-attraction brain networks on fMRI, correlated with reduced sexual aversion (r = 0.476, P = 0.005), and caused no reported adverse effects.",
+  "pmid": "36287566",
+  "doi": "10.1001/jamanetworkopen.2022.36131",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

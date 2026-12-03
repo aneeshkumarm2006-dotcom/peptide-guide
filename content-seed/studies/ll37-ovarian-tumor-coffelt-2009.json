@@ -1,0 +1,17 @@
+{
+  "title": "The pro-inflammatory peptide LL-37 promotes ovarian tumor progression through recruitment of multipotent mesenchymal stromal cells",
+  "slug": "ll37-ovarian-tumor-coffelt-2009",
+  "shortName": "Coffelt et al. (Ovarian xenografts)",
+  "authors": "Coffelt SB, Marini FC, Watson K, et al.",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2009,
+  "type": "Animal",
+  "sampleSize": "Ovarian tumour xenograft mice + MSCs",
+  "finding": "LL-37 recruited multipotent mesenchymal stromal cells via FPRL1 and upregulated VEGF, IL-6, IL-10, CCL5, and MMP-2, promoting ovarian tumour progression; neutralising LL-37 in vivo inhibited xenograft growth and vascularisation.",
+  "pmid": "19234121",
+  "doi": "10.1073/pnas.0900244106",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Analysis and Characterization of Kisspeptin and Its Analogues in Serum and Urine Samples by Liquid Chromatography-High-Resolution Mass Spectrometry for Doping Control Purposes",
+  "slug": "kisspeptin-doping-lcms-krombholz-2026",
+  "shortName": "Krombholz et al. (Doping LC-HRMS assay)",
+  "authors": "Krombholz S, Korsmeier L, Thomas A, et al.",
+  "journal": "Drug Test Anal",
+  "year": 2026,
+  "type": "In vitro",
+  "sampleSize": "20 serum + 100 urine reference samples",
+  "finding": "Validated LC-HRMS anti-doping screens detecting kisspeptin isoforms (KP-54, KP-14, KP-13, KP-10) down to 0.8 ng/mL and synthetic agonist TAK-448 down to 10 pg/mL after WADA added kisspeptin to the Prohibited List for male athletes in 2024.",
+  "pmid": "42057309",
+  "doi": "10.1002/dta.70081",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

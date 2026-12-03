@@ -1,0 +1,15 @@
+{
+  "title": "Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity",
+  "slug": "summit-packer-2025",
+  "shortName": "SUMMIT (Packer et al.)",
+  "authors": "Packer M, Zile MR, Kramer CM, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "731",
+  "finding": "Over a median 104 weeks in adults with obesity and heart failure with preserved ejection fraction, tirzepatide up to 15 mg weekly lowered the composite of cardiovascular death or worsening heart failure (9.9% vs 15.3%; HR 0.62, 95% CI 0.41 to 0.95; P=0.026) and improved KCCQ clinical summary scores by 6.9 points over placebo (P<0.001).",
+  "pmid": "39555826",
+  "doi": "10.1056/NEJMoa2410027",
+  "peptides": ["tirzepatide"],
+  "sample": false
+}

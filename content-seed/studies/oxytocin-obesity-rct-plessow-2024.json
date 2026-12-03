@@ -1,0 +1,17 @@
+{
+  "title": "Intranasal Oxytocin for Obesity",
+  "slug": "oxytocin-obesity-rct-plessow-2024",
+  "shortName": "Plessow et al. (2024, NEJM Evid)",
+  "authors": "Plessow F, Kerem L, Wronski ML, et al.",
+  "journal": "NEJM Evid",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "61 adults with obesity",
+  "finding": "Eight weeks of intranasal oxytocin 24 IU four times daily produced no weight loss vs placebo (+0.20 vs +0.26 kg, P = 0.934) and no improvement in total fat, visceral fat, liver fat, or resting energy expenditure, despite modestly lower test-meal intake (-152 kcal).",
+  "pmid": "38815173",
+  "doi": "10.1056/EVIDoa2300349",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

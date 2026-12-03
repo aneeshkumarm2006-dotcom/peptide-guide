@@ -40,7 +40,19 @@ export type CalcField =
   | "to"
   | "peptides"
   | "anchor"
-  | "precision";
+  | "precision"
+  | "halfLife"
+  | "elapsed"
+  | "timeUnit"
+  | "amount"
+  | "remaining"
+  | "shelfLife"
+  | "daysSince"
+  | "mixedOn"
+  | "today"
+  | "doses"
+  | "vials"
+  | "waters";
 
 export const FIELD_LABELS: Readonly<Record<CalcField, string>> = {
   vial: "Vial size",
@@ -59,6 +71,18 @@ export const FIELD_LABELS: Readonly<Record<CalcField, string>> = {
   peptides: "Peptides",
   anchor: "Anchor peptide",
   precision: "Precision",
+  halfLife: "Half-life",
+  elapsed: "Time since the dose",
+  timeUnit: "Time unit",
+  amount: "Amount",
+  remaining: "Remaining amount",
+  shelfLife: "Storage limit",
+  daysSince: "Days since mixing",
+  mixedOn: "Mixing date",
+  today: "Today's date",
+  doses: "Doses",
+  vials: "Vial sizes",
+  waters: "Water volumes",
 };
 
 export class CalcInputError extends Error {

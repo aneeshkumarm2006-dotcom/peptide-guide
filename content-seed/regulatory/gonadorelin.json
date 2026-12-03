@@ -1,0 +1,53 @@
+{
+  "peptide": "gonadorelin",
+  "slug": "gonadorelin",
+  "legalStatus": "compoundable",
+  "fdaStatus": "Formerly approved for human use as Factrel (gonadorelin hydrochloride, NDA 018123, approved 30 Sep 1982) for diagnostic pituitary testing and Lutrepulse (gonadorelin acetate, NDA 019687, approved 10 Oct 1989) for pulsatile IV ovulation induction in primary hypothalamic amenorrhoea. Both human brand NDAs are discontinued in the Orange Book; neither appears on the withdrawn-for-safety-or-effectiveness list (21 CFR 216.24). Separate veterinary gonadorelin products remain marketed for cattle only and are not for human use.",
+  "approvedBrands": [
+    "Factrel (discontinued)",
+    "Lutrepulse (discontinued)"
+  ],
+  "compounding503A": "Eligible for patient-specific prescription compounding under section 503A as a component of previously approved human drug products not withdrawn for safety or effectiveness reasons (absent from 21 CFR 216.24) and covered by USP drug substance monographs.",
+  "compounding503B": "Listed as Gonadorelin Acetate (designated as a component of an approved drug) in 503B Category 1 (Bulk Drug Substances Under Evaluation) on the published 503B interim categories list (updated 21 Mar 2025).",
+  "compoundingSummary": "Formerly approved human brands discontinued (not for safety); eligible for patient-specific 503A prescription compounding and listed in 503B Category 1",
+  "rxRequired": true,
+  "wadaStatus": "Prohibited at all times in males (S2.2.1, Testosterone-stimulating peptides in males: gonadotrophin-releasing hormone [GnRH, gonadorelin] and its agonist analogues)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA approved Factrel (gonadorelin HCl, NDA 018123, 30 Sep 1982) and Lutrepulse (gonadorelin acetate, NDA 019687, 10 Oct 1989); both human NDAs are now listed as Discontinued in Drugs@FDA and neither is listed on 21 CFR 216.24 (withdrawn for safety or effectiveness). FDA lists Gonadorelin Acetate** (component of an approved drug) in 503B Category 1 (updated 21 Mar 2025). Active DailyMed listings for Factrel, Cystorelin, Fertagyl, Gonabreed, and OvaCyst are FDA-approved veterinary products for cattle only.",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019687"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/media/94164/download",
+  "sourceTitle": "FDA: Bulk Drug Substances Nominated for Use in Compounding Under Section 503B (Updated 21 Mar 2025)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified discontinued status of NDA 018123 (Factrel) and NDA 019687 (Lutrepulse), absence from 21 CFR 216.24, 503B Category 1 listing, and 2026 WADA S2.2.1 status",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019687",
+      "summary": "Confirmed no commercially marketed human gonadorelin brand remains active on DailyMed, while Gonadorelin Acetate remains in 503B Category 1 and eligible for patient-specific 503A prescription compounding."
+    },
+    {
+      "date": "2025-03-21",
+      "field": "compounding503B",
+      "from": "Prior interim categories listing",
+      "to": "Retained Gonadorelin Acetate in 503B Category 1 (component of an approved drug)",
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Updated 503B nominated bulk drug substances list retains Gonadorelin Acetate in Category 1 with component-of-approved-drug designation."
+    },
+    {
+      "date": "1989-10-10",
+      "field": "fdaStatus",
+      "from": "Diagnostic NDA 018123 only (Factrel, approved 1982)",
+      "to": "Approved Lutrepulse (gonadorelin acetate, NDA 019687) for pulsatile IV ovulation induction in primary hypothalamic amenorrhoea",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018123",
+      "summary": "Both Factrel (NDA 018123) and Lutrepulse (NDA 019687) were later commercially discontinued without safety or effectiveness withdrawal."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

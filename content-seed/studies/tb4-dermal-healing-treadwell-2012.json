@@ -1,0 +1,15 @@
+{
+  "title": "The regenerative peptide thymosin β4 accelerates the rate of dermal healing in preclinical animal models and in patients",
+  "slug": "tb4-dermal-healing-treadwell-2012",
+  "shortName": "Treadwell et al. (Ann N Y Acad Sci)",
+  "authors": "Treadwell T, Kleinman HK, Crockford D, et al.",
+  "journal": "Ann N Y Acad Sci",
+  "year": 2012,
+  "type": "Observational",
+  "sampleSize": "Preclinical & 2 phase 2 ulcer trials",
+  "finding": "Summarised animal wound models and two phase 2 topical trials of full-length endogenous thymosin beta-4 in venous stasis and pressure ulcers, reporting accelerated healing by nearly one month among responders; none of those clinical trials tested injectable TB-500.",
+  "pmid": "23050815",
+  "doi": "10.1111/j.1749-6632.2012.06717.x",
+  "peptides": ["tb-500"],
+  "sample": false
+}

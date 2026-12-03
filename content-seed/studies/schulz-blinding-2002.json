@@ -1,0 +1,15 @@
+{
+  "title": "Blinding in randomised trials: hiding who got what.",
+  "slug": "schulz-blinding-2002",
+  "shortName": "Schulz 2002 (blinding in trials)",
+  "authors": "Schulz KF, Grimes DA.",
+  "journal": "Lancet",
+  "year": 2002,
+  "type": "Observational",
+  "sampleSize": "Methods review",
+  "finding": "Explained that blinding means keeping participants, investigators or outcome assessors unaware of the assigned treatment, that it usually reduces biased outcome assessment, that it is not the same as allocation concealment, and that a trial is not automatically high quality just because it is called double blind.",
+  "pmid": "11879884",
+  "doi": "10.1016/S0140-6736(02)07816-9",
+  "peptides": [],
+  "sample": false
+}

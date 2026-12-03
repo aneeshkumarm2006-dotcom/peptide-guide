@@ -1,0 +1,15 @@
+{
+  "title": "Prolonged stimulation of growth hormone (GH) and insulin-like growth factor I secretion by CJC-1295, a long-acting analog of GH-releasing hormone, in healthy adults",
+  "slug": "cjc1295-phase1-teichman-2006",
+  "shortName": "Teichman et al. (JCEM)",
+  "authors": "Teichman SL, Neale A, Lawrence B, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2006,
+  "type": "RCT",
+  "sampleSize": "66 (2 trials)",
+  "finding": "In two double-blind placebo-controlled trials of the albumin-binding DAC form of CJC-1295 in healthy adults (single ascending doses over 28 days and multiple weekly or biweekly doses over 49 days), elimination half-life was 5.8 to 8.1 days, mean GH rose 2- to 10-fold for >=6 days, and mean IGF-1 rose 1.5- to 3-fold for 9 to 11 days.",
+  "pmid": "16352683",
+  "doi": "10.1210/jc.2005-1536",
+  "peptides": ["cjc-1295-no-dac", "cjc-1295-dac"],
+  "sample": false
+}

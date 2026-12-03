@@ -1,0 +1,15 @@
+{
+  "title": "The effects of human GH and its lipolytic fragment (AOD9604) on lipid metabolism following chronic treatment in obese mice and beta(3)-AR knock-out mice",
+  "slug": "aod9604-beta3ar-heffernan-2001",
+  "shortName": "Heffernan et al. (Endocrinology)",
+  "authors": "Heffernan M, Summers RJ, Thorburn A, et al.",
+  "journal": "Endocrinology",
+  "year": 2001,
+  "type": "Animal",
+  "sampleSize": "Obese & knockout mice",
+  "finding": "Chronic 14-day intraperitoneal AOD9604 restored depressed beta-3-adrenergic receptor RNA in obese mice and required functional beta-3-AR for sustained body-weight reduction, though acute fat oxidation still rose in beta-3-AR knockout mice.",
+  "pmid": "11713213",
+  "doi": "10.1210/endo.142.12.8522",
+  "peptides": ["aod-9604"],
+  "sample": false
+}

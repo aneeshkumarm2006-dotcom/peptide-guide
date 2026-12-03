@@ -1,0 +1,17 @@
+{
+  "title": "The Pulsatile Gonadorelin Pump Induces Earlier Spermatogenesis Than Cyclical Gonadotropin Therapy in Congenital Hypogonadotropic Hypogonadism Men",
+  "slug": "gnrh-pump-sperm-zhang-2019",
+  "shortName": "Zhang et al. (2019)",
+  "authors": "Zhang L, Cai K, Wang Y, et al.",
+  "journal": "Am J Mens Health",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "28 azoospermic CHH men (10 PGP, 18 hCG/hMG)",
+  "finding": "A pulsatile gonadorelin pump induced spermatogenesis significantly earlier than cyclical hCG/hMG injections (median 6 vs 14 months, P = 0.01; overall rates 90% vs 83.3%) with fewer androgenic side effects, though local pump-site skin reactions were common.",
+  "pmid": "30569789",
+  "doi": "10.1177/1557988318818280",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

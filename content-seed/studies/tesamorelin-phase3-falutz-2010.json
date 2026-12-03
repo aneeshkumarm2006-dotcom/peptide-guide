@@ -1,0 +1,15 @@
+{
+  "title": "Effects of tesamorelin, a growth hormone-releasing factor, in HIV-infected patients with abdominal fat accumulation: a randomized placebo-controlled trial with a safety extension",
+  "slug": "tesamorelin-phase3-falutz-2010",
+  "shortName": "Study 2 (Falutz et al.)",
+  "authors": "Falutz J, Potvin D, Mamputu JC, et al.",
+  "journal": "J Acquir Immune Defic Syndr",
+  "year": 2010,
+  "type": "RCT",
+  "sampleSize": "404",
+  "finding": "In the confirmatory 12-month phase 3 trial, daily subcutaneous tesamorelin 2 mg reduced visceral adipose tissue by 10.9% (-21 cm2) versus -0.6% (-1 cm2) on placebo at 26 weeks and maintained roughly an 18% reduction among patients continuing treatment to 52 weeks.",
+  "pmid": "20101189",
+  "doi": "10.1097/QAI.0b013e3181cbdaff",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

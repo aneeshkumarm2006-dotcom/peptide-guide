@@ -1,0 +1,17 @@
+{
+  "title": "Kisspeptin modulates sexual and emotional brain processing in humans",
+  "slug": "kisspeptin-limbic-brain-comninos-2017",
+  "shortName": "Comninos et al. (Limbic fMRI RCT)",
+  "authors": "Comninos AN, Wall MB, Demetriou L, et al.",
+  "journal": "J Clin Invest",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "29 healthy men",
+  "finding": "IV kisspeptin administration selectively enhanced limbic brain activity in response to sexual and couple-bonding stimuli in 29 healthy men, correlating with reward, drive, reduced sexual aversion, and attenuated negative mood.",
+  "pmid": "28112678",
+  "doi": "10.1172/JCI89519",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

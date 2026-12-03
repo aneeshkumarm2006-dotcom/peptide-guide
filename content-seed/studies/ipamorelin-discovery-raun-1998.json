@@ -1,0 +1,15 @@
+{
+  "title": "Ipamorelin, the first selective growth hormone secretagogue",
+  "slug": "ipamorelin-discovery-raun-1998",
+  "shortName": "Raun et al. (Eur J Endocrinol)",
+  "authors": "Raun K, Hansen BS, Johansen NL, et al.",
+  "journal": "Eur J Endocrinol",
+  "year": 1998,
+  "type": "Animal",
+  "sampleSize": "Rats & swine",
+  "finding": "Identified the pentapeptide ipamorelin (Aib-His-D-2-Nal-D-Phe-Lys-NH2) as a potent ghrelin-receptor GH secretagogue in rats and conscious swine that did not raise plasma ACTH, cortisol, prolactin, FSH, LH, or TSH even at doses over 200-fold above its GH ED50.",
+  "pmid": "9849822",
+  "doi": "10.1530/eje.0.1390552",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

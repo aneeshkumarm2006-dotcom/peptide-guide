@@ -1,0 +1,17 @@
+{
+  "title": "Molecular Mechanisms of Liraglutide Aggregation Induced by Dual Air-Water and Silicone-Oil-Water Interfacial Stress",
+  "slug": "liraglutide-syringe-silicone-hamada-2026",
+  "shortName": "Hamada et al. (Mol Pharm)",
+  "authors": "Hamada N, Cutts A, Song J, et al.",
+  "journal": "Mol Pharm",
+  "year": 2026,
+  "type": "In vitro",
+  "sampleSize": "Biophysical stability assay of liraglutide across headspace, agitation, and silicone-oil stresses",
+  "finding": "In lab stress tests of liraglutide in prefilled-syringe conditions, mild agitation or limited headspace caused little change, while larger headspace and stronger agitation promoted fibrillation; liraglutide adsorbed onto silicone oil surfaces.",
+  "pmid": "41572471",
+  "doi": "10.1021/acs.molpharmaceut.5c01837",
+  "peptides": [
+    "liraglutide"
+  ],
+  "sample": false
+}

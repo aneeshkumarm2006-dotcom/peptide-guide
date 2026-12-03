@@ -1,0 +1,42 @@
+{
+  "peptide": "ll-37",
+  "slug": "ll-37",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved substance; Cathelicidin LL-37 is listed on the official compounding safety-risks page under substances previously placed in Category 2 whose nominations were withdrawn, citing immunogenicity risks, peptide-related impurities, API characterisation complexities, insufficient human safety data, and nonclinical findings suggesting detrimental effects on male reproduction and protumorigenic potential in some tissues.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the statutory 503A bulks list, not a component of an approved drug, and not included in the October 2026 draft HHS 503A enforcement-discretion policy. Previously placed in Category 2 before nomination withdrawal; listed on the official safety-risks page.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding.",
+  "compoundingSummary": "Unapproved; listed on compounding safety-risks page (withdrawn Category 2 citing male reproductive and protumorigenic nonclinical risks); not eligible for 503A or 503B compounding",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S0, Non-Approved Substances)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA safety-risks page (current as of 22 Apr 2026) lists Cathelicidin LL-37 under bulk drug substances nominated but withdrawn (previously Category 2), noting immunogenicity risks for certain routes, peptide-related impurities and API characterization complexities, insufficient human safety data, and nonclinical findings suggesting detrimental effects on male reproduction and protumorigenic activity in some tissues. Not included on the 14 May 2026 503A Category 1 list or the October 2026 draft HHS policy.",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified unapproved status, compounding safety-risks listing under Cathelicidin LL-37, exclusion from 503A Category 1, and WADA S0 prohibition",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Confirmed Cathelicidin LL-37 remains on the compounding safety-risks page with no 503A or 503B compounding pathway and is excluded from the October 2026 draft HHS policy."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Active Category 2 safety-risks listing",
+      "to": "Listed under bulk drug substances nominated but withdrawn alongside safety-risk summary",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Updated compounding safety-risks page retains Cathelicidin LL-37 safety-risk summary citing immunogenicity, impurities, insufficient human safety data, male reproductive toxicity, and protumorigenic potential."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

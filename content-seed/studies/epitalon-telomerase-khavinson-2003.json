@@ -1,0 +1,17 @@
+{
+  "title": "Epithalon peptide induces telomerase activity and telomere elongation in human somatic cells",
+  "slug": "epitalon-telomerase-khavinson-2003",
+  "shortName": "Khavinson et al. (2003, Telomerase)",
+  "authors": "Khavinson VKh, Bondarev IE, Butyugov AA",
+  "journal": "Bull Exp Biol Med",
+  "year": 2003,
+  "type": "In vitro",
+  "sampleSize": "Human fetal lung fibroblast cultures",
+  "finding": "Adding epitalon to telomerase-negative human fetal fibroblasts in vitro induced expression of the telomerase catalytic subunit, enzymatic telomerase activity, and measurable telomere elongation.",
+  "pmid": "12937682",
+  "doi": "10.1023/a:1025493705728",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

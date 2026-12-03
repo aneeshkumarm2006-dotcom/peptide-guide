@@ -1,0 +1,15 @@
+{
+  "title": "A KPV-binding double-network hydrogel restores gut mucosal barrier in an inflamed colon",
+  "slug": "kpv-hydrogel-colitis-zhao-2022",
+  "shortName": "Zhao et al. (Acta Biomater)",
+  "authors": "Zhao Y, Xue P, Lin G, et al.",
+  "journal": "Acta Biomater",
+  "year": 2022,
+  "type": "Animal",
+  "sampleSize": "Rat TNBS colitis model",
+  "finding": "Intracolonic delivery of KPV electrostatically bound in a negatively charged gamma-polyglutamic acid hydrogel adhered selectively to inflamed mucosa in TNBS-colitic rats, stabilised KPV at 50 C, reduced oxidative stress, and improved mucosal barrier restoration.",
+  "pmid": "35245681",
+  "doi": "10.1016/j.actbio.2022.02.039",
+  "peptides": ["kpv"],
+  "sample": false
+}

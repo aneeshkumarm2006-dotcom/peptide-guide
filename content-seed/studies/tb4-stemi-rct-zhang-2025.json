@@ -1,0 +1,15 @@
+{
+  "title": "Recombinant human thymosin beta 4 improves ischemic cardiac dysfunction in mice and patients with acute ST-segment elevation myocardial infarction after reperfusion",
+  "slug": "tb4-stemi-rct-zhang-2025",
+  "shortName": "Zhang et al. (Cardiovasc Res)",
+  "authors": "Zhang Y, Dong Q, Bian X, et al.",
+  "journal": "Cardiovasc Res",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "96",
+  "finding": "In a double-blind RCT of 96 STEMI patients treated with recombinant full-length human thymosin beta-4 (not TB-500) after coronary reperfusion, overall 90-day infarct size did not differ significantly from placebo, though infarct area was smaller in the subgroup (n=43) dosed within 8 hours of intervention.",
+  "pmid": "41229390",
+  "doi": "10.1093/cvr/cvaf223",
+  "peptides": ["tb-500"],
+  "sample": false
+}

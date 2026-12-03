@@ -1,0 +1,17 @@
+{
+  "title": "Efficacy of thymosin alpha1 in patients with chronic hepatitis B: a randomized, controlled trial",
+  "slug": "ta1-hbv-rct-chien-1998",
+  "shortName": "Chien et al. (1998)",
+  "authors": "Chien RN, Liaw YF, Chen TC, et al.",
+  "journal": "Hepatology",
+  "year": 1998,
+  "type": "RCT",
+  "sampleSize": "98 adults with chronic hepatitis B",
+  "finding": "A 26-week regimen of 1.6 mg SC thymosin alpha-1 twice weekly achieved a higher delayed complete virological response (HBV DNA and HBeAg clearance) at 18 months than untreated controls (40.6% vs 9.4%, P = 0.004; 52-week arm 26.5%, P = 0.068) with no HBsAg loss and no major side effects.",
+  "pmid": "9581695",
+  "doi": "10.1002/hep.510270527",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

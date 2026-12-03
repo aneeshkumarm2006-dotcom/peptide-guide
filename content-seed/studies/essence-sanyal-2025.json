@@ -1,0 +1,15 @@
+{
+  "title": "Phase 3 Trial of Semaglutide in Metabolic Dysfunction-Associated Steatohepatitis",
+  "slug": "essence-sanyal-2025",
+  "shortName": "ESSENCE (Sanyal et al.)",
+  "authors": "Sanyal AJ, Newsome PN, Kliers I, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "800 (part 1 interim of 1,197)",
+  "finding": "In the 72-week interim analysis of adults with biopsy-confirmed MASH and stage F2-F3 liver fibrosis, once-weekly semaglutide 2.4 mg achieved steatohepatitis resolution without fibrosis worsening in 62.9% vs 34.3% on placebo (P<0.001) and fibrosis reduction without steatohepatitis worsening in 36.8% vs 22.4% (P<0.001).",
+  "pmid": "40305708",
+  "doi": "10.1056/NEJMoa2413258",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

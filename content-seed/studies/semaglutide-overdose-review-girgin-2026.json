@@ -1,0 +1,15 @@
+{
+  "title": "Recognition and management of semaglutide overdose and intoxication: a narrative review for clinicians",
+  "slug": "semaglutide-overdose-review-girgin-2026",
+  "shortName": "Girgin et al. (Daru)",
+  "authors": "Girgin MC, Altas F, Kaytuoglu N, et al.",
+  "journal": "Daru",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Narrative clinical toxicology review (2005-2026 literature)",
+  "finding": "Most reported semaglutide overdoses stem from therapeutic errors, unit-conversion confusion with compounded multi-dose vials, and unregulated supply; prolonged nausea, vomiting, dehydration, and acute kidney injury can last days to weeks because of the one-week half-life, with no specific antidote.",
+  "pmid": "43064885",
+  "doi": "10.1007/s40199-026-00673-3",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

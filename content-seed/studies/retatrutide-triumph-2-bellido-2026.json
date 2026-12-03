@@ -1,0 +1,15 @@
+{
+  "title": "Retatrutide in adults with obesity and type 2 diabetes (TRIUMPH-2): a double-blind, parallel-group, randomised, placebo-controlled, phase 3 trial",
+  "slug": "retatrutide-triumph-2-bellido-2026",
+  "shortName": "TRIUMPH-2 (Bellido et al.)",
+  "authors": "Bellido V, le Roux CW, Ekinci EI, et al.",
+  "journal": "Lancet",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "1,152",
+  "finding": "Over 80 weeks in adults with obesity and type 2 diabetes, once-weekly retatrutide achieved mean body-weight changes of -11.9% (4 mg), -16.8% (9 mg), and -18.8% (12 mg) versus -5.1% with placebo (P<0.0001 for all). Diarrhoea (27-34% vs 13% with placebo), nausea (14-28% vs 8%), hypotension (1-6% vs <1%), and dysaesthesia (4-7% vs 1%) were more frequent than with placebo. Permanent discontinuation for adverse events or death was 4% (4 mg), 12% (9 mg), and 8% (12 mg) versus 5% with placebo.",
+  "pmid": "42810372",
+  "doi": "10.1016/S0140-6736(26)01861-1",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

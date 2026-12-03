@@ -1,0 +1,15 @@
+{
+  "title": "Circulation and degradation of GIP and GLP-1.",
+  "slug": "deacon-gip-glp1-circulation-2004",
+  "shortName": "Deacon 2004 (GIP and GLP-1 degradation)",
+  "authors": "Deacon CF.",
+  "journal": "Horm Metab Res",
+  "year": 2004,
+  "type": "Observational",
+  "sampleSize": "Narrative review",
+  "finding": "Reviewed how the gut hormones GIP (a single 42-amino-acid peptide released from K-cells) and GLP-1 (released from L-cells) are inactivated by dipeptidyl peptidase IV, with GLP-1 particularly readily degraded, and how the kidney removes the resulting fragments.",
+  "pmid": "15655705",
+  "doi": "10.1055/s-2004-826160",
+  "peptides": [],
+  "sample": false
+}

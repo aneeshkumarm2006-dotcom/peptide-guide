@@ -1,0 +1,15 @@
+{
+  "title": "Increase of fat oxidation and weight loss in obese mice caused by chronic treatment with human growth hormone or a modified C-terminal fragment",
+  "slug": "aod9604-obese-mice-heffernan-2001",
+  "shortName": "Heffernan et al. (Int J Obes)",
+  "authors": "Heffernan MA, Thorburn AW, Fam B, et al.",
+  "journal": "Int J Obes Relat Metab Disord",
+  "year": 2001,
+  "type": "Animal",
+  "sampleSize": "Obese & lean mice",
+  "finding": "Over 14 days via osmotic minipump in ob/ob mice, AOD9604 reduced weight gain and raised fat oxidation and plasma glycerol without triggering hyperglycaemia; in BaF-BO3 cell assays it neither bound the human growth hormone receptor nor stimulated cell proliferation.",
+  "pmid": "11673763",
+  "doi": "10.1038/sj.ijo.0801740",
+  "peptides": ["aod-9604"],
+  "sample": false
+}

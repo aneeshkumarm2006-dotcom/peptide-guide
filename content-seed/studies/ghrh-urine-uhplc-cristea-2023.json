@@ -1,0 +1,15 @@
+{
+  "title": "Cationic exchange SPE combined with triple quadrupole UHPLC-MS/MS for detection of GHRHs in urine samples",
+  "slug": "ghrh-urine-uhplc-cristea-2023",
+  "shortName": "Cristea et al. (Anal Biochem)",
+  "authors": "Cristea CD, Radu M, Toboc A, et al.",
+  "journal": "Anal Biochem",
+  "year": 2023,
+  "type": "In vitro",
+  "sampleSize": "Urine analytical validation",
+  "finding": "Validated a weak cation-exchange solid-phase extraction and triple-quadrupole UHPLC-MS/MS urine screening method for WADA doping control detecting CJC-1295, tesamorelin, and sermorelin down to 0.2 ng/mL (LOQ 0.6 ng/mL).",
+  "pmid": "37806509",
+  "doi": "10.1016/j.ab.2023.115336",
+  "peptides": ["cjc-1295-dac"],
+  "sample": false
+}

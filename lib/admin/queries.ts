@@ -12,6 +12,7 @@ import {
   PostModel,
   RedirectModel,
   RegulatoryEntryModel,
+  SitePageModel,
   StudyModel,
   SubscriberModel,
 } from "@/lib/models/index";
@@ -389,6 +390,56 @@ export async function listAdminCollection(
       );
     }
 
+    case "pages": {
+      const filter: Record<string, unknown> = {};
+      if (status === "draft" || status === "published") filter.status = status;
+      if (type === "trust" || type === "legal" || type === "utility") {
+        filter.category = type;
+      }
+      if (regex) {
+        filter.$or = [{ title: regex }, { slug: regex }, { subtitle: regex }];
+      }
+      return paginate(
+        () => SitePageModel.countDocuments(filter),
+        (skip, limit) =>
+          SitePageModel.find(filter)
+            .sort(buildSort("title"))
+            .skip(skip)
+            .limit(limit)
+            .select({
+              title: 1,
+              slug: 1,
+              category: 1,
+              legalReviewStatus: 1,
+              status: 1,
+              updatedAt: 1,
+            })
+            .lean(),
+        (doc) => ({
+          id: doc._id.toHexString(),
+          title: doc.title,
+          subtitle: `/${doc.slug}`,
+          status: doc.status,
+          badges: [
+            {
+              label: doc.category,
+              variant: doc.category === "legal" ? "warning" : "primary",
+            },
+            ...(doc.legalReviewStatus
+              ? [
+                  {
+                    label: doc.legalReviewStatus,
+                    variant: "warning" as const,
+                  },
+                ]
+              : []),
+          ],
+          updatedAt: doc.updatedAt.toISOString(),
+          editHref: `/admin/pages/${doc._id.toHexString()}`,
+        }),
+      );
+    }
+
     case "studies": {
       const filter: Record<string, unknown> = {};
       if (type && ["RCT", "Observational", "Animal", "In vitro"].includes(type)) {
@@ -755,6 +806,11 @@ export async function getAdminDocumentById(
         regulatoryEntry: idStr(doc.regulatoryEntry),
         priceRanges: doc.priceRanges ?? [],
         priceCheckedDate: toDateOnlyString(doc.priceCheckedDate),
+        costNotes: doc.costNotes ?? "",
+        costMetaDescription: doc.costMetaDescription ?? "",
+        halfLifeData: doc.halfLifeData ?? null,
+        mixedShelfLife: doc.mixedShelfLife ?? [],
+        perVialNotes: doc.perVialNotes ?? [],
         legalAccessSummary: doc.legalAccessSummary ?? "",
         goals: idArr(doc.goals),
         relatedPeptides: idArr(doc.relatedPeptides),
@@ -786,6 +842,8 @@ export async function getAdminDocumentById(
         })),
         commonVialSizes: doc.commonVialSizes ?? [],
         notes: doc.notes,
+        combinationEvidence: doc.combinationEvidence ?? "",
+        studies: idArr(doc.studies),
         faqs: doc.faqs ?? [],
         author: idStr(doc.author),
         reviewer: idStr(doc.reviewer),
@@ -890,6 +948,27 @@ export async function getAdminDocumentById(
         publishedAt: toDateOnlyString(doc.publishedAt),
         lastReviewed: toDateOnlyString(doc.lastReviewed),
         faqs: doc.faqs ?? [],
+        status: doc.status,
+        sample: doc.sample ?? false,
+        updatedAt: doc.updatedAt.toISOString(),
+        createdAt: doc.createdAt.toISOString(),
+      };
+    }
+
+    case "pages": {
+      const doc = await SitePageModel.findById(id).lean();
+      if (!doc) return null;
+      return {
+        id: doc._id.toHexString(),
+        title: doc.title,
+        slug: doc.slug,
+        eyebrow: doc.eyebrow ?? "",
+        subtitle: doc.subtitle,
+        metaDescription: doc.metaDescription ?? "",
+        category: doc.category,
+        body: doc.body,
+        faqs: doc.faqs ?? [],
+        legalReviewStatus: doc.legalReviewStatus ?? "",
         status: doc.status,
         sample: doc.sample ?? false,
         updatedAt: doc.updatedAt.toISOString(),
@@ -1078,7 +1157,7 @@ export async function getReferenceOptionsForSection(
     "regulatory",
   ].includes(section);
   const needsGoals = ["peptides", "goals"].includes(section);
-  const needsStudies = ["peptides", "posts"].includes(section);
+  const needsStudies = ["peptides", "posts", "blends"].includes(section);
   const needsRegulatory = section === "peptides";
   const needsPeople = [
     "peptides",

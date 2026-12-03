@@ -2,39 +2,47 @@
   "peptide": "bpc-157",
   "slug": "bpc-157",
   "legalStatus": "research-only",
-  "fdaStatus": "Unapproved substance; listed on the compounding safety-risks page under substances previously in Category 2 whose nominations were withdrawn. Separate October 2026 HHS draft notice (91 FR 68526) proposed conditional, non-binding interim 503A enforcement discretion.",
+  "fdaStatus": "Unapproved substance; listed on the compounding safety-risks page under substances previously in Category 2 whose nominations were withdrawn, and recommended against addition to the 503A bulks list in May-July 2026 PCAC briefing documents. A separate October 2026 HHS Federal Register notice (91 FR 68526) announced a draft, conditional, non-binding interim 503A enforcement-discretion policy.",
   "approvedBrands": [],
-  "compounding503A": "Not on the statutory 503A bulks list; previously in Category 2 before nomination withdrawal. Subject to a non-binding, conditional October 2026 HHS draft enforcement-discretion notice (91 FR 68526; comment period closed 13 Nov 2026).",
-  "compounding503B": "Not permitted for 503B outsourcing facility compounding.",
-  "compoundingSummary": "Not approved; previously Category 2 (withdrawn). Conditional draft HHS 503A discretion notice published 30 Oct 2026 (non-binding)",
+  "compounding503A": "Not on the statutory 503A bulks list and not a component of an approved drug. Previously in Category 2 before nomination withdrawal; FDA PCAC briefing (July 2026) recommended against 503A bulks-list inclusion. Separate Office of the Secretary of HHS notice (91 FR 68526; filed 28 Oct 2026, published 30 Oct 2026, comments closed 13 Nov 2026) announced a draft, non-binding, conditional interim 503A enforcement-discretion policy; no final policy notice published as of 3 December 2026.",
+  "compounding503B": "Not on the 503B bulks list and not permitted for 503B outsourcing-facility compounding; excluded from the draft October 2026 HHS 503A policy.",
+  "compoundingSummary": "Unapproved; withdrawn Category 2 safety-risk listing; draft, non-binding HHS 503A enforcement-discretion notice published 30 Oct 2026 (no final notice)",
   "rxRequired": false,
-  "wadaStatus": "Prohibited (S0, Non-Approved Substances)",
+  "wadaStatus": "Prohibited at all times (S0, Non-Approved Substances)",
   "countryNotes": [
     {
       "region": "United States",
-      "note": "FDA safety-risks list cites immunogenicity risk, peptide-related impurities, and absent or limited human safety data; HHS published a non-binding draft 503A enforcement-discretion notice on 30 Oct 2026 (91 FR 68526).",
+      "note": "FDA safety-risks page (22 Apr 2026) lists BPC-157 under substances nominated but withdrawn from Category 2 citing immunogenicity, peptide-related impurities, API characterization complexities, and absent/limited human safety data; FDA May 2026 PCAC briefing recommended against 503A Bulks List inclusion (meeting 23-24 Jul 2026). Office of the Secretary of HHS (Docket HHS-OASH-2026-0496) filed a Notice of Availability on 28 Oct 2026 and published it on 30 Oct 2026 (91 FR 68526) for a draft, conditional, non-binding interim 503A enforcement-discretion policy (comments closed 13 Nov 2026; no final notice as of 3 Dec 2026).",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22192.pdf"
     }
   ],
   "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
   "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
-  "checkedDate": "2026-12-02",
+  "checkedDate": "2026-12-03",
   "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "2026-12-02",
+      "to": "Confirmed no final post-comment Federal Register notice on Docket HHS-OASH-2026-0496 and verified FDA safety-risks page, July 2026 PCAC briefing, and WADA S0 status",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22192.pdf",
+      "summary": "Verified that 91 FR 68526 remains a draft, non-binding interim 503A notice with no subsequent final policy published in the Federal Register."
+    },
     {
       "date": "2026-10-30",
       "field": "compounding503A",
-      "from": "Withdrawn from Category 2; no enforcement discretion",
+      "from": "Withdrawn from Category 2; FDA PCAC briefing recommended against 503A Bulks List inclusion",
       "to": "Draft HHS conditional 503A enforcement-discretion notice published (91 FR 68526; filed 28 Oct 2026, comments closed 13 Nov 2026)",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22192.pdf",
-      "summary": "Office of the Secretary, HHS published notice of a non-binding, conditional draft 503A enforcement-discretion policy; does not grant approval or add substances to the 503A bulks list."
+      "summary": "Office of the Secretary of HHS published notice of a non-binding, conditional draft 503A enforcement-discretion policy; does not grant approval, add substances to the 503A bulks list, or cover 503B or research vials."
     },
     {
       "date": "2026-07-23",
       "field": "compounding503A",
       "from": "Withdrawn from Category 2",
-      "to": "Reviewed by Pharmacy Compounding Advisory Committee (23-24 Jul 2026)",
-      "sourceUrl": "https://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/2026-meeting-materials-pharmacy-compounding-advisory-committee",
-      "summary": "Advisory committee convened to review nominated peptide bulk drug substances including BPC-157."
+      "to": "Evaluated by Pharmacy Compounding Advisory Committee (23-24 Jul 2026); FDA briefing recommended against 503A Bulks List inclusion",
+      "sourceUrl": "https://www.fda.gov/media/193343/download",
+      "summary": "FDA CDER briefing document evaluated BPC-157 (free base and acetate) for ulcerative colitis and recommended against placing either on the statutory 503A bulks list."
     },
     {
       "date": "2026-04-22",
@@ -42,9 +50,9 @@
       "from": "Category 2 interim listing",
       "to": "Listed under substances nominated but withdrawn with safety-risk summary",
       "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
-      "summary": "Compounding safety-risks page updated citing immunogenicity risks, peptide-related impurities, and limited human safety data."
+      "summary": "Compounding safety-risks page updated citing immunogenicity risks, peptide-related impurities, API characterisation complexities, and absent or limited human safety data."
     }
   ],
   "status": "published",
-  "sample": true
+  "sample": false
 }

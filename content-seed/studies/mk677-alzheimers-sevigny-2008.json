@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone secretagogue MK-677: no clinical effect on AD progression in a randomized trial",
+  "slug": "mk677-alzheimers-sevigny-2008",
+  "shortName": "Sevigny et al. (Neurology)",
+  "authors": "Sevigny JJ, Ryan JM, van Dyck CH, et al.",
+  "journal": "Neurology",
+  "year": 2008,
+  "type": "RCT",
+  "sampleSize": "563",
+  "finding": "In a 12-month multicentre double-blind trial of 563 patients with mild-to-moderate Alzheimer disease (416 completers), oral MK-677 25 mg once daily raised serum IGF-1 by 60.1% at 6 weeks and 72.9% at 12 months yet showed zero benefit over placebo on CIBIC-plus, ADAS-Cog, ADCS-ADL, or CDR-sob.",
+  "pmid": "19015485",
+  "doi": "10.1212/01.wnl.0000335163.88054.e7",
+  "peptides": ["mk-677"],
+  "sample": false
+}

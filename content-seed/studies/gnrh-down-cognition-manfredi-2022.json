@@ -1,0 +1,17 @@
+{
+  "title": "GnRH replacement rescues cognition in Down syndrome",
+  "slug": "gnrh-down-cognition-manfredi-2022",
+  "shortName": "Manfredi-Lozano et al. (2022)",
+  "authors": "Manfredi-Lozano M, Leysen V, Adamo M, et al.",
+  "journal": "Science",
+  "year": 2022,
+  "type": "Observational",
+  "sampleSize": "Ts65Dn mice + adult Down syndrome pilot cohort",
+  "finding": "Restoring physiological pulsatile GnRH rescued olfactory and cognitive deficits in Ts65Dn mice and improved cognitive performance and functional brain connectivity in an open-label pilot of adults with Down syndrome.",
+  "pmid": "36048943",
+  "doi": "10.1126/science.abq4515",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

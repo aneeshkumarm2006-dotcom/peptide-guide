@@ -1,0 +1,15 @@
+{
+  "title": "Degradation of glucagon-like peptide-1 by human plasma in vitro yields an N-terminally truncated peptide that is a major endogenous metabolite in vivo.",
+  "slug": "deacon-glp1-plasma-degradation-1995",
+  "shortName": "Deacon 1995 (GLP-1 breakdown in plasma)",
+  "authors": "Deacon CF, Johnsen AH, Holst JJ.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1995,
+  "type": "In vitro",
+  "sampleSize": "n = 6",
+  "finding": "Human plasma broke native GLP-1-(7-36)amide down to the inactive fragment GLP-1-(9-36)amide with a half-life of 20.4 minutes at 37 C in a test tube, and blocking dipeptidyl peptidase-IV prevented it. In people, that fragment was already 53.5% of intact GLP-1 levels while fasting and 130.8% one hour after eating.",
+  "pmid": "7883856",
+  "doi": "10.1210/jcem.80.3.7883856",
+  "peptides": [],
+  "sample": false
+}

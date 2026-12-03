@@ -1,0 +1,17 @@
+{
+  "title": "Oxytocin reduces caloric intake in men",
+  "slug": "oxytocin-caloric-intake-lawson-2015",
+  "shortName": "Lawson et al. (2015)",
+  "authors": "Lawson EA, Marengi DA, DeSanti RL, et al.",
+  "journal": "Obesity (Silver Spring)",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "25 fasting healthy men (crossover)",
+  "finding": "A single 24 IU intranasal oxytocin dose reduced acute test-meal caloric intake (preferentially fat), raised cholecystokinin, shifted substrate oxidation toward fat, and improved insulin sensitivity without altering resting energy expenditure.",
+  "pmid": "25865294",
+  "doi": "10.1002/oby.21069",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

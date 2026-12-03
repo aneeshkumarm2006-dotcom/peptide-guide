@@ -8,6 +8,8 @@ export const MARKDOWN_COLLECTIONS = [
   "comparisons",
   "glossary",
   "posts",
+  "pages",
+  "alternatives",
 ] as const;
 
 export const JSON_COLLECTIONS = [

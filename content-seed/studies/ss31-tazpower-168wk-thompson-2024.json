@@ -1,0 +1,17 @@
+{
+  "title": "Long-term efficacy and safety of elamipretide in patients with Barth syndrome: 168-week open-label extension results of TAZPOWER",
+  "slug": "ss31-tazpower-168wk-thompson-2024",
+  "shortName": "TAZPOWER 168-Wk OLE (Thompson et al., 2024)",
+  "authors": "Thompson WR, Manuel R, Abbruscato A, et al.",
+  "journal": "Genet Med",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "10 Barth syndrome patients enrolled (8 reached week 168)",
+  "finding": "Across 168 weeks of open-label 40 mg/day SC elamipretide, cumulative 6MWT rose +96.1 m (P = 0.003), BTHS-SA fatigue stayed improved, 3D left-ventricular stroke volume and cardiolipin MLCL/CL ratio improved, and injection-site reactions remained the main adverse event.",
+  "pmid": "38602181",
+  "doi": "10.1016/j.gim.2024.101138",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

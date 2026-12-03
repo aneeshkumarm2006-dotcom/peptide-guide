@@ -1,0 +1,15 @@
+{
+  "title": "Long-term safety and effects of tesamorelin, a growth hormone-releasing factor analogue, in HIV patients with abdominal fat accumulation",
+  "slug": "tesamorelin-ext-falutz-2008",
+  "shortName": "Study 1 Extension (Falutz et al.)",
+  "authors": "Falutz J, Allas S, Mamputu JC, et al.",
+  "journal": "AIDS",
+  "year": 2008,
+  "type": "RCT",
+  "sampleSize": "410",
+  "finding": "Continuing daily tesamorelin 2 mg through 52 weeks sustained an 18% reduction in visceral adipose tissue and triglyceride improvements without clinically significant glucose worsening, whereas switching to placebo after week 26 led visceral fat to return toward baseline.",
+  "pmid": "18690162",
+  "doi": "10.1097/QAD.0b013e32830a5058",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

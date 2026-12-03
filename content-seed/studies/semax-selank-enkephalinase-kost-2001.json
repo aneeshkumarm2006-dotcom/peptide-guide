@@ -1,0 +1,18 @@
+{
+  "title": "[Semax and selank inhibit the enkephalin-degrading enzymes from human serum]]",
+  "slug": "semax-selank-enkephalinase-kost-2001",
+  "shortName": "Kost et al. (2001)",
+  "authors": "Kost NV, Sokolov OIu, Gabaeva MV, et al.",
+  "journal": "Bioorg Khim",
+  "year": 2001,
+  "type": "In vitro",
+  "sampleSize": "Human serum enkephalin-degrading enzyme assays",
+  "finding": "Both Semax (IC50 10 mcM) and Selank (IC50 20 mcM) inhibited human serum enkephalin-degrading enzymes far more potently than puromycin (IC50 10 mM), suggesting modulation of endogenous opioid peptide breakdown.",
+  "pmid": "11443939",
+  "doi": "10.1023/a:1011373002885",
+  "peptides": [
+    "semax",
+    "selank"
+  ],
+  "sample": false
+}

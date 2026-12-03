@@ -1,0 +1,15 @@
+{
+  "title": "Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes",
+  "slug": "surpass-2-frias-2021",
+  "shortName": "SURPASS-2 (Frias et al.)",
+  "authors": "Frias JP, Davies MJ, Rosenstock J, et al.",
+  "journal": "N Engl J Med",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "1,879",
+  "finding": "Over 40 weeks in adults with type 2 diabetes, once-weekly tirzepatide 5 mg, 10 mg, and 15 mg reduced HbA1c by -2.01, -2.24, and -2.30 percentage points versus -1.86 percentage points with semaglutide 1 mg (P=0.02 and P<0.001) and lowered body weight by an additional 1.9 kg, 3.6 kg, and 5.5 kg (P<0.001). Gastrointestinal events were the most common adverse events in both groups (nausea 17% to 22% with tirzepatide vs 18% with semaglutide; diarrhoea 13% to 16% vs 12%; vomiting 6% to 10% vs 8%), and serious adverse events were reported in 5% to 7% of tirzepatide patients vs 3% of semaglutide patients.",
+  "pmid": "34170647",
+  "doi": "10.1056/NEJMoa2107519",
+  "peptides": ["semaglutide", "tirzepatide"],
+  "sample": false
+}

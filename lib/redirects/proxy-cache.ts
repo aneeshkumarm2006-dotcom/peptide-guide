@@ -12,6 +12,15 @@ declare global {
 
 const DEFAULT_TTL_MS = 60_000;
 
+function isInternalRedirectPath(value: unknown): value is string {
+  return (
+    typeof value === "string" &&
+    value.startsWith("/") &&
+    !value.startsWith("//") &&
+    !value.includes("\\")
+  );
+}
+
 function getState(): ProxyRedirectCacheState {
   if (!globalThis.__mpgProxyRedirectCache) {
     globalThis.__mpgProxyRedirectCache = {
@@ -96,7 +105,14 @@ export async function loadProxyRedirectMap(
         return state.rules;
       }
 
-      return setProxyRedirectCache(payload.redirects);
+      // Defence in depth: the origin comes from the request, so only accept
+      // internal paths. This stops a spoofed Host from turning the cache into
+      // an open redirect (the redirect schema already forces internal paths).
+      const internalRules = payload.redirects.filter(
+        (rule) =>
+          isInternalRedirectPath(rule?.from) && isInternalRedirectPath(rule?.to),
+      );
+      return setProxyRedirectCache(internalRules);
     } catch {
       // Fail open on transient startup/network errors; never break public pages.
       return state.rules;

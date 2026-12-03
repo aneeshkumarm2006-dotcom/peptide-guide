@@ -1,0 +1,15 @@
+{
+  "title": "Once-daily administration of CJC-1295, a long-acting growth hormone-releasing hormone (GHRH) analog, normalizes growth in the GHRH knockout mouse",
+  "slug": "cjc1295-ghrhko-alba-2006",
+  "shortName": "Alba et al. (Am J Physiol)",
+  "authors": "Alba M, Fintini D, Sagazio A, et al.",
+  "journal": "Am J Physiol Endocrinol Metab",
+  "year": 2006,
+  "type": "Animal",
+  "sampleSize": "GHRH-knockout mice",
+  "finding": "Five weeks of albumin-binding CJC-1295 (2 mcg every 24 hours) normalised body length, bone length, and lean mass in GHRH-knockout mice and expanded pituitary somatotroph RNA, whereas 48- or 72-hour spacing achieved partial growth.",
+  "pmid": "16822960",
+  "doi": "10.1152/ajpendo.00201.2006",
+  "peptides": ["cjc-1295-no-dac", "cjc-1295-dac"],
+  "sample": false
+}

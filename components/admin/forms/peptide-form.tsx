@@ -42,8 +42,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { peptideToChecklistInput } from "@/lib/admin/checklist-mappers";
-import { runPrePublishChecklist } from "@/lib/admin/pre-publish";
+import { runPeptidePublishChecklist } from "@/lib/admin/peptide-publish";
 import type { AdminReferenceBundle } from "@/lib/admin/queries";
 import type { AutoLinkEntry } from "@/lib/data/types";
 import {
@@ -55,9 +54,12 @@ import {
   peptideSchema,
   type ContentStatus,
   type EvidenceGrade,
+  type HalfLifeData,
   type InteractionItem,
   type LabelDose,
   type LegalStatus,
+  type MixedShelfLife,
+  type PerVialNote,
   type PriceRange,
   type ReconstitutionPreset,
   type SideEffectItem,
@@ -94,6 +96,11 @@ interface PeptideFormValues {
   regulatoryEntry: string | null;
   priceRanges: PriceRange[];
   priceCheckedDate: string | null;
+  costNotes: string;
+  costMetaDescription: string;
+  halfLifeData: HalfLifeData | null;
+  mixedShelfLife: MixedShelfLife[];
+  perVialNotes: PerVialNote[];
   legalAccessSummary: string;
   goals: string[];
   relatedPeptides: string[];
@@ -113,6 +120,11 @@ export interface PeptideFormProps {
   references: AdminReferenceBundle;
   autoLinks: readonly AutoLinkEntry[];
   initialNotice?: string | null;
+}
+
+/** Turns a blank text box into `undefined`, so optional URL and select fields pass validation. */
+function blankToUndefined(value: unknown): string | undefined {
+  return typeof value === "string" && value.trim() !== "" ? value : undefined;
 }
 
 const LEGAL_STATUS_LABELS: Record<LegalStatus, string> = {
@@ -169,6 +181,11 @@ export function PeptideForm({
       regulatoryEntry: initialData.regulatoryEntry ?? null,
       priceRanges: initialData.priceRanges ?? [],
       priceCheckedDate: initialData.priceCheckedDate ?? null,
+      costNotes: initialData.costNotes ?? "",
+      costMetaDescription: initialData.costMetaDescription ?? "",
+      halfLifeData: initialData.halfLifeData ?? null,
+      mixedShelfLife: initialData.mixedShelfLife ?? [],
+      perVialNotes: initialData.perVialNotes ?? [],
       legalAccessSummary: initialData.legalAccessSummary ?? "",
       goals: initialData.goals ?? [],
       relatedPeptides: initialData.relatedPeptides ?? [],
@@ -203,45 +220,83 @@ export function PeptideForm({
     control: form.control,
     name: "priceRanges",
   });
+  const mixedShelfLifeFields = useFieldArray({
+    control: form.control,
+    name: "mixedShelfLife",
+  });
+  const perVialFields = useFieldArray({
+    control: form.control,
+    name: "perVialNotes",
+  });
 
   const watched = useWatch({ control: form.control });
 
   const checklist = useMemo(
     () =>
-      runPrePublishChecklist(
-        peptideToChecklistInput({
-          name: watched.name,
-          metaDescription: watched.metaDescription,
-          summary: watched.summary,
-          mechanism: watched.mechanism,
-          halfLife: watched.halfLife,
-          evidenceSummary: watched.evidenceSummary,
-          legalAccessSummary: watched.legalAccessSummary,
-          keyTakeaways: (watched.keyTakeaways ?? []).filter(
-            (s): s is string => typeof s === "string",
-          ),
-          contraindications: (watched.contraindications ?? []).filter(
-            (s): s is string => typeof s === "string",
-          ),
-          body: watched.body,
-          labelDoses: (watched.labelDoses ?? []).map((d) => ({
-            indication: d.indication ?? "",
-            dose: d.dose ?? "",
-            schedule: d.schedule ?? "",
-            route: d.route ?? "",
-            citation: d.citation ?? "",
-            sourceUrl: d.sourceUrl || undefined,
-          })),
-          faqs: (watched.faqs ?? []).map((f) => ({
-            question: f.question ?? "",
-            answer: f.answer ?? "",
-          })),
-          reviewer: watched.reviewer ?? null,
-          lastReviewed: watched.lastReviewed
-            ? new Date(watched.lastReviewed)
-            : null,
-        }),
-      ),
+      runPeptidePublishChecklist({
+        name: watched.name,
+        metaDescription: watched.metaDescription,
+        summary: watched.summary,
+        mechanism: watched.mechanism,
+        halfLife: watched.halfLife,
+        evidenceSummary: watched.evidenceSummary,
+        legalAccessSummary: watched.legalAccessSummary,
+        keyTakeaways: (watched.keyTakeaways ?? []).filter(
+          (s): s is string => typeof s === "string",
+        ),
+        contraindications: (watched.contraindications ?? []).filter(
+          (s): s is string => typeof s === "string",
+        ),
+        body: watched.body,
+        labelDoses: (watched.labelDoses ?? []).map((d) => ({
+          indication: d.indication ?? "",
+          dose: d.dose ?? "",
+          schedule: d.schedule ?? "",
+          route: d.route ?? "",
+          citation: d.citation ?? "",
+          sourceUrl: d.sourceUrl || undefined,
+        })),
+        priceRanges: (watched.priceRanges ?? []).map((r) => ({
+          channel: r.channel ?? "",
+          lowUsd: Number(r.lowUsd) || 0,
+          highUsd: Number(r.highUsd) || 0,
+          unit: r.unit ?? "",
+          sourceUrl: r.sourceUrl || undefined,
+          sourceLabel: r.sourceLabel || undefined,
+        })),
+        priceCheckedDate: watched.priceCheckedDate
+          ? new Date(watched.priceCheckedDate)
+          : null,
+        costNotes: watched.costNotes,
+        costMetaDescription: watched.costMetaDescription,
+        halfLifeData: watched.halfLifeData
+          ? {
+              hours: Number(watched.halfLifeData.hours) || 0,
+              citation: watched.halfLifeData.citation ?? "",
+              sourceUrl: watched.halfLifeData.sourceUrl || undefined,
+            }
+          : null,
+        mixedShelfLife: (watched.mixedShelfLife ?? []).map((item) => ({
+          condition: item.condition ?? "",
+          days: Number(item.days) || 0,
+          citation: item.citation ?? "",
+          sourceUrl: item.sourceUrl || undefined,
+        })),
+        perVialNotes: (watched.perVialNotes ?? []).map((entry) => ({
+          vialMg: Number(entry.vialMg) || 0,
+          notes: entry.notes ?? "",
+          metaDescription: entry.metaDescription || undefined,
+          status: entry.status ?? "draft",
+        })),
+        faqs: (watched.faqs ?? []).map((f) => ({
+          question: f.question ?? "",
+          answer: f.answer ?? "",
+        })),
+        reviewer: watched.reviewer ?? null,
+        lastReviewed: watched.lastReviewed
+          ? new Date(watched.lastReviewed)
+          : null,
+      }),
     [watched],
   );
 
@@ -259,6 +314,24 @@ export function PeptideForm({
               ...r,
               lowUsd: Number(r.lowUsd) || 0,
               highUsd: Number(r.highUsd) || 0,
+            })),
+            halfLifeData: values.halfLifeData
+              ? {
+                  ...values.halfLifeData,
+                  hours: Number(values.halfLifeData.hours),
+                }
+              : null,
+            mixedShelfLife: values.mixedShelfLife.map((item) => ({
+              ...item,
+              days: Number(item.days),
+            })),
+            perVialNotes: values.perVialNotes.map((entry) => ({
+              ...entry,
+              vialMg: Number(entry.vialMg),
+              waterMl: entry.waterMl ? Number(entry.waterMl) : undefined,
+              targetDoseMcg: entry.targetDoseMcg
+                ? Number(entry.targetDoseMcg)
+                : undefined,
             })),
             reconstitutionPreset: values.reconstitutionPreset
               ? {
@@ -1318,6 +1391,23 @@ export function PeptideForm({
                       className="mt-2.5"
                       {...form.register(`priceRanges.${index}.notes`)}
                     />
+                    <div className="mt-2.5 grid grid-cols-1 gap-2.5 sm:grid-cols-[1fr_2fr]">
+                      <Input
+                        compact
+                        aria-label={`Price range ${index + 1} source name`}
+                        placeholder="Source name (e.g. NADAC survey)"
+                        {...form.register(`priceRanges.${index}.sourceLabel`)}
+                      />
+                      <Input
+                        compact
+                        type="url"
+                        aria-label={`Price range ${index + 1} source link`}
+                        placeholder="Source link (public, non-seller; add one when the source has a stable page)"
+                        {...form.register(`priceRanges.${index}.sourceUrl`, {
+                          setValueAs: blankToUndefined,
+                        })}
+                      />
+                    </div>
                   </div>
                 ))}
 
@@ -1333,6 +1423,7 @@ export function PeptideForm({
                       highUsd: 0,
                       unit: "per month",
                       notes: "",
+                      sourceLabel: "",
                     })
                   }
                 >
@@ -1397,6 +1488,365 @@ export function PeptideForm({
                   </FormItem>
                 )}
               />
+            </CardContent>
+          </Card>
+
+          {/* Cost explainer page copy */}
+          <Card>
+            <CardHeader>
+              <CardTitle>Cost explainer page (/peptides/…/cost)</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <p className="text-[13px] leading-[1.5] text-muted-foreground">
+                The cost page is published only when this copy is filled in and
+                the price ranges above each name a public, non-seller source and
+                carry a checked date. Leave the copy empty to keep the page
+                off.
+              </p>
+              <FormField
+                control={form.control}
+                name="costMetaDescription"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Cost page meta description</FormLabel>
+                    <FormControl>
+                      <Textarea rows={2} maxLength={320} {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              <FormField
+                control={form.control}
+                name="costNotes"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Cost explainer (Markdown)</FormLabel>
+                    <MarkdownEditor
+                      id="peptide-cost-notes"
+                      value={field.value}
+                      onChange={field.onChange}
+                      autoLinks={autoLinks}
+                      ariaLabel="Cost explainer Markdown"
+                    />
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+            </CardContent>
+          </Card>
+
+          {/* Cited tool data: half-life and shelf life */}
+          <Card>
+            <CardHeader>
+              <CardTitle>Cited tool data (half-life and shelf life)</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <p className="text-[13px] leading-[1.5] text-muted-foreground">
+                These feed the half-life and shelf-life tools. Add a figure only
+                when a label or a study states it. A peptide with no cited
+                figure does not appear in the tool.
+              </p>
+
+              <div className="rounded-lg border border-border bg-paper/45 p-3.5 space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <Label className="text-[13.5px]">Cited half-life</Label>
+                  <Button
+                    type="button"
+                    variant="light"
+                    shape="compact"
+                    size="compact"
+                    onClick={() =>
+                      form.setValue(
+                        "halfLifeData",
+                        watched.halfLifeData
+                          ? null
+                          : { hours: 24, citation: "" },
+                      )
+                    }
+                  >
+                    {watched.halfLifeData ? "Remove half-life" : "Add half-life"}
+                  </Button>
+                </div>
+                {watched.halfLifeData ? (
+                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-4">
+                    <Input
+                      compact
+                      type="number"
+                      step="any"
+                      min={0}
+                      aria-label="Half-life in hours"
+                      placeholder="Half-life (hours)"
+                      {...form.register("halfLifeData.hours", {
+                        valueAsNumber: true,
+                      })}
+                    />
+                    <Input
+                      compact
+                      aria-label="Half-life citation"
+                      placeholder="Citation (e.g. prescribing label, author year)"
+                      className="sm:col-span-3"
+                      {...form.register("halfLifeData.citation")}
+                    />
+                    <Input
+                      compact
+                      type="url"
+                      aria-label="Half-life source link"
+                      placeholder="Source link"
+                      className="sm:col-span-2"
+                      {...form.register("halfLifeData.sourceUrl", {
+                        setValueAs: blankToUndefined,
+                      })}
+                    />
+                    <Input
+                      compact
+                      aria-label="Half-life PMID"
+                      placeholder="PMID"
+                      {...form.register("halfLifeData.pmid")}
+                    />
+                    <Input
+                      compact
+                      aria-label="Half-life DOI"
+                      placeholder="DOI"
+                      {...form.register("halfLifeData.doi")}
+                    />
+                    <Input
+                      compact
+                      aria-label="Half-life notes"
+                      placeholder="Notes (population, route, dose studied)"
+                      className="sm:col-span-4"
+                      {...form.register("halfLifeData.notes")}
+                    />
+                  </div>
+                ) : (
+                  <p className="text-[13px] text-muted-foreground">
+                    No cited half-life. The peptide is left out of the half-life
+                    tool.
+                  </p>
+                )}
+              </div>
+
+              <div className="space-y-3">
+                <Label className="text-[13.5px]">
+                  Cited storage limits after mixing
+                </Label>
+                {mixedShelfLifeFields.fields.map((item, index) => (
+                  <div
+                    key={item.id}
+                    className="rounded-lg border border-border bg-paper/45 p-3.5"
+                  >
+                    <ArrayItemHeader
+                      index={index}
+                      total={mixedShelfLifeFields.fields.length}
+                      label="Storage limit"
+                      onMoveUp={() => mixedShelfLifeFields.move(index, index - 1)}
+                      onMoveDown={() =>
+                        mixedShelfLifeFields.move(index, index + 1)
+                      }
+                      onRemove={() => mixedShelfLifeFields.remove(index)}
+                    />
+                    <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-4">
+                      <Input
+                        compact
+                        aria-label={`Storage limit ${index + 1} condition`}
+                        placeholder="Condition (e.g. Refrigerated, 2–8 °C)"
+                        className="sm:col-span-3"
+                        {...form.register(`mixedShelfLife.${index}.condition`)}
+                      />
+                      <Input
+                        compact
+                        type="number"
+                        step="any"
+                        min={0}
+                        aria-label={`Storage limit ${index + 1} days`}
+                        placeholder="Days"
+                        {...form.register(`mixedShelfLife.${index}.days`, {
+                          valueAsNumber: true,
+                        })}
+                      />
+                      <Input
+                        compact
+                        aria-label={`Storage limit ${index + 1} citation`}
+                        placeholder="Citation"
+                        className="sm:col-span-2"
+                        {...form.register(`mixedShelfLife.${index}.citation`)}
+                      />
+                      <Input
+                        compact
+                        type="url"
+                        aria-label={`Storage limit ${index + 1} source link`}
+                        placeholder="Source link"
+                        className="sm:col-span-2"
+                        {...form.register(`mixedShelfLife.${index}.sourceUrl`, {
+                          setValueAs: blankToUndefined,
+                        })}
+                      />
+                      <Input
+                        compact
+                        aria-label={`Storage limit ${index + 1} PMID`}
+                        placeholder="PMID"
+                        {...form.register(`mixedShelfLife.${index}.pmid`)}
+                      />
+                      <Input
+                        compact
+                        aria-label={`Storage limit ${index + 1} DOI`}
+                        placeholder="DOI"
+                        {...form.register(`mixedShelfLife.${index}.doi`)}
+                      />
+                      <Input
+                        compact
+                        aria-label={`Storage limit ${index + 1} notes`}
+                        placeholder="Notes (optional)"
+                        className="sm:col-span-4"
+                        {...form.register(`mixedShelfLife.${index}.notes`)}
+                      />
+                    </div>
+                  </div>
+                ))}
+                <Button
+                  type="button"
+                  variant="light"
+                  shape="compact"
+                  size="compact"
+                  onClick={() =>
+                    mixedShelfLifeFields.append({
+                      condition: "",
+                      days: 28,
+                      citation: "",
+                    })
+                  }
+                >
+                  <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Add storage limit</span>
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Per-vial reconstitution pages */}
+          <Card>
+            <CardHeader>
+              <CardTitle>Per-vial reconstitution pages</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-3">
+              <p className="text-[13px] leading-[1.5] text-muted-foreground">
+                One entry per vial size. A page goes live only when its status is
+                published and its notes reach at least 200 words (the checklist
+                counts them). Unfinished entries stay off the site.
+              </p>
+              {perVialFields.fields.map((item, index) => (
+                <div
+                  key={item.id}
+                  className="rounded-lg border border-border bg-paper/45 p-3.5 space-y-2.5"
+                >
+                  <ArrayItemHeader
+                    index={index}
+                    total={perVialFields.fields.length}
+                    label="Vial page"
+                    onMoveUp={() => perVialFields.move(index, index - 1)}
+                    onMoveDown={() => perVialFields.move(index, index + 1)}
+                    onRemove={() => perVialFields.remove(index)}
+                  />
+                  <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+                    <Input
+                      compact
+                      type="number"
+                      step="any"
+                      min={0}
+                      aria-label={`Vial page ${index + 1} vial size in mg`}
+                      placeholder="Vial (mg)"
+                      {...form.register(`perVialNotes.${index}.vialMg`, {
+                        valueAsNumber: true,
+                      })}
+                    />
+                    <Input
+                      compact
+                      type="number"
+                      step="any"
+                      min={0}
+                      aria-label={`Vial page ${index + 1} water in mL`}
+                      placeholder="Water (mL)"
+                      {...form.register(`perVialNotes.${index}.waterMl`, {
+                        setValueAs: (v) => (v === "" || v == null ? undefined : Number(v)),
+                      })}
+                    />
+                    <Input
+                      compact
+                      type="number"
+                      step="any"
+                      min={0}
+                      aria-label={`Vial page ${index + 1} sample dose in mcg`}
+                      placeholder="Sample dose (mcg)"
+                      {...form.register(`perVialNotes.${index}.targetDoseMcg`, {
+                        setValueAs: (v) => (v === "" || v == null ? undefined : Number(v)),
+                      })}
+                    />
+                    <select
+                      aria-label={`Vial page ${index + 1} syringe`}
+                      className="h-9 rounded-md border border-input bg-background px-2 text-[13.5px]"
+                      {...form.register(`perVialNotes.${index}.syringeType`, {
+                        setValueAs: blankToUndefined,
+                      })}
+                    >
+                      <option value="">Syringe: preset</option>
+                      {SYRINGE_TYPES.map((type) => (
+                        <option key={type} value={type}>
+                          {type}
+                        </option>
+                      ))}
+                    </select>
+                    <select
+                      aria-label={`Vial page ${index + 1} status`}
+                      className="h-9 rounded-md border border-input bg-background px-2 text-[13.5px]"
+                      {...form.register(`perVialNotes.${index}.status`)}
+                    >
+                      <option value="draft">Draft</option>
+                      <option value="published">Published</option>
+                    </select>
+                  </div>
+                  <Textarea
+                    rows={2}
+                    maxLength={320}
+                    aria-label={`Vial page ${index + 1} meta description`}
+                    placeholder="Meta description (required to publish)"
+                    {...form.register(`perVialNotes.${index}.metaDescription`)}
+                  />
+                  <FormField
+                    control={form.control}
+                    name={`perVialNotes.${index}.notes`}
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Notes for this vial size (Markdown)</FormLabel>
+                        <MarkdownEditor
+                          id={`peptide-per-vial-notes-${index}`}
+                          value={field.value}
+                          onChange={field.onChange}
+                          autoLinks={autoLinks}
+                          ariaLabel={`Vial page ${index + 1} Markdown notes`}
+                        />
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                </div>
+              ))}
+              <Button
+                type="button"
+                variant="light"
+                shape="compact"
+                size="compact"
+                onClick={() =>
+                  perVialFields.append({
+                    vialMg: 5,
+                    notes: "",
+                    metaDescription: "",
+                    status: "draft",
+                  })
+                }
+              >
+                <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Add vial size</span>
+              </Button>
             </CardContent>
           </Card>
 

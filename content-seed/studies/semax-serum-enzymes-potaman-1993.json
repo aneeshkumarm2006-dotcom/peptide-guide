@@ -1,0 +1,17 @@
+{
+  "title": "Degradation of ACTH/MSH(4-10) and its synthetic analog semax by rat serum enzymes: an inhibitor study",
+  "slug": "semax-serum-enzymes-potaman-1993",
+  "shortName": "Potaman et al. (1993)",
+  "authors": "Potaman VN, Alfeeva LY, Kamensky AA, et al.",
+  "journal": "Peptides",
+  "year": 1993,
+  "type": "In vitro",
+  "sampleSize": "Rat serum peptidase inhibitor assays",
+  "finding": "Aminopeptidases (inhibited up to 66% by bestatin and 33% by puromycin) and angiotensin-converting enzyme (inhibited ~15% by lisinopril) mediated most proteolytic hydrolysis of Semax in rat serum.",
+  "pmid": "8392718",
+  "doi": "10.1016/0196-9781(93)90137-6",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

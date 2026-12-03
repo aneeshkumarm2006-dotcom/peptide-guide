@@ -1,0 +1,50 @@
+{
+  "peptide": "kisspeptin",
+  "slug": "kisspeptin",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved investigational peptide family (kisspeptin-54 and kisspeptin-10); Kisspeptin-10 remains in active 503A Category 2 of the interim bulk drug substances compounding policy (added 29 Sep 2023 and retained on the 22 Apr 2026 safety-risks page and 14 May 2026 categories list) due to potential significant safety risks including immunogenicity, peptide-related impurities, API characterisation complexities, and absent or limited route-specific safety data.",
+  "approvedBrands": [],
+  "compounding503A": "Kisspeptin-10 is listed in active 503A Category 2 (Bulk Drug Substances that Raise Significant Safety Risks; added 29 Sep 2023 and retained on the 14 May 2026 categories list). Not eligible for interim 503A enforcement discretion and excluded from the October 2026 draft HHS policy.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding.",
+  "compoundingSummary": "Restricted under active 503A Category 2 safety-risk policy (Kisspeptin-10 added 29 Sep 2023); no approved human medicine",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S2.2.1, Testosterone-stimulating peptides in males; S0, Non-Approved Substances)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA lists Kisspeptin-10 in active 503A Category 2 (added 29 Sep 2023) on both the compounding safety-risks page (current as of 22 Apr 2026) and the 503A nominated bulk drug substances categories PDF (updated 14 May 2026), citing immunogenicity risk for certain routes, peptide-related impurities and API characterization complexities, and absent or limited human safety data for proposed routes. Not included in the October 2026 draft HHS policy.",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified active 503A Category 2 status for Kisspeptin-10 on both the safety-risks page and 14 May 2026 503A categories list, plus WADA S2.2.1 and S0 status",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment",
+      "summary": "Confirmed Kisspeptin-10 remains in active 503A Category 2 with no 503A/503B compounding pathway and that kisspeptin and its agonist analogues are prohibited under WADA S2.2.1 in males (and S0 as unapproved drugs)."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "2023-09-29 Category 2 listing",
+      "to": "Confirmed active 503A Category 2 on updated compounding safety-risks page",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Retains Kisspeptin-10 in active Category 2 citing immunogenicity, impurities, API characterisation complexities, and limited route-specific safety data."
+    },
+    {
+      "date": "2023-09-29",
+      "field": "compounding503A",
+      "from": "Nominated 503A bulk drug substance",
+      "to": "Placed in active 503A Category 2 (potential significant safety risks)",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Added Kisspeptin-10 to active 503A Category 2 safety-risks list."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

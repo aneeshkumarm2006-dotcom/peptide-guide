@@ -1,0 +1,50 @@
+{
+  "peptide": "dsip",
+  "slug": "dsip",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved synthetic nonapeptide (emideltide / delta sleep-inducing peptide); listed on the official compounding safety-risks page under substances previously placed in Category 2 whose nominations were withdrawn, citing immunogenicity risks, peptide-related impurities, API characterisation complexities, and absent route-specific human safety data. FDA's briefing document dated 11 May 2026 for the 23-24 July 2026 PCAC meeting recommended against 503A bulks-list inclusion, and DSIP is not among the six peptides in the appendix to the October 2026 draft HHS 503A policy.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the statutory 503A bulks list and not a component of an approved drug. Previously placed in Category 2 before nomination withdrawal; FDA PCAC briefing (dated 11 May 2026 for the 23-24 Jul 2026 meeting) recommended against placing emideltide (free base) or emideltide acetate on the 503A bulks list. Of the seven peptides evaluated at the same July 2026 PCAC meeting, emideltide (DSIP) is the one that is not among the six peptides in the appendix to the October 2026 draft HHS 503A enforcement-discretion policy.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding.",
+  "compoundingSummary": "No country found where it is registered as a drug; withdrawn Category 2 safety-risk listing; FDA's briefing recommended against 503A inclusion for the July 2026 PCAC meeting; left out of the October 2026 draft HHS policy",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S0, Non-Approved Substances): FDA found no country where DSIP is registered as a drug",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA safety-risks page (22 Apr 2026) lists Emideltide (DSIP) under substances nominated but withdrawn from Category 2, citing immunogenicity risk, peptide-related impurities, API characterization complexities, and no identified safety information for the proposed route of administration. FDA's 11 May 2026 PCAC briefing for the 23-24 Jul 2026 meeting evaluated emideltide free base and emideltide acetate (proposed 1 mg/mL SC injection for chronic insomnia, narcolepsy, and opioid withdrawal) and recommended against adding either to the 503A Bulks List, noting it is not registered as a drug in any country, has zero human SC safety or efficacy data, has limited 0.5 mg/mL free-base water solubility, stimulates opioid-enkephalin release with unstudied addiction risk, and produced progressive hypotension events in IV withdrawal cohorts. Excluded from the October 2026 draft HHS 503A enforcement-discretion notice (91 FR 68526).",
+      "sourceUrl": "https://www.fda.gov/media/193344/download"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified exclusion from the October 2026 draft HHS 503A policy (91 FR 68526), FDA safety-risks page, July 2026 PCAC briefing, and WADA S0 prohibition",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22192.pdf",
+      "summary": "Confirmed no country found where Emideltide (DSIP) is registered as a drug, that it is not among the six peptides in the October 2026 draft HHS policy, that it is ineligible for 503A or 503B compounding, and that it falls under WADA S0 as a non-approved substance."
+    },
+    {
+      "date": "2026-07-23",
+      "field": "compounding503A",
+      "from": "Withdrawn from Category 2",
+      "to": "Evaluated by Pharmacy Compounding Advisory Committee (23-24 Jul 2026); FDA briefing recommended against 503A Bulks List inclusion",
+      "sourceUrl": "https://www.fda.gov/media/193344/download",
+      "summary": "FDA CDER briefing (dated 11 May 2026) evaluated emideltide free base and acetate for chronic insomnia, narcolepsy, and opioid withdrawal and recommended against 503A inclusion, citing zero human SC data, contradictory IV insomnia trials, limited free-base solubility, and unstudied opioid-linked addiction risk."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Category 2 interim listing",
+      "to": "Listed under substances nominated but withdrawn with safety-risk summary",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Compounding safety-risks page notes immunogenicity risk, peptide-related impurities, API characterisation complexities, and no identified safety information for proposed routes."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

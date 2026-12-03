@@ -1,0 +1,17 @@
+{
+  "title": "Acute and delayed effects of DSIP (delta sleep-inducing peptide) on human sleep behavior",
+  "slug": "dsip-healthy-volunteers-schneider-helmert-1981",
+  "shortName": "Schneider-Helmert et al. (1981)",
+  "authors": "Schneider-Helmert D, Gnirss F, Monnier M, et al.",
+  "journal": "Int J Clin Pharmacol Ther Toxicol",
+  "year": 1981,
+  "type": "RCT",
+  "sampleSize": "6 healthy volunteers (double-blind crossover)",
+  "finding": "First-in-human crossover pilot using morning 25 nmol/kg slow IV infusions reported a 59% median rise in daytime sleep over 130 minutes and improved sleep efficiency the following night without classical daytime sedation or acute side effects.",
+  "pmid": "6895513",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

@@ -2,7 +2,16 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import type { z } from "zod";
+import { checkPeptideExtraPages } from "@/lib/admin/peptide-publish";
 import {
+  canonicalComparisonSlug,
+  evaluateComparisonPublishability,
+} from "@/lib/compare/comparison-helpers";
+import { countWords } from "@/lib/data/formatters";
+import { perVialSlug } from "@/lib/peptides/per-vial";
+import {
+  ALTERNATIVES_MIN_WORDS,
+  alternativeSeedSchema,
   blendSeedSchema,
   comparisonSeedSchema,
   correctionSeedSchema,
@@ -13,7 +22,9 @@ import {
   postSeedSchema,
   redirectSeedSchema,
   regulatoryEntrySeedSchema,
+  sitePageSeedSchema,
   studySeedSchema,
+  type AlternativeSeedInput,
   type BlendSeedInput,
   type ComparisonSeedInput,
   type CorrectionInput,
@@ -24,6 +35,7 @@ import {
   type PostSeedInput,
   type RedirectInput,
   type RegulatoryEntrySeedInput,
+  type SitePageSeedInput,
   type StudySeedInput,
 } from "@/lib/schemas/index";
 
@@ -42,6 +54,8 @@ export interface SeedDataset {
   comparisons: SeedRecord<ComparisonSeedInput>[];
   glossary: SeedRecord<GlossaryTermSeedInput>[];
   posts: SeedRecord<PostSeedInput>[];
+  pages: SeedRecord<SitePageSeedInput>[];
+  alternatives: SeedRecord<AlternativeSeedInput>[];
   corrections: SeedRecord<CorrectionInput>[];
   redirects: SeedRecord<RedirectInput>[];
 }
@@ -190,6 +204,8 @@ export interface SeedDatasetSummary {
   comparisons: number;
   glossary: number;
   posts: number;
+  pages: number;
+  alternatives: number;
   corrections: number;
   redirects: number;
 }
@@ -205,6 +221,8 @@ export function summarizeSeedDataset(dataset: SeedDataset): SeedDatasetSummary {
     comparisons: dataset.comparisons.length,
     glossary: dataset.glossary.length,
     posts: dataset.posts.length,
+    pages: dataset.pages.length,
+    alternatives: dataset.alternatives.length,
     corrections: dataset.corrections.length,
     redirects: dataset.redirects.length,
   };
@@ -265,6 +283,7 @@ export function validateSeedCrossReferences(dataset: SeedDataset): void {
         `components[${idx}].peptide`,
       );
     });
+    assertRefListExists(data.studies, studySlugs, "study", filePath, "studies");
     assertRefExists(data.author, personSlugs, "person", filePath, "author");
     assertRefExists(data.reviewer, personSlugs, "person", filePath, "reviewer");
   }
@@ -272,6 +291,34 @@ export function validateSeedCrossReferences(dataset: SeedDataset): void {
   for (const { filePath, data } of dataset.comparisons) {
     assertRefExists(data.peptideA, peptideSlugs, "peptide", filePath, "peptideA");
     assertRefExists(data.peptideB, peptideSlugs, "peptide", filePath, "peptideB");
+
+    const expectedSlug = canonicalComparisonSlug(data.peptideA, data.peptideB);
+    if (data.slug !== expectedSlug) {
+      throw new SeedValidationError(filePath, [
+        `slug: comparison slug "${data.slug}" must use canonical alphabetical order "${expectedSlug}"`,
+      ]);
+    }
+
+    if (data.status === "published") {
+      const publishability = evaluateComparisonPublishability({
+        title: data.title,
+        metaDescription: data.metaDescription,
+        verdictSummary: data.verdictSummary,
+        body: data.body,
+        faqs: data.faqs,
+        reviewer: data.reviewer,
+        lastReviewed: data.lastReviewed,
+      });
+      if (!publishability.canPublish) {
+        throw new SeedValidationError(
+          filePath,
+          publishability.checklist.blockers.map(
+            (blocker) => `${blocker.id}: ${blocker.message}`,
+          ),
+        );
+      }
+    }
+
     assertRefListExists(
       data.relatedComparisons,
       comparisonSlugs,
@@ -287,7 +334,44 @@ export function validateSeedCrossReferences(dataset: SeedDataset): void {
     assertRefListExists(data.peptides, peptideSlugs, "peptide", filePath, "peptides");
   }
 
+  for (const { filePath, data } of dataset.alternatives) {
+    assertRefExists(data.peptide, peptideSlugs, "peptide", filePath, "peptide");
+    // Same bar as the 600-word rule on comparisons: no thin pages go live.
+    if (data.status === "published") {
+      const words = countWords(data.body);
+      if (words < ALTERNATIVES_MIN_WORDS) {
+        throw new SeedValidationError(filePath, [
+          `body: a published alternatives page needs at least ${ALTERNATIVES_MIN_WORDS} words of prose (has ${words})`,
+        ]);
+      }
+    }
+  }
+
+  const perVialSlugOwners = new Map<string, string>();
   for (const { filePath, data } of dataset.peptides) {
+    // Extra pages: a published peptide's cost copy and published per-vial entries must pass their checklists.
+    if (data.status === "published") {
+      const blockers = checkPeptideExtraPages(data).filter(
+        (check) => check.status === "fail",
+      );
+      if (blockers.length > 0) {
+        throw new SeedValidationError(
+          filePath,
+          blockers.map((check) => `${check.label}: ${check.message}`),
+        );
+      }
+    }
+    for (const entry of data.perVialNotes) {
+      const urlSlug = perVialSlug(data.slug, entry.vialMg);
+      const owner = perVialSlugOwners.get(urlSlug);
+      if (owner) {
+        throw new SeedValidationError(filePath, [
+          `perVialNotes: the page slug "${urlSlug}" is already used by ${owner}`,
+        ]);
+      }
+      perVialSlugOwners.set(urlSlug, filePath);
+    }
+
     assertRefExists(
       data.regulatoryEntry,
       regulatorySlugs,
@@ -382,6 +466,12 @@ export function loadAndValidateSeedDirectory(
   const posts = listFiles(path.join(seedDir, "posts"), ".md").map((f) =>
     parseMarkdownFile(f, postSeedSchema, "body"),
   );
+  const pages = listFiles(path.join(seedDir, "pages"), ".md").map((f) =>
+    parseMarkdownFile(f, sitePageSeedSchema, "body"),
+  );
+  const alternatives = listFiles(path.join(seedDir, "alternatives"), ".md").map(
+    (f) => parseMarkdownFile(f, alternativeSeedSchema, "body"),
+  );
   const corrections = listFiles(path.join(seedDir, "corrections"), ".json").map(
     (f) => parseJsonFile(f, correctionSeedSchema),
   );
@@ -401,6 +491,8 @@ export function loadAndValidateSeedDirectory(
   assertUniqueKeys(comparisons, (r) => r.slug, "comparison slug");
   assertUniqueKeys(glossary, (r) => r.slug, "glossary slug");
   assertUniqueKeys(posts, (r) => r.slug, "post slug");
+  assertUniqueKeys(pages, (r) => r.slug, "page slug");
+  assertUniqueKeys(alternatives, (r) => r.peptide, "alternatives peptide");
   assertUniqueKeys(corrections, (r) => r.slug, "correction slug");
   assertUniqueKeys(redirects, (r) => r.from, "redirect source path");
 
@@ -414,6 +506,8 @@ export function loadAndValidateSeedDirectory(
     comparisons,
     glossary,
     posts,
+    pages,
+    alternatives,
     corrections,
     redirects,
   };

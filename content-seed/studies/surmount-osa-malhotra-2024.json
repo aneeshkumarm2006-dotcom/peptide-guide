@@ -1,0 +1,15 @@
+{
+  "title": "Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity",
+  "slug": "surmount-osa-malhotra-2024",
+  "shortName": "SURMOUNT-OSA (Malhotra et al.)",
+  "authors": "Malhotra A, Grunstein RR, Fietze I, et al.",
+  "journal": "N Engl J Med",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "469 (2 phase 3 trials)",
+  "finding": "Over 52 weeks in adults with moderate-to-severe obstructive sleep apnoea and obesity, maximum tolerated tirzepatide (10 mg or 15 mg) lowered the apnoea-hypopnoea index by 25.3 events/hour vs 5.3 on placebo without PAP therapy (trial 1) and by 29.3 vs 5.5 events/hour alongside PAP therapy (trial 2; P<0.001 for both).",
+  "pmid": "38912654",
+  "doi": "10.1056/NEJMoa2404881",
+  "peptides": ["tirzepatide"],
+  "sample": false
+}

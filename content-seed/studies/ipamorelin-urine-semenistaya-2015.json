@@ -1,0 +1,15 @@
+{
+  "title": "Determination of growth hormone releasing peptides metabolites in human urine after nasal administration of GHRP-1, GHRP-2, GHRP-6, Hexarelin, and Ipamorelin",
+  "slug": "ipamorelin-urine-semenistaya-2015",
+  "shortName": "Semenistaya et al. (Drug Test Anal)",
+  "authors": "Semenistaya E, Zvereva I, Thomas A, et al.",
+  "journal": "Drug Test Anal",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "5 volunteers (1 per GHRP)",
+  "finding": "Showed that ipamorelin is extensively metabolised in humans after nasal dosing and excreted in urine alongside its ipamorelin(1-4) free-acid metabolite, which remained detectable in anti-doping LC-MS/MS urine screens after parent drug clearance.",
+  "pmid": "25869809",
+  "doi": "10.1002/dta.1787",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Testing with growth hormone-releasing factor (GRF(1-29)NH2) and somatomedin C measurements for the evaluation of growth hormone deficiency",
+  "slug": "sermorelin-diagnostic-ranke-1986",
+  "shortName": "Ranke et al. (Eur J Pediatr)",
+  "authors": "Ranke MB, Gruhler M, Rosskamp R, et al.",
+  "journal": "Eur J Pediatr",
+  "year": 1986,
+  "type": "Observational",
+  "sampleSize": "142",
+  "finding": "An intravenous bolus of GRF(1-29)-NH2 at 1 mcg/kg produced identical GH stimulation to GRF(1-40) in 11 young adults and characterised pituitary GH reserve across 131 children and adolescents (45 with idiopathic GHD), though 11 of 45 GHD patients still exceeded the 10 ng/mL peak threshold.",
+  "pmid": "2880720",
+  "doi": "10.1007/BF02429048",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

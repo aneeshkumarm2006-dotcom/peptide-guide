@@ -1,0 +1,50 @@
+{
+  "peptide": "tesamorelin",
+  "slug": "tesamorelin",
+  "legalStatus": "approved",
+  "fdaStatus": "Approved prescription biological medicine (BLA 022505, initially approved 10 Nov 2010 and deemed a Biologics License Application on 23 Mar 2020) indicated for reducing excess abdominal fat in HIV-infected adults with lipodystrophy, currently labelled as Egrifta WR (11.6 mg/vial, approved 25 Mar 2025) and Egrifta SV (2 mg/vial).",
+  "approvedBrands": ["Egrifta WR", "Egrifta SV", "Egrifta"],
+  "compounding503A": "Not eligible for section 503A pharmacy compounding. Because tesamorelin (44 amino acids) is regulated as a biological product licensed under section 351 of the PHS Act rather than a small-molecule drug, biological products are excluded from 503A compounding exemptions.",
+  "compounding503B": "Not eligible for section 503B outsourcing-facility compounding because licensed biological products fall outside section 503B statutory exemptions.",
+  "compoundingSummary": "Approved prescription biologic (BLA 022505); excluded from 503A and 503B pharmacy compounding",
+  "rxRequired": true,
+  "wadaStatus": "Prohibited at all times (S2.2.4, Growth Hormone-Releasing Factors)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA approved original Egrifta (NDA 022505) on 10 Nov 2010, transitioned it to BLA 022505 on 23 Mar 2020 under the BPCIA >40-amino-acid protein definition, and approved Egrifta WR (SUPPL-20, 11.6 mg/vial weekly reconstitution kit) on 25 Mar 2025. Biologics licensed under section 351 are not eligible for 503A or 503B compounding.",
+      "sourceUrl": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/mixing-diluting-or-repackaging-biological-products-outside-scope-approved-biologics-license"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022505",
+  "sourceTitle": "Drugs@FDA: Egrifta (Tesamorelin Acetate, BLA 022505)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified BLA 022505, Aug 2026 Egrifta WR and Jul 2026 Egrifta SV DailyMed prescribing labels, and biologics compounding exclusion",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "summary": "Confirmed current Egrifta WR (1.28 mg daily from 11.6 mg multi-dose vial) and Egrifta SV (1.4 mg daily from 2 mg single-dose vial) labels and non-substitutability warning."
+    },
+    {
+      "date": "2025-03-25",
+      "field": "fdaStatus",
+      "from": "Egrifta SV 2 mg single-dose vial only",
+      "to": "Approved Egrifta WR 11.6 mg multi-dose weekly-reconstitution formulation (BLA 022505 SUPPL-20)",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022505",
+      "summary": "Approved weekly-reconstitution 11.6 mg/vial presentation delivering 1.28 mg (0.16 mL) daily for 7 days per reconstituted vial."
+    },
+    {
+      "date": "2020-03-23",
+      "field": "compounding503A",
+      "from": "Former NDA 022505 drug product",
+      "to": "Deemed a Biologics License Application (BLA 022505), excluding tesamorelin from 503A and 503B compounding",
+      "sourceUrl": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/mixing-diluting-or-repackaging-biological-products-outside-scope-approved-biologics-license",
+      "summary": "Transitioned to BLA status as a 44-amino-acid protein product under the BPCI Act deemed-to-be-a-license provision."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

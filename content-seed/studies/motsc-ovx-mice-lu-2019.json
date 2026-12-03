@@ -1,0 +1,17 @@
+{
+  "title": "MOTS-c peptide regulates adipose homeostasis to prevent ovariectomy-induced metabolic dysfunction",
+  "slug": "motsc-ovx-mice-lu-2019",
+  "shortName": "Lu et al. (2019, J Mol Med)",
+  "authors": "Lu H, Wei M, Zhai Y, et al.",
+  "journal": "J Mol Med (Berl)",
+  "year": 2019,
+  "type": "Animal",
+  "sampleSize": "Ovariectomised female mice (12-week model)",
+  "finding": "Systemic MOTS-c prevented ovariectomy-induced weight gain and insulin resistance in female mice, increased brown-fat activation, and lowered white-adipose inflammation in an AMPK-dependent manner.",
+  "pmid": "30725119",
+  "doi": "10.1007/s00109-018-01738-w",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

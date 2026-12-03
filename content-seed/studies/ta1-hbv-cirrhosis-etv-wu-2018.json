@@ -1,0 +1,17 @@
+{
+  "title": "Combination of entecavir with thymosin alpha-1 in HBV-related compensated cirrhosis: a prospective multicenter randomized open-label study",
+  "slug": "ta1-hbv-cirrhosis-etv-wu-2018",
+  "shortName": "Wu et al. (2018, HBV Cirrhosis)",
+  "authors": "Wu X, Shi Y, Zhou J, et al.",
+  "journal": "Expert Opin Biol Ther",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "690 adults with HBV-related compensated cirrhosis",
+  "finding": "Adding 52 weeks of thymosin alpha-1 to standard entecavir therapy showed no statistically significant difference in cumulative liver decompensation, hepatocellular carcinoma, death, or virological response over a 38.2-month median follow-up.",
+  "pmid": "30063860",
+  "doi": "10.1080/14712598.2018.1451511",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Comparison of various in vitro model systems of the metabolism of synthetic doping peptides: Proteolytic enzymes, human blood serum, liver and kidney microsomes and liver S9 fraction",
+  "slug": "tb500-human-metabolism-zvereva-2016",
+  "shortName": "Zvereva et al. (J Proteomics)",
+  "authors": "Zvereva I, Semenistaya E, Krotov G, et al.",
+  "journal": "J Proteomics",
+  "year": 2016,
+  "type": "In vitro",
+  "sampleSize": "Human microsomes, S9 & serum",
+  "finding": "Incubating TB-500 with human kidney microsomes, liver S9 fraction, and human serum demonstrated extensive proteolytic cleavage across peptide bonds despite N-terminal acetylation, generating C-terminally truncated metabolite profiles suited for anti-doping screening.",
+  "pmid": "27569051",
+  "doi": "10.1016/j.jprot.2016.08.016",
+  "peptides": ["tb-500"],
+  "sample": false
+}

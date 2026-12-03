@@ -1,0 +1,15 @@
+{
+  "title": "Sermorelin: a review of its use in the diagnosis and treatment of children with idiopathic growth hormone deficiency",
+  "slug": "sermorelin-review-prakash-1999",
+  "shortName": "Prakash & Goa (BioDrugs)",
+  "authors": "Prakash A, Goa KL",
+  "journal": "BioDrugs",
+  "year": 1999,
+  "type": "Observational",
+  "sampleSize": "Clinical review",
+  "finding": "Clinical pharmacology review concluding that intravenous sermorelin 1 mcg/kg serves as a specific pituitary diagnostic test and bedtime subcutaneous sermorelin 30 mcg/kg/day increased 12-month height velocity in paediatric GHD, with transient facial flushing and injection-site pain as the most common adverse events.",
+  "pmid": "18031173",
+  "doi": "10.2165/00063030-199912020-00007",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

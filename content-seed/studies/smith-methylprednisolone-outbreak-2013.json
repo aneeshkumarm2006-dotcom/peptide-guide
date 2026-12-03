@@ -1,0 +1,15 @@
+{
+  "title": "Fungal infections associated with contaminated methylprednisolone injections.",
+  "slug": "smith-methylprednisolone-outbreak-2013",
+  "shortName": "Smith 2013 (contaminated compounded steroid)",
+  "authors": "Smith RM, Schaefer MK, Kainer MA, et al.",
+  "journal": "N Engl J Med",
+  "year": 2013,
+  "type": "Observational",
+  "sampleSize": "749 reported cases among 13,534 exposed people",
+  "finding": "An outbreak traced to preservative-free methylprednisolone from a single compounding pharmacy caused 749 reported fungal infections and 61 deaths (8%). Of 728 cases with detailed data, 31% had meningitis with no other documented infection, and unopened vials from three recalled lots contained fungus.",
+  "pmid": "23252499",
+  "doi": "10.1056/NEJMoa1213978",
+  "peptides": [],
+  "sample": false
+}

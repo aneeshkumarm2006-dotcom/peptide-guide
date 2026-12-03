@@ -1,0 +1,15 @@
+{
+  "title": "Melanocortin-derived tripeptide KPV has anti-inflammatory potential in murine models of inflammatory bowel disease",
+  "slug": "kpv-ibd-mice-kannengiesser-2008",
+  "shortName": "Kannengiesser et al. (Inflamm Bowel Dis)",
+  "authors": "Kannengiesser K, Maaser C, Heidemann J, et al.",
+  "journal": "Inflamm Bowel Dis",
+  "year": 2008,
+  "type": "Animal",
+  "sampleSize": "Murine colitis models",
+  "finding": "In murine DSS colitis and CD45RBhi transfer colitis, KPV accelerated weight recovery and lowered colonic inflammatory infiltrates and myeloperoxidase activity, and rescued all MC1R-deficient (MC1Re/e) mice from DSS-colitis mortality.",
+  "pmid": "18092346",
+  "doi": "10.1002/ibd.20334",
+  "peptides": ["kpv"],
+  "sample": false
+}

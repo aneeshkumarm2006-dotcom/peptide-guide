@@ -1,0 +1,15 @@
+{
+  "title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
+  "slug": "sustain-6-marso-2016",
+  "shortName": "SUSTAIN-6 (Marso et al.)",
+  "authors": "Marso SP, Bain SC, Consoli A, et al.",
+  "journal": "N Engl J Med",
+  "year": 2016,
+  "type": "RCT",
+  "sampleSize": "3,297",
+  "finding": "Over 104 weeks in adults with type 2 diabetes at high cardiovascular risk, once-weekly semaglutide 0.5 mg or 1.0 mg lowered major adverse cardiovascular events compared with placebo (6.6% vs 8.9%; HR 0.74, 95% CI 0.58 to 0.95; P<0.001 for noninferiority), while retinopathy complications were higher with semaglutide (HR 1.76; P=0.02).",
+  "pmid": "27633186",
+  "doi": "10.1056/NEJMoa1607141",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

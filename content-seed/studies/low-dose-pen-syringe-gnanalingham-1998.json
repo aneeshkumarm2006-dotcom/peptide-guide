@@ -1,0 +1,15 @@
+{
+  "title": "Accuracy and reproducibility of low dose insulin administration using pen-injectors and syringes",
+  "slug": "low-dose-pen-syringe-gnanalingham-1998",
+  "shortName": "Gnanalingham et al. (Arch Dis Child)",
+  "authors": "Gnanalingham MG, Newland P, Smith CP",
+  "journal": "Arch Dis Child",
+  "year": 1998,
+  "type": "Observational",
+  "sampleSize": "15 weighed draws per dose across 5 pens each and 5 nurses using 30 U syringes",
+  "finding": "At 1 unit, 30-unit syringes averaged 1.23 +/- 0.09 units (a 23% +/- 9% overdose error) versus 10.1 +/- 0.1 units at a 10-unit target; syringes consistently delivered slightly more than pen injectors and showed large relative error at 1 to 2 units.",
+  "pmid": "9771255",
+  "doi": "10.1136/adc.79.1.59",
+  "peptides": [],
+  "sample": false
+}

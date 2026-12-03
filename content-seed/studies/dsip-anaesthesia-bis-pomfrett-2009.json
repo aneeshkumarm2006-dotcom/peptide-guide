@@ -1,0 +1,17 @@
+{
+  "title": "Delta sleep-inducing peptide alters bispectral index, the electroencephalogram and heart rate variability when used as an adjunct to isoflurane anaesthesia",
+  "slug": "dsip-anaesthesia-bis-pomfrett-2009",
+  "shortName": "Pomfrett et al. (2009)",
+  "authors": "Pomfrett CJ, Dolling S, Anders NR, et al.",
+  "journal": "Eur J Anaesthesiol",
+  "year": 2009,
+  "type": "RCT",
+  "sampleSize": "24 female surgical patients (12 DSIP, 12 saline)",
+  "finding": "In 24 female patients under propofol induction and isoflurane maintenance (12 given saline, 12 given one of three IV DSIP doses of 25, 50 or 100 nmol/kg), DSIP at 25 nmol/kg raised heart rate, lowered heart-rate variability and, paradoxically, reduced delta rhythm and burst suppression while raising bispectral index, which the authors read as lighter anaesthesia.",
+  "pmid": "19142086",
+  "doi": "10.1097/EJA.0b013e32831c8644",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

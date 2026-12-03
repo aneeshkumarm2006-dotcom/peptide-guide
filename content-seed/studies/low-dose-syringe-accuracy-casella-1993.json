@@ -1,0 +1,15 @@
+{
+  "title": "Accuracy and precision of low-dose insulin administration",
+  "slug": "low-dose-syringe-accuracy-casella-1993",
+  "shortName": "Casella et al. (Pediatrics)",
+  "authors": "Casella SJ, Mongilio MK, Plotnick LP, et al.",
+  "journal": "Pediatrics",
+  "year": 1993,
+  "type": "Observational",
+  "sampleSize": "Gravimetric measurement across paediatric nurses and 7 parents",
+  "finding": "Attempts to draw 0.5, 1.0, and 2.0 units on U-100 syringes yielded delivered means of 0.975, 1.638, and 2.153 units; switching between 0.3 mL and 0.5 mL syringes did not eliminate error below 2 units (20 microlitres), supporting dilution or alternative devices below 2 units.",
+  "pmid": "8502520",
+  "doi": null,
+  "peptides": [],
+  "sample": false
+}

@@ -1,0 +1,42 @@
+{
+  "peptide": "cagrilintide",
+  "slug": "cagrilintide",
+  "legalStatus": "research-only",
+  "fdaStatus": "Unapproved investigational long-acting amylin analogue (AM833) evaluated alone and in fixed-dose combination with semaglutide (CagriSema). Not approved for any human condition; official regulatory safety notices state that cagrilintide cannot be used in compounding under federal law.",
+  "approvedBrands": [],
+  "compounding503A": "Not permitted. Official regulatory notices explicitly state that cagrilintide is not a component of any approved drug and cannot be compounded under section 503A.",
+  "compounding503B": "Not permitted. Cagrilintide is excluded from 503B outsourcing facility compounding.",
+  "compoundingSummary": "Unapproved investigational drug; explicitly prohibited from 503A and 503B compounding",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S0, Non-Approved Substances)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "No FDA-approved NDA or BLA exists for cagrilintide or CagriSema as of 3 Dec 2026. FDA's unapproved GLP-1 safety page explicitly states that cagrilintide cannot be used in compounding under federal law.",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+  "sourceTitle": "FDA: Concerns with Unapproved GLP-1 Drugs Used for Weight Loss",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified unapproved investigational status and compounding prohibition",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "summary": "Confirmed no marketing approval exists for cagrilintide or CagriSema and official safety guidance explicitly prohibits compounding."
+    },
+    {
+      "date": "2025-08-14",
+      "field": "fdaStatus",
+      "from": "Phase 2 investigational candidate",
+      "to": "Phase 3a REDEFINE 1 trial (NCT05567796) published; remains unapproved",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05567796",
+      "summary": "REDEFINE 1 phase 3a trial including cagrilintide-semaglutide and a cagrilintide 2.4 mg monotherapy arm published; drug remains unapproved."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

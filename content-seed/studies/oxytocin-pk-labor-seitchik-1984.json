@@ -1,0 +1,17 @@
+{
+  "title": "Oxytocin augmentation of dysfunctional labor. IV. Oxytocin pharmacokinetics",
+  "slug": "oxytocin-pk-labor-seitchik-1984",
+  "shortName": "Seitchik et al. (1984)",
+  "authors": "Seitchik J, Amico J, Robinson AG, et al.",
+  "journal": "Am J Obstet Gynecol",
+  "year": 1984,
+  "type": "Observational",
+  "sampleSize": "Labouring women receiving IV oxytocin",
+  "finding": "Plasma oxytocin rose linearly during each 1 mU/min incremental step and required roughly 40 minutes to reach steady-state plasma levels and maximal uterine contractile response, with wide clearance variability (11.2-32.5 mL/kg/min).",
+  "pmid": "6486188",
+  "doi": null,
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

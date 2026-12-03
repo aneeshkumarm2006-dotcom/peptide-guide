@@ -1,0 +1,17 @@
+{
+  "title": "Effects of Selank on behavioral reactions and activities of plasma enkephalin-degrading enzymes in mice with different phenotypes of emotional and stress reactions",
+  "slug": "selank-mice-enkephalin-sokolov-2002",
+  "shortName": "Sokolov et al. (2002)",
+  "authors": "Sokolov OY, Meshavkin VK, Kost NV, et al.",
+  "journal": "Bull Exp Biol Med",
+  "year": 2002,
+  "type": "Animal",
+  "sampleSize": "BALB/c and C57Bl/6 mice (100 mcg/kg)",
+  "finding": "Selank (100 mcg/kg) produced anxiolytic open-field behaviour and prolonged plasma Leu-enkephalin half-life in stress-reactive BALB/c mice, with zero behavioural or enzymatic effect in C57Bl/6 mice.",
+  "pmid": "12432865",
+  "doi": "10.1023/a:1015582302311",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

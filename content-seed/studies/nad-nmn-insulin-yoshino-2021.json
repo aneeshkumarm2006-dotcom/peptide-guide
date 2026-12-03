@@ -1,0 +1,17 @@
+{
+  "title": "Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women",
+  "slug": "nad-nmn-insulin-yoshino-2021",
+  "shortName": "Yoshino et al. (2021)",
+  "authors": "Yoshino M, Yoshino J, Kayser BD, et al.",
+  "journal": "Science",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "25 postmenopausal overweight/obese prediabetic women",
+  "finding": "Ten weeks of oral nicotinamide mononucleotide (250 mg/day) increased clamp-measured skeletal muscle insulin-stimulated glucose disposal, muscle AKT/mTOR insulin signalling, and muscle-remodelling gene expression compared with placebo.",
+  "pmid": "33888596",
+  "doi": "10.1126/science.abe9985",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

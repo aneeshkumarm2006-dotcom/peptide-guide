@@ -1,0 +1,15 @@
+{
+  "title": "Knowing the minimal detectable dose can facilitate the interpretation of a hair test result: II. Case example with ibutamoren (MK-677), a growth hormone secretagogue",
+  "slug": "mk677-hair-detection-kintz-2026",
+  "shortName": "Kintz & Gheddar (Clin Chim Acta)",
+  "authors": "Kintz P, Gheddar L",
+  "journal": "Clin Chim Acta",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "2 hair cases",
+  "finding": "Validated a human hair assay for ibutamoren (MK-677) with a 0.1 pg/mg detection limit, measuring 1.3 pg/mg four weeks after a single 10 mg oral dose and 224 pg/mg across 0 to 4 cm of hair after sixty 10 mg capsules over 90 days.",
+  "pmid": "40882886",
+  "doi": "10.1016/j.cca.2025.120578",
+  "peptides": ["mk-677"],
+  "sample": false
+}

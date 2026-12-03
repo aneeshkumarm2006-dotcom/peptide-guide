@@ -1,0 +1,15 @@
+{
+  "title": "Cagrilintide-Semaglutide in Adults with Overweight or Obesity and Type 2 Diabetes",
+  "slug": "redefine-2-davies-2025",
+  "shortName": "REDEFINE 2 (Davies et al.)",
+  "authors": "Davies MJ, Bajaj HS, Broholm C, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "1,206",
+  "finding": "Over 68 weeks in adults with overweight or obesity and type 2 diabetes, once-weekly cagrilintide-semaglutide (2.4 mg each) achieved -13.7% mean body-weight change versus -3.4% with placebo (P<0.001), with 73.5% vs 15.9% reaching HbA1c <= 6.5% and 72.5% vs 34.4% reporting gastrointestinal adverse events.",
+  "pmid": "40544432",
+  "doi": "10.1056/NEJMoa2502082",
+  "peptides": ["cagrilintide", "semaglutide"],
+  "sample": false
+}

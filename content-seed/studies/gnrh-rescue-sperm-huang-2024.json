@@ -1,0 +1,17 @@
+{
+  "title": "Pulsatile gonadotropin releasing hormone therapy for spermatogenesis in congenital hypogonadotropic hypogonadism patients who had poor response to combined gonadotropin therapy",
+  "slug": "gnrh-rescue-sperm-huang-2024",
+  "shortName": "Huang et al. (2024)",
+  "authors": "Huang Z, Wang X, Yu B, et al.",
+  "journal": "Arch Endocrinol Metab",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "28 CHH men unresponsive to hCG/hMG",
+  "finding": "Switching men with congenital hypogonadotropic hypogonadism who failed >=6 months of hCG/hMG therapy onto pulsatile GnRH achieved detectable sperm in 17 of 28 patients (60.7%) after a mean of 12.0 months.",
+  "pmid": "38739523",
+  "doi": "10.20945/2359-4292-2023-0101",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

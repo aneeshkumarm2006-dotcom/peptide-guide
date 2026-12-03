@@ -8,6 +8,7 @@ export type RedirectableSectionKey =
   | "comparisons"
   | "glossary"
   | "posts"
+  | "pages"
   | "people";
 
 export interface PublicPathTarget {
@@ -47,6 +48,8 @@ export function getPublicPathsForEntity(target: PublicPathTarget): string[] {
       const base = target.postType === "news" ? "/news" : "/guides";
       return [normalizeRoutePath(`${base}/${cleanSlug}`)];
     }
+    case "pages":
+      return [normalizeRoutePath(`/${cleanSlug}`)];
     case "people": {
       if (target.personRole === "author") {
         return [normalizeRoutePath(`/authors/${cleanSlug}`)];

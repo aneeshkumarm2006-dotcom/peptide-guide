@@ -1,0 +1,17 @@
+{
+  "title": "Effect of Intravenous Nicotinamide Adenine Dinucleotide on Left Ventricular Function After Primary Percutaneous Coronary Intervention in ST-Segment Elevation Myocardial Infarction: A Randomized Controlled Trial",
+  "slug": "nad-iv-stemi-yu-2026",
+  "shortName": "Yu et al. (2026, STEMI)",
+  "authors": "Yu X, Cao J, Xu Q, et al.",
+  "journal": "Am J Cardiovasc Drugs",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "120 adults with STEMI undergoing primary PCI",
+  "finding": "Seven days of adjunctive IV NAD+ (10 mg/day) after primary PCI modestly raised 30-day LVEF (56.32% vs 53.37%, P = 0.048) and lowered NT-proBNP, while left-ventricular remodelling parameters were mixed and 6-month MACCE rates did not differ significantly from placebo.",
+  "pmid": "42961639",
+  "doi": "10.1007/s40256-026-00826-4",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone-releasing peptides",
+  "slug": "ghigo-ghrp-review-1997",
+  "shortName": "Ghigo et al. (GHRP review)",
+  "authors": "Ghigo E, Arvat E, Muccioli G, et al.",
+  "journal": "Eur J Endocrinol",
+  "year": 1997,
+  "type": "Observational",
+  "sampleSize": "Narrative review",
+  "finding": "Narrative review of the synthetic growth hormone-releasing peptides GHRP-6, GHRP-1, GHRP-2 and hexarelin, and of non-peptide mimetics such as MK-0677. It reports that the growth hormone response is reproducible but undergoes partial desensitisation, more during continuous infusion and less during intermittent administration, and that prolonged administration raises IGF-1 in animals and humans.",
+  "pmid": "9186261",
+  "doi": "10.1530/eje.0.1360445",
+  "peptides": [],
+  "sample": false
+}

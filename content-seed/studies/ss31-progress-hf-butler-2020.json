@@ -1,0 +1,17 @@
+{
+  "title": "Effects of Elamipretide on Left Ventricular Function in Patients With Heart Failure With Reduced Ejection Fraction: The PROGRESS-HF Phase 2 Trial",
+  "slug": "ss31-progress-hf-butler-2020",
+  "shortName": "PROGRESS-HF (Butler et al., 2020)",
+  "authors": "Butler J, Khan MS, Anker SD, et al.",
+  "journal": "J Card Fail",
+  "year": 2020,
+  "type": "RCT",
+  "sampleSize": "71 adults with stable HFrEF (LVEF <=40%)",
+  "finding": "Daily SC elamipretide (4 mg or 40 mg for 28 days) was well tolerated but failed to improve cardiac MRI left ventricular end-systolic volume vs placebo (4 mg diff -0.3 mL, P = 0.90; 40 mg diff +2.3 mL, P = 0.28) or ejection fraction.",
+  "pmid": "32068002",
+  "doi": "10.1016/j.cardfail.2020.02.001",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

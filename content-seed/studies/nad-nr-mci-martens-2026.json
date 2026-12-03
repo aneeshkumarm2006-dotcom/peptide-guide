@@ -1,0 +1,17 @@
+{
+  "title": "A phase-II randomized controlled pilot study of nicotinamide riboside supplementation in older adults with amnestic mild cognitive impairment",
+  "slug": "nad-nr-mci-martens-2026",
+  "shortName": "Martens et al. (2026, aMCI)",
+  "authors": "Martens CR, Decker KP, DeConne TM, et al.",
+  "journal": "Alzheimers Dement",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "42 older adults with amnestic MCI (completers)",
+  "finding": "Twelve weeks of oral nicotinamide riboside doubled blood NAD+ with no serious adverse events, yet produced no improvement in cognitive function (primary outcome), total cerebral blood flow, or blood pressure versus placebo.",
+  "pmid": "42478598",
+  "doi": "10.1002/alz.71605",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

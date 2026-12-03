@@ -35,6 +35,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { comparisonToChecklistInput } from "@/lib/admin/checklist-mappers";
 import { runPrePublishChecklist } from "@/lib/admin/pre-publish";
 import type { AdminReferenceBundle } from "@/lib/admin/queries";
+import { canonicalComparisonSlug } from "@/lib/compare/comparison-helpers";
 import type { AutoLinkEntry } from "@/lib/data/types";
 import {
   COMPARISON_MIN_WORDS,
@@ -131,10 +132,12 @@ export function ComparisonForm({
     const slugA = a.sublabel?.replace(/^\//, "") ?? "";
     const slugB = b.sublabel?.replace(/^\//, "") ?? "";
     if (slugA && slugB) {
-      form.setValue("slug", `${slugA}-vs-${slugB}`);
+      form.setValue("slug", canonicalComparisonSlug(slugA, slugB));
     }
     if (!form.getValues("title").trim()) {
-      form.setValue("title", `${a.label} vs ${b.label}`);
+      const [first, second] =
+        slugA && slugB && slugA > slugB ? [b, a] : [a, b];
+      form.setValue("title", `${first.label} vs ${second.label}`);
     }
   };
 

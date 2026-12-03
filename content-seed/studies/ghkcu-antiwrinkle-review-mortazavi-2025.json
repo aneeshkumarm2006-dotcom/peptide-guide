@@ -1,0 +1,17 @@
+{
+  "title": "Topically applied GHK as an anti-wrinkle peptide: Advantages, problems and prospective",
+  "slug": "ghkcu-antiwrinkle-review-mortazavi-2025",
+  "shortName": "Mortazavi et al. (Topical GHK review)",
+  "authors": "Mortazavi SM, Mohammadi Vadoud SA, Moghimi HR",
+  "journal": "Bioimpacts",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "Formulation & clinical review",
+  "finding": "Concluded that while cellular studies support anti-wrinkle mechanisms, published clinical trials of topical GHK-Cu remain scarce and formulation is constrained by high water solubility, low lipophilicity, and chemical instability.",
+  "pmid": "39963574",
+  "doi": null,
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

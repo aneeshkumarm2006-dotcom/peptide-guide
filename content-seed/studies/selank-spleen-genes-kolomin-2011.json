@@ -1,0 +1,17 @@
+{
+  "title": "Expression of inflammation-related genes in mouse spleen under tuftsin analog Selank",
+  "slug": "selank-spleen-genes-kolomin-2011",
+  "shortName": "Kolomin et al. (2011)",
+  "authors": "Kolomin T, Shadrina M, Andreeva L, et al.",
+  "journal": "Regul Pept",
+  "year": 2011,
+  "type": "Animal",
+  "sampleSize": "Mice (100 mcg/kg IP; 84-gene spleen qPCR panel)",
+  "finding": "Six and 24 hours after a single 100 mcg/kg IP injection, Selank and its fragments significantly altered expression of 34 inflammation-related genes in mouse spleen, prominently including the immune transcription factor Bcl6.",
+  "pmid": "21609736",
+  "doi": "10.1016/j.regpep.2011.05.001",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

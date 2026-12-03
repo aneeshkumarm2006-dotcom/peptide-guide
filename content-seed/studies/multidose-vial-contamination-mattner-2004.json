@@ -1,0 +1,15 @@
+{
+  "title": "Bacterial contamination of multiple-dose vials: a prevalence study",
+  "slug": "multidose-vial-contamination-mattner-2004",
+  "shortName": "Mattner & Gastmeier (Am J Infect Control)",
+  "authors": "Mattner F, Gastmeier P",
+  "journal": "Am J Infect Control",
+  "year": 2004,
+  "type": "Observational",
+  "sampleSize": "227 opened multi-dose vials across a 1,300-bed tertiary hospital",
+  "finding": "Found 0.9% microbial contamination (95% CI 0.3% to 2.1%) among 227 opened multi-dose vials, with opening dates recorded on only 50%, 13% of dated vials past expiry, and 109 vials used as multi-dose despite containing no preservative.",
+  "pmid": "14755229",
+  "doi": "10.1016/j.ajic.2003.06.004",
+  "peptides": [],
+  "sample": false
+}

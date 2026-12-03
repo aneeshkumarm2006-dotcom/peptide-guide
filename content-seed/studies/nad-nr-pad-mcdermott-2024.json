@@ -1,0 +1,17 @@
+{
+  "title": "Nicotinamide riboside for peripheral artery disease: the NICE randomized clinical trial",
+  "slug": "nad-nr-pad-mcdermott-2024",
+  "shortName": "NICE (McDermott et al., 2024)",
+  "authors": "McDermott MM, Martens CR, Domanchuk KJ, et al.",
+  "journal": "Nat Commun",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "90 adults with peripheral artery disease",
+  "finding": "Six months of oral nicotinamide riboside improved 6-minute walk distance compared with placebo (+7.0 vs -10.6 m; difference +17.6 m overall, +31.0 m in participants taking >=75% of pills), with resveratrol adding no further benefit.",
+  "pmid": "38871717",
+  "doi": "10.1038/s41467-024-49092-5",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

@@ -57,9 +57,13 @@ export function hasSideEffectsSection(peptide: PeptideDetailDTO): boolean {
 export function hasRelatedSection(
   peptide: PeptideDetailDTO,
   comparisonsCount: number,
+  postsCount = 0,
+  blendsCount = 0,
 ): boolean {
   return (
     comparisonsCount > 0 ||
+    postsCount > 0 ||
+    blendsCount > 0 ||
     peptide.relatedPeptides.length > 0 ||
     peptide.goals.length > 0
   );
@@ -301,6 +305,8 @@ export function buildPeptideToc(
   peptide: PeptideDetailDTO,
   options: {
     comparisonsCount: number;
+    postsCount?: number;
+    blendsCount?: number;
     referencesCount: number;
   },
 ): TocItem[] {
@@ -335,7 +341,14 @@ export function buildPeptideToc(
     toc.push({ id: "legal-access", label: "How people get it legally" });
   }
 
-  if (hasRelatedSection(peptide, options.comparisonsCount)) {
+  if (
+    hasRelatedSection(
+      peptide,
+      options.comparisonsCount,
+      options.postsCount,
+      options.blendsCount,
+    )
+  ) {
     toc.push({ id: "related", label: "Compare & related" });
   }
 

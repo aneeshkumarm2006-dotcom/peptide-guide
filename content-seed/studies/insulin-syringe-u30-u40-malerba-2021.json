@@ -1,0 +1,15 @@
+{
+  "title": "The accuracy and precision of insulin administration using human and veterinary pen-injectors and syringes for administration of insulin",
+  "slug": "insulin-syringe-u30-u40-malerba-2021",
+  "shortName": "Malerba et al. (J Vet Intern Med)",
+  "authors": "Malerba E, Fracassi F, Del Baldo F, et al.",
+  "journal": "J Vet Intern Med",
+  "year": 2021,
+  "type": "Observational",
+  "sampleSize": "25 weighed deliveries per dose across 6 pen models, 30 U/0.3 mL and 40 U/mL syringes",
+  "finding": "Precision improved as draw volume increased across all syringes and pens; at 0.5 units, coefficients of variation rose to 12.08% on 30 U/0.3 mL (U-100 scale) syringes and 9.39% on 40 U/mL (U-40 veterinary) syringes.",
+  "pmid": "33991138",
+  "doi": "10.1111/jvim.16126",
+  "peptides": [],
+  "sample": false
+}

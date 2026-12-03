@@ -1,0 +1,15 @@
+{
+  "title": "The growth hormone secretagogue ipamorelin counteracts glucocorticoid-induced decrease in bone formation of adult rats",
+  "slug": "ipamorelin-gc-andersen-2001",
+  "shortName": "Andersen et al. (Growth Horm IGF Res)",
+  "authors": "Andersen NB, Malmlöf K, Johansen PB, et al.",
+  "journal": "Growth Horm IGF Res",
+  "year": 2001,
+  "type": "Animal",
+  "sampleSize": "Adult female rats",
+  "finding": "In 8-month-old female rats receiving methylprednisolone for 3 months, co-administered subcutaneous ipamorelin (100 mcg/kg three times daily) counteracted glucocorticoid-induced losses in calf-muscle tetanic tension and increased periosteal bone formation rate four-fold.",
+  "pmid": "11735244",
+  "doi": "10.1054/ghir.2001.0239",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

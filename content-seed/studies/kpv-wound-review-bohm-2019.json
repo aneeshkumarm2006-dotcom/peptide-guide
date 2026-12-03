@@ -1,0 +1,15 @@
+{
+  "title": "Are melanocortin peptides future therapeutics for cutaneous wound healing?",
+  "slug": "kpv-wound-review-bohm-2019",
+  "shortName": "Böhm & Luger (Exp Dermatol)",
+  "authors": "Böhm M, Luger T",
+  "journal": "Exp Dermatol",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "Preclinical wound-healing review",
+  "finding": "Reviewed in vitro, ex vivo, and animal evidence for alpha-MSH and truncated non-pigmentary tripeptides such as KPV in cutaneous wound healing, noting that clinical trials in humans are still needed to establish therapeutic benefit.",
+  "pmid": "30661264",
+  "doi": "10.1111/exd.13887",
+  "peptides": ["kpv"],
+  "sample": false
+}

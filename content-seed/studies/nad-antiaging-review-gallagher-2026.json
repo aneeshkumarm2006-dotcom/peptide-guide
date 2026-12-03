@@ -1,0 +1,17 @@
+{
+  "title": "NAD⁺ supplementation for anti-aging and wellness: A PRISMA-guided systematic review of preclinical and clinical evidence",
+  "slug": "nad-antiaging-review-gallagher-2026",
+  "shortName": "Gallagher & Emmanuel (2026)",
+  "authors": "Gallagher C, Emmanuel OO",
+  "journal": "Ageing Res Rev",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "113 studies (33 human [28 RCTs], 80 rodent)",
+  "finding": "PRISMA systematic review found zero eligible clinical outcomes trials evaluating IV or IM NAD+ itself for anti-aging or wellness, while oral precursors (NR and NMN) reliably raised blood NAD+ metabolites yet produced heterogeneous, frequently null functional and metabolic outcomes.",
+  "pmid": "41655607",
+  "doi": "10.1016/j.arr.2026.103057",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

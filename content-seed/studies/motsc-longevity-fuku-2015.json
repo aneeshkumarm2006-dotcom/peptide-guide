@@ -1,0 +1,17 @@
+{
+  "title": "The mitochondrial-derived peptide MOTS-c: a player in exceptional longevity?",
+  "slug": "motsc-longevity-fuku-2015",
+  "shortName": "Fuku et al. (2015)",
+  "authors": "Fuku N, Pareja-Galeano H, Zempo H, et al.",
+  "journal": "Aging Cell",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "Centenarian genetic association study",
+  "finding": "Proposed that the mtDNA polymorphism m.1382A>C located within the MOTS-c coding region may represent an observational genetic correlate of exceptional longevity, without administering exogenous peptide.",
+  "pmid": "26289118",
+  "doi": "10.1111/acel.12389",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

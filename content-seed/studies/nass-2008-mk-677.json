@@ -1,15 +1,15 @@
 {
-  "title": "Effects of an Oral Ghrelin Mimetic on Body Composition and Clinical Outcomes in Healthy Older Adults: A Randomized Trial",
+  "title": "Effects of an oral ghrelin mimetic on body composition and clinical outcomes in healthy older adults: a randomized trial",
   "slug": "nass-2008-mk-677",
-  "shortName": "Nass et al. (MK-677 2-year RCT)",
+  "shortName": "Nass et al. (Ann Intern Med)",
   "authors": "Nass R, Pezzoli SS, Oliveri MC, et al.",
   "journal": "Ann Intern Med",
   "year": 2008,
   "type": "RCT",
   "sampleSize": "65",
-  "finding": "Daily oral MK-677 25 mg for 12 months raised growth hormone and IGF-1 levels and increased fat-free mass (+1.1 kg vs -0.5 kg placebo), without improving muscle strength or physical function; fasting blood glucose rose by 0.3 mmol/L and insulin sensitivity fell.",
+  "finding": "Over 12 months in healthy adults aged 60 to 81, oral MK-677 25 mg once daily raised GH and IGF-1 into young-adult ranges and increased fat-free mass (+1.1 kg vs -0.5 kg placebo) and body weight (+2.7 kg vs +0.8 kg) without reducing visceral fat or improving strength or function; fasting glucose rose by 0.3 mmol/L, insulin sensitivity fell, cortisol rose by 47 nmol/L, and limb fat increased.",
   "pmid": "18981485",
   "doi": "10.7326/0003-4819-149-9-200811040-00003",
   "peptides": ["mk-677"],
-  "sample": true
+  "sample": false
 }

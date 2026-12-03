@@ -1,0 +1,15 @@
+{
+  "title": "Activation of the GH/IGF-1 axis by CJC-1295, a long-acting GHRH analog, results in serum protein profile changes in normal adult subjects",
+  "slug": "cjc1295-proteomics-sackmann-sala-2009",
+  "shortName": "Sackmann-Sala et al. (Growth Horm IGF Res)",
+  "authors": "Sackmann-Sala L, Ding J, Frohman LA, et al.",
+  "journal": "Growth Horm IGF Res",
+  "year": 2009,
+  "type": "Observational",
+  "sampleSize": "11",
+  "finding": "Serum proteomics in 11 healthy young adult men before and one week after a CJC-1295 injection identified decreased apolipoprotein A1 and transthyretin isoforms alongside upregulated beta-hemoglobin and C-terminal albumin and immunoglobulin fragments correlating with IGF-1.",
+  "pmid": "19386527",
+  "doi": "10.1016/j.ghir.2009.03.001",
+  "peptides": ["cjc-1295-dac"],
+  "sample": false
+}

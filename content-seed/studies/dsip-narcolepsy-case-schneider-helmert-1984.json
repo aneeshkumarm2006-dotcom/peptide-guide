@@ -1,0 +1,17 @@
+{
+  "title": "Effects of DSIP on narcolepsy",
+  "slug": "dsip-narcolepsy-case-schneider-helmert-1984",
+  "shortName": "Schneider-Helmert (1984)",
+  "authors": "Schneider-Helmert D",
+  "journal": "Eur Neurol",
+  "year": 1984,
+  "type": "Observational",
+  "sampleSize": "1 adult male (case report)",
+  "finding": "Case report of one 35-year-old man with narcolepsy: repeated DSIP injections reduced the frequency of sleep attacks and increased daytime activity, alertness and performance; the sleep period was compressed, with more REM sleep.",
+  "pmid": "6548968",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Anaphylaxis to gonadorelin acetate in a girl with central precocious puberty",
+  "slug": "gnrh-anaphylaxis-akin-2015",
+  "shortName": "Akin et al. (2015)",
+  "authors": "Akın O, Yavuz ST, Hacıhamdioğlu B, et al.",
+  "journal": "J Pediatr Endocrinol Metab",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "1 paediatric case report",
+  "finding": "Documented severe systemic anaphylaxis (loss of consciousness and tonic seizures within 3 minutes) following intravenous gonadorelin acetate diagnostic stimulation testing, reversing after epinephrine and supportive care.",
+  "pmid": "26197466",
+  "doi": "10.1515/jpem-2015-0183",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

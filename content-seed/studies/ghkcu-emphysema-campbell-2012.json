@@ -1,0 +1,17 @@
+{
+  "title": "A gene expression signature of emphysema-related lung destruction and its reversal by the tripeptide GHK",
+  "slug": "ghkcu-emphysema-campbell-2012",
+  "shortName": "Campbell et al. (COPD gene signature)",
+  "authors": "Campbell JD, McDonough JE, Zeskind JE, et al.",
+  "journal": "Genome Med",
+  "year": 2012,
+  "type": "In vitro",
+  "sampleSize": "64 lung samples from 8 COPD patients",
+  "finding": "Connectivity Map profiling across 127 regional emphysema severity genes identified GHK as reversing the emphysema gene signature in vitro, restoring TGF-beta and integrin tissue-repair pathways.",
+  "pmid": "22937864",
+  "doi": "10.1186/gm367",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

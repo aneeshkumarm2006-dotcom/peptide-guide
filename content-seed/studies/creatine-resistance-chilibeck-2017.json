@@ -1,0 +1,15 @@
+{
+  "title": "Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis",
+  "slug": "creatine-resistance-chilibeck-2017",
+  "shortName": "Chilibeck et al. (2017)",
+  "authors": "Chilibeck PD, Kaviani M, Candow DG, et al.",
+  "journal": "Open Access J Sports Med",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "22 RCTs (721 older adults, mean age 57-70)",
+  "finding": "Pooling 22 randomised trials of creatine supplementation alongside 2 to 3 weekly resistance-training sessions over 7 to 52 weeks showed greater gains in lean tissue mass (+1.37 kg, P < 0.00001), chest press strength (SMD 0.35, P = 0.0002), and leg press strength (SMD 0.24, P = 0.01) versus placebo.",
+  "pmid": "29138605",
+  "doi": "10.2147/OAJSM.S123529",
+  "peptides": [],
+  "sample": false
+}

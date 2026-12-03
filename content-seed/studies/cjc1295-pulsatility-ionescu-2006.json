@@ -1,0 +1,15 @@
+{
+  "title": "Pulsatile secretion of growth hormone (GH) persists during continuous stimulation by CJC-1295, a long-acting GH-releasing hormone analog",
+  "slug": "cjc1295-pulsatility-ionescu-2006",
+  "shortName": "Ionescu & Frohman (JCEM)",
+  "authors": "Ionescu M, Frohman LA",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2006,
+  "type": "Observational",
+  "sampleSize": "12",
+  "finding": "In 12 healthy men aged 20-40 sampled every 20 minutes overnight one week after a single 60 or 90 mcg/kg subcutaneous dose of albumin-binding CJC-1295 (with DAC), GH pulse frequency and magnitude remained unchanged while basal trough GH rose 7.5-fold alongside higher IGF-1.",
+  "pmid": "17018654",
+  "doi": "10.1210/jc.2006-1702",
+  "peptides": ["cjc-1295-no-dac", "cjc-1295-dac"],
+  "sample": false
+}

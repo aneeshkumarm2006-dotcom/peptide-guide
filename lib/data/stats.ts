@@ -10,6 +10,7 @@ import {
 } from "@/lib/models/index";
 import "@/lib/models/index";
 import { CACHE_TAGS } from "@/lib/data/tags";
+import { evaluateComparisonPublishability } from "@/lib/compare/comparison-helpers";
 import { computeSiteStatsFromRecords } from "@/lib/data/formatters";
 import type { SiteStatsDTO } from "@/lib/data/types";
 
@@ -39,7 +40,7 @@ export async function getSiteStats(): Promise<SiteStatsDTO> {
     glossaryCount,
     guideCount,
     newsCount,
-    comparisonCount,
+    publishedComparisons,
     latestPost,
     latestGlossary,
   ] = await Promise.all([
@@ -55,7 +56,19 @@ export async function getSiteStats(): Promise<SiteStatsDTO> {
     GlossaryTermModel.countDocuments({ status: "published" }),
     PostModel.countDocuments({ status: "published", type: "guide" }),
     PostModel.countDocuments({ status: "published", type: "news" }),
-    ComparisonModel.countDocuments({ status: "published" }),
+    ComparisonModel.find({ status: "published" })
+      .select({
+        title: 1,
+        metaDescription: 1,
+        verdictSummary: 1,
+        body: 1,
+        faqs: 1,
+        peptideA: 1,
+        peptideB: 1,
+      })
+      .populate({ path: "peptideA", match: { status: "published" }, select: "_id status" })
+      .populate({ path: "peptideB", match: { status: "published" }, select: "_id status" })
+      .lean(),
     PostModel.findOne({ status: "published" })
       .sort({ updatedAt: -1 })
       .select({ updatedAt: 1 })
@@ -65,6 +78,19 @@ export async function getSiteStats(): Promise<SiteStatsDTO> {
       .select({ updatedAt: 1 })
       .lean(),
   ]);
+
+  const comparisonCount = publishedComparisons.filter(
+    (doc) =>
+      Boolean(doc.peptideA) &&
+      Boolean(doc.peptideB) &&
+      evaluateComparisonPublishability({
+        title: doc.title,
+        metaDescription: doc.metaDescription,
+        verdictSummary: doc.verdictSummary,
+        body: doc.body,
+        faqs: doc.faqs,
+      }).canPublish,
+  ).length;
 
   return computeSiteStatsFromRecords({
     peptides: peptides.map((doc) => ({

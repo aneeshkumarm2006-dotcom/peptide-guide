@@ -1,0 +1,17 @@
+{
+  "title": "Effect of epithalon on the incidence of chromosome aberrations in senescence-accelerated mice",
+  "slug": "epitalon-chromosomes-rosenfeld-2002",
+  "shortName": "Rosenfeld et al. (2002)",
+  "authors": "Rosenfeld SV, Togo EF, Mikheev VS, et al.",
+  "journal": "Bull Exp Biol Med",
+  "year": 2002,
+  "type": "Animal",
+  "sampleSize": "Female SAMP-1, SAMR-1, and SHR mice",
+  "finding": "Subcutaneous epitalon started at 2 months reduced bone-marrow chromosome aberrations at 12 months by 20% in SAMP-1, 30.1% in SAMR-1, and 17.9% in outbred SHR mice (P < 0.05), whereas nighttime oral melatonin showed no effect.",
+  "pmid": "12360351",
+  "doi": "10.1023/a:1015899003974",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

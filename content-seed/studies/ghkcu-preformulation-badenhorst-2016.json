@@ -1,0 +1,17 @@
+{
+  "title": "Physicochemical characterization of native glycyl-l-histidyl-l-lysine tripeptide for wound healing and anti-aging: a preformulation study for dermal delivery",
+  "slug": "ghkcu-preformulation-badenhorst-2016",
+  "shortName": "Badenhorst et al. (Preformulation log D)",
+  "authors": "Badenhorst T, Svirskis D, Wu Z",
+  "journal": "Pharm Dev Technol",
+  "year": 2016,
+  "type": "In vitro",
+  "sampleSize": "RP-HPLC / MS stability assays",
+  "finding": "Measured strong hydrophilicity (log D -2.38 to -2.49 at pH 4.5-7.4), first-order degradation under alkaline, oxidative, and acidic stress into histidine and other products, and 2-week stability in neutral aqueous buffers.",
+  "pmid": "25384620",
+  "doi": "10.3109/10837450.2014.979944",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

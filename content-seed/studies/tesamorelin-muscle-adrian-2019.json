@@ -1,0 +1,15 @@
+{
+  "title": "The Growth Hormone Releasing Hormone Analogue, Tesamorelin, Decreases Muscle Fat and Increases Muscle Area in Adults with HIV",
+  "slug": "tesamorelin-muscle-adrian-2019",
+  "shortName": "Adrian et al. (J Frailty Aging)",
+  "authors": "Adrian S, Scherzinger A, Sanyal A, et al.",
+  "journal": "J Frailty Aging",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "341",
+  "finding": "In an exploratory secondary CT analysis of 193 tesamorelin responders (>=8% visceral fat drop) versus 148 placebo participants from the two phase 3 trials, 26 weeks of tesamorelin increased trunk skeletal muscle density (+1.56 to +4.86 Hounsfield units) and area across four trunk muscle groups.",
+  "pmid": "31237318",
+  "doi": "10.14283/jfa.2018.45",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

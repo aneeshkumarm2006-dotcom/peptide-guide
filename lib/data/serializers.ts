@@ -10,6 +10,7 @@ import type {
   PostDocument,
   RedirectDocument,
   RegulatoryEntryDocument,
+  SitePageDocument,
   StudyDocument,
 } from "@/lib/models/index";
 import type {
@@ -21,6 +22,7 @@ import type {
   GlossaryTermDetailDTO,
   GlossaryTermSummaryDTO,
   GoalDetailDTO,
+  GoalPeptideRowDTO,
   GoalRefDTO,
   GoalSummaryDTO,
   PeptideDetailDTO,
@@ -31,6 +33,7 @@ import type {
   PostSummaryDTO,
   RedirectRuleDTO,
   RegulatoryEntryDTO,
+  SitePageDTO,
   StudyDTO,
 } from "@/lib/data/types";
 import {
@@ -315,8 +318,40 @@ export function serializePeptideDetail(doc: PeptideDocument): PeptideDetailDTO {
       highUsd: item.highUsd,
       unit: item.unit,
       notes: item.notes,
+      sourceUrl: item.sourceUrl,
+      sourceLabel: item.sourceLabel,
     })),
     priceCheckedDate: toIsoString(doc.priceCheckedDate),
+    costNotes: doc.costNotes,
+    costMetaDescription: doc.costMetaDescription,
+    halfLifeData: doc.halfLifeData
+      ? {
+          hours: doc.halfLifeData.hours,
+          citation: doc.halfLifeData.citation,
+          sourceUrl: doc.halfLifeData.sourceUrl,
+          pmid: doc.halfLifeData.pmid,
+          doi: doc.halfLifeData.doi,
+          notes: doc.halfLifeData.notes,
+        }
+      : null,
+    mixedShelfLife: (doc.mixedShelfLife ?? []).map((item) => ({
+      condition: item.condition,
+      days: item.days,
+      citation: item.citation,
+      sourceUrl: item.sourceUrl,
+      pmid: item.pmid,
+      doi: item.doi,
+      notes: item.notes,
+    })),
+    perVialNotes: (doc.perVialNotes ?? []).map((item) => ({
+      vialMg: item.vialMg,
+      waterMl: item.waterMl,
+      targetDoseMcg: item.targetDoseMcg,
+      syringeType: item.syringeType,
+      metaDescription: item.metaDescription,
+      notes: item.notes ?? "",
+      status: item.status ?? "draft",
+    })),
     legalAccessSummary: doc.legalAccessSummary,
     goals,
     relatedPeptides,
@@ -355,10 +390,41 @@ export function serializeGoalSummary(
   };
 }
 
+export function serializeGoalPeptideRow(
+  doc: PeptideDocument,
+): GoalPeptideRowDTO {
+  const summary = serializePeptideSummary(doc);
+  const studies = extractPopulatedDocs<StudyDocument>(doc.studies, false)
+    .map(serializeStudy)
+    .sort((a, b) => b.year - a.year);
+
+  return {
+    ...summary,
+    priceRanges: (doc.priceRanges ?? []).map((item) => ({
+      channel: item.channel,
+      lowUsd: item.lowUsd,
+      highUsd: item.highUsd,
+      unit: item.unit,
+      notes: item.notes,
+    })),
+    priceCheckedDate: toIsoString(doc.priceCheckedDate),
+    reconstitutionPreset: doc.reconstitutionPreset
+      ? {
+          vialMg: doc.reconstitutionPreset.vialMg,
+          waterMl: doc.reconstitutionPreset.waterMl,
+          targetDoseMcg: doc.reconstitutionPreset.targetDoseMcg,
+          syringeType: doc.reconstitutionPreset.syringeType,
+          notes: doc.reconstitutionPreset.notes,
+        }
+      : null,
+    studies,
+  };
+}
+
 export function serializeGoalDetail(doc: GoalDocument): GoalDetailDTO {
   const peptides = sortPeptidesApprovedFirst(
     extractPopulatedDocs<PeptideDocument>(doc.peptides, true).map(
-      serializePeptideSummary,
+      serializeGoalPeptideRow,
     ),
   );
 
@@ -416,8 +482,14 @@ export function serializeComparisonSummary(
 export function serializeComparisonDetail(
   doc: ComparisonDocument,
 ): ComparisonDetailDTO | null {
-  const summary = serializeComparisonSummary(doc);
-  if (!summary) return null;
+  if (
+    !isPopulatedDoc<PeptideDocument>(doc.peptideA) ||
+    !isPopulatedDoc<PeptideDocument>(doc.peptideB) ||
+    !isPublishedOrUnscoped(doc.peptideA) ||
+    !isPublishedOrUnscoped(doc.peptideB)
+  ) {
+    return null;
+  }
 
   const relatedComparisons = extractPopulatedDocs<ComparisonDocument>(
     doc.relatedComparisons,
@@ -429,7 +501,14 @@ export function serializeComparisonDetail(
   }));
 
   return {
-    ...summary,
+    id: idToString(doc._id),
+    title: doc.title,
+    slug: doc.slug,
+    verdictSummary: doc.verdictSummary,
+    peptideA: serializePeptideDetail(doc.peptideA),
+    peptideB: serializePeptideDetail(doc.peptideB),
+    sample: Boolean(doc.sample),
+    updatedAt: toIsoString(doc.updatedAt) ?? new Date(0).toISOString(),
     metaDescription: doc.metaDescription,
     body: doc.body,
     faqs: (doc.faqs ?? []).map((faq) => ({
@@ -472,10 +551,19 @@ export function serializeBlendSummary(doc: BlendDocument): BlendSummaryDTO {
 }
 
 export function serializeBlendDetail(doc: BlendDocument): BlendDetailDTO {
+  const summary = serializeBlendSummary(doc);
   return {
-    ...serializeBlendSummary(doc),
+    ...summary,
     metaDescription: doc.metaDescription,
     notes: doc.notes,
+    combinationEvidence: doc.combinationEvidence,
+    studies: extractPopulatedDocs<StudyDocument>(doc.studies, false)
+      .map(serializeStudy)
+      .sort((a, b) => b.year - a.year),
+    hiddenComponentCount: Math.max(
+      0,
+      (doc.components ?? []).length - summary.components.length,
+    ),
     faqs: (doc.faqs ?? []).map((faq) => ({
       question: faq.question,
       answer: faq.answer,
@@ -590,6 +678,25 @@ export function serializePostDetail(doc: PostDocument): PostDetailDTO {
       answer: faq.answer,
     })),
     studies,
+  };
+}
+
+export function serializeSitePage(doc: SitePageDocument): SitePageDTO {
+  return {
+    id: idToString(doc._id),
+    title: doc.title,
+    slug: doc.slug,
+    eyebrow: doc.eyebrow,
+    subtitle: doc.subtitle,
+    metaDescription: doc.metaDescription,
+    category: doc.category,
+    body: doc.body,
+    faqs: (doc.faqs ?? []).map((faq) => ({
+      question: faq.question,
+      answer: faq.answer,
+    })),
+    sample: Boolean(doc.sample),
+    updatedAt: toIsoString(doc.updatedAt) ?? new Date(0).toISOString(),
   };
 }
 

@@ -1,0 +1,17 @@
+{
+  "title": "The efficacy and safety of thymosin alpha-1 in Japanese patients with chronic hepatitis B; results from a randomized clinical trial",
+  "slug": "ta1-hbv-dose-iino-2005",
+  "shortName": "Iino et al. (2005)",
+  "authors": "Iino S, Toyota J, Kumada H, et al.",
+  "journal": "J Viral Hepat",
+  "year": 2005,
+  "type": "RCT",
+  "sampleSize": "316 adults with chronic hepatitis B (0.8 vs 1.6 mg)",
+  "finding": "Randomised dose comparison without a placebo arm showed 36.4% ALT normalisation and 22.8% HBeAg clearance 12 months after 24 weeks of 1.6 mg monotherapy (similar to 0.8 mg overall), with mild transient liver-enzyme flares as the main adverse reaction.",
+  "pmid": "15850471",
+  "doi": "10.1111/j.1365-2893.2005.00633.x",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

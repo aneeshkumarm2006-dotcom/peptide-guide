@@ -1,0 +1,17 @@
+{
+  "title": "Exploring the pathophysiology of hypogonadism in men with type 2 diabetes: kisspeptin-10 stimulates serum testosterone and LH secretion in men with type 2 diabetes and mild biochemical hypogonadism",
+  "slug": "kisspeptin10-t2d-hypogonadism-george-2013",
+  "shortName": "George et al. (T2DM hypogonadism)",
+  "authors": "George JT, Veldhuis JD, Tena-Sempere M, et al.",
+  "journal": "Clin Endocrinol (Oxf)",
+  "year": 2013,
+  "type": "Observational",
+  "sampleSize": "5 men with T2DM + 7 healthy controls",
+  "finding": "An 11-h IV infusion of kisspeptin-10 (4 mcg/kg/h) in obese men with type 2 diabetes and biochemical hypogonadism raised LH from 3.9 to 20.7 IU/L (P = 0.03), increased LH pulse frequency, and lifted testosterone from 8.5 to 11.4 nmol/L (P = 0.002).",
+  "pmid": "23153270",
+  "doi": "10.1111/cen.12103",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

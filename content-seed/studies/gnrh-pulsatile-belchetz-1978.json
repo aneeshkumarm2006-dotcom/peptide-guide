@@ -1,0 +1,17 @@
+{
+  "title": "Hypophysial responses to continuous and intermittent delivery of hypopthalamic gonadotropin-releasing hormone",
+  "slug": "gnrh-pulsatile-belchetz-1978",
+  "shortName": "Belchetz et al. (1978)",
+  "authors": "Belchetz PE, Plant TM, Nakai Y, et al.",
+  "journal": "Science",
+  "year": 1978,
+  "type": "Animal",
+  "sampleSize": "Hypothalamic-lesioned rhesus monkeys",
+  "finding": "Continuous exogenous GnRH infusion failed to sustain LH and FSH secretion and downregulated pituitary response, whereas intermittent hourly pulsatile delivery restored sustained gonadotropin release.",
+  "pmid": "100883",
+  "doi": "10.1126/science.100883",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

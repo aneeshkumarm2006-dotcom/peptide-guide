@@ -1,0 +1,17 @@
+{
+  "title": "The effects of kisspeptin-10 on reproductive hormone release show sexual dimorphism in humans",
+  "slug": "kisspeptin10-dimorphism-jayasena-2011",
+  "shortName": "Jayasena et al. (KP-10 sexual dimorphism)",
+  "authors": "Jayasena CN, Nijher GM, Comninos AN, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2011,
+  "type": "Observational",
+  "sampleSize": "4-5 men & women per dosing group",
+  "finding": "Kisspeptin-10 stimulated LH in healthy men from 0.3 nmol/kg IV and in preovulatory women at 10 nmol/kg IV, but failed to alter gonadotropins in follicular-phase women across IV bolus, SC bolus (up to 32 nmol/kg), or IV infusion.",
+  "pmid": "21976724",
+  "doi": "10.1210/jc.2011-1408",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

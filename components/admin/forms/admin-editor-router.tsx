@@ -10,6 +10,7 @@ import {
   RedirectForm,
   SubscriberForm,
 } from "@/components/admin/forms/operations-forms";
+import { PageForm } from "@/components/admin/forms/page-form";
 import { PeptideForm } from "@/components/admin/forms/peptide-form";
 import { PersonForm } from "@/components/admin/forms/person-form";
 import { PostForm } from "@/components/admin/forms/post-form";
@@ -98,6 +99,15 @@ export function AdminEditorRouter({
           references={references}
           autoLinks={autoLinks}
           uploadConfig={uploadConfig}
+          initialNotice={initialNotice}
+        />
+      );
+    case "pages":
+      return (
+        <PageForm
+          id={id}
+          initialData={initialData}
+          autoLinks={autoLinks}
           initialNotice={initialNotice}
         />
       );

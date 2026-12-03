@@ -1,0 +1,15 @@
+{
+  "title": "Stimulation of the growth hormone (GH)-insulin-like growth factor I axis by daily oral administration of a GH secretogogue (MK-677) in healthy elderly subjects",
+  "slug": "mk677-elderly-chapman-1996",
+  "shortName": "Chapman et al. (JCEM)",
+  "authors": "Chapman IM, Bach MA, Van Cauter E, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1996,
+  "type": "RCT",
+  "sampleSize": "32",
+  "finding": "In 32 healthy adults aged 64 to 81 given 2, 10, or 25 mg oral MK-677 daily for 14 and 28 days, 25 mg increased mean 24-hour GH by 97%, raised serum IGF-1 from 141 to 265 mcg/L at 4 weeks, and raised fasting blood glucose from 5.4 to 6.8 mmol/L without changing cortisol.",
+  "pmid": "8954023",
+  "doi": "10.1210/jcem.81.12.8954023",
+  "peptides": ["mk-677"],
+  "sample": false
+}

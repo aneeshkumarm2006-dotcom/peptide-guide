@@ -1,0 +1,15 @@
+{
+  "title": "Effects of tesamorelin (TH9507), a growth hormone-releasing factor analog, in human immunodeficiency virus-infected patients with excess abdominal fat: a pooled analysis of two multicenter, double-blind placebo-controlled phase 3 trials with safety extension data",
+  "slug": "tesamorelin-pooled-falutz-2010",
+  "shortName": "Pooled Phase 3 (Falutz et al.)",
+  "authors": "Falutz J, Mamputu JC, Potvin D, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2010,
+  "type": "RCT",
+  "sampleSize": "806",
+  "finding": "Across 806 treated adults pooled from both phase 3 trials, daily tesamorelin 2 mg cut visceral adipose tissue by 24 cm2 versus a 2 cm2 increase on placebo at 26 weeks while preserving subcutaneous abdominal fat and improving body-image scores and lipids.",
+  "pmid": "20554713",
+  "doi": "10.1210/jc.2010-0490",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

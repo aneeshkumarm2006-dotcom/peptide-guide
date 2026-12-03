@@ -13,7 +13,7 @@ export interface NavItem {
 
 interface MobileNavProps {
   items: readonly NavItem[];
-  searchHref: string;
+  onOpenSearch: () => void;
   newsletterHref: string;
 }
 
@@ -22,7 +22,7 @@ const FOCUSABLE_SELECTOR =
 
 export function MobileNav({
   items,
-  searchHref,
+  onOpenSearch,
   newsletterHref,
 }: MobileNavProps) {
   const [open, setOpen] = useState(false);
@@ -151,15 +151,17 @@ export function MobileNav({
               </nav>
 
               <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                <Link
-                  href={searchHref}
-                  prefetch={false}
-                  onClick={() => setOpen(false)}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpen(false);
+                    onOpenSearch();
+                  }}
                   className="btn btn-light btn-sm btn-wide"
                 >
                   <Search className="h-4 w-4" aria-hidden="true" />
-                  Search peptides
-                </Link>
+                  Search site
+                </button>
                 <Link
                   href={newsletterHref}
                   onClick={() => setOpen(false)}

@@ -1,0 +1,17 @@
+{
+  "title": "Long-Term Safety and Efficacy of Bremelanotide for Hypoactive Sexual Desire Disorder",
+  "slug": "pt141-reconnect-ext-simon-2019",
+  "shortName": "RECONNECT 52-wk extension (Simon et al.)",
+  "authors": "Simon JA, Kingsberg SA, Portman D, et al.",
+  "journal": "Obstet Gynecol",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "684 enrolled (272 completed)",
+  "finding": "In the 52-week open-label extension, FSFI-desire (+1.25 to +1.30) and distress (-1.4 to -1.7) gains persisted in core bremelanotide completers with no new safety signals; related nausea occurred in 40.4%, flushing in 20.6%, and headache in 12.0%.",
+  "pmid": "31599847",
+  "doi": "10.1097/AOG.0000000000003514",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

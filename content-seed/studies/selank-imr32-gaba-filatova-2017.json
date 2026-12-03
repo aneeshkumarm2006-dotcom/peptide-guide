@@ -1,0 +1,17 @@
+{
+  "title": "GABA, Selank, and Olanzapine Affect the Expression of Genes Involved in GABAergic Neurotransmission in IMR-32 Cells",
+  "slug": "selank-imr32-gaba-filatova-2017",
+  "shortName": "Filatova et al. (2017)",
+  "authors": "Filatova E, Kasian A, Kolomin T, et al.",
+  "journal": "Front Pharmacol",
+  "year": 2017,
+  "type": "In vitro",
+  "sampleSize": "Human IMR-32 neuroblastoma cell cultures (84-gene qPCR)",
+  "finding": "Selank alone caused no direct mRNA shifts across 84 GABAergic genes in human IMR-32 cells, yet nearly abolished GABA-induced transcript changes when co-applied and amplified gene changes when paired with olanzapine.",
+  "pmid": "28293190",
+  "doi": "10.3389/fphar.2017.00089",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

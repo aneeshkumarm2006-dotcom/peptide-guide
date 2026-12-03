@@ -1,0 +1,17 @@
+{
+  "title": "Effect of a synthetic pineal tetrapeptide (Ala-Glu-Asp-GLy) on melatonin secretion by the pineal gland of young and old rats",
+  "slug": "epitalon-pineal-rats-djeridane-2003",
+  "shortName": "Djeridane et al. (2003)",
+  "authors": "Djeridane Y, Khavinson VKh, Anisimov VN, et al.",
+  "journal": "J Endocrinol Invest",
+  "year": 2003,
+  "type": "In vitro",
+  "sampleSize": "Young (9 wk) and old (27 mo) male Wistar rat pineals",
+  "finding": "Direct perifusion of isolated young and old rat pineal glands with Ala-Glu-Asp-Gly (1 to 100 mcM) produced zero significant change in basal or isoproterenol-stimulated melatonin release, challenging direct pineal-secretion claims.",
+  "pmid": "12809170",
+  "doi": "10.1007/BF03345159",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

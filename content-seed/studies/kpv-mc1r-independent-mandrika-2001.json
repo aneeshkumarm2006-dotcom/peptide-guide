@@ -1,0 +1,15 @@
+{
+  "title": "Effects of melanocortin peptides on lipopolysaccharide/interferon-gamma-induced NF-kappaB DNA binding and nitric oxide production in macrophage-like RAW 264.7 cells: evidence for dual mechanisms of action",
+  "slug": "kpv-mc1r-independent-mandrika-2001",
+  "shortName": "Mandrika et al. (Biochem Pharmacol)",
+  "authors": "Mandrika I, Muceniece R, Wikberg JE",
+  "journal": "Biochem Pharmacol",
+  "year": 2001,
+  "type": "In vitro",
+  "sampleSize": "RAW 264.7 macrophages",
+  "finding": "In murine macrophages, KPV (alpha-MSH 11-13) inhibited NF-kappaB nuclear translocation (1 nM to 1 mcM) and nitric oxide production yet failed to displace radiolabelled ligand binding at MC1 receptors (up to 1 mM) and failed to raise cAMP, establishing an MC1R- and cAMP-independent anti-inflammatory mechanism.",
+  "pmid": "11239505",
+  "doi": null,
+  "peptides": ["kpv"],
+  "sample": false
+}

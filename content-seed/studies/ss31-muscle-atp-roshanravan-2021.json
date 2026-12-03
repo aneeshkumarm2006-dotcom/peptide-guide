@@ -1,0 +1,17 @@
+{
+  "title": "In vivo mitochondrial ATP production is improved in older adult skeletal muscle after a single dose of elamipretide in a randomized trial",
+  "slug": "ss31-muscle-atp-roshanravan-2021",
+  "shortName": "Roshanravan et al. (2021)",
+  "authors": "Roshanravan B, Liu SZ, Ali AS, et al.",
+  "journal": "PLoS One",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "39 healthy older adults (aged 60-85)",
+  "finding": "A single 2-hour IV elamipretide infusion immediately and reversibly raised in vivo skeletal-muscle mitochondrial ATPmax (%Delta P = 0.045) in older adults with poor baseline mitochondrial function, returning to baseline by day 7 with no improvement in muscle fatigue resistance.",
+  "pmid": "34264994",
+  "doi": "10.1371/journal.pone.0253849",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

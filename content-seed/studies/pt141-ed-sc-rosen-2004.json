@@ -1,0 +1,17 @@
+{
+  "title": "Evaluation of the safety, pharmacokinetics and pharmacodynamic effects of subcutaneously administered PT-141, a melanocortin receptor agonist, in healthy male subjects and in patients with an inadequate response to Viagra",
+  "slug": "pt141-ed-sc-rosen-2004",
+  "shortName": "Rosen et al. (SC PT-141 male ED trial)",
+  "authors": "Rosen RC, Diamond LE, Earle DC, et al.",
+  "journal": "Int J Impot Res",
+  "year": 2004,
+  "type": "RCT",
+  "sampleSize": "Healthy men + sildenafil-refractory ED",
+  "finding": "Subcutaneous PT-141 (0.3-10 mg in healthy men; 4 and 6 mg crossover in sildenafil non-responders) induced statistically significant RigiScan erectile responses above 1.0 mg without sexual stimulation in healthy men and at 4-6 mg in ED patients.",
+  "pmid": "14999221",
+  "doi": "10.1038/sj.ijir.3901200",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

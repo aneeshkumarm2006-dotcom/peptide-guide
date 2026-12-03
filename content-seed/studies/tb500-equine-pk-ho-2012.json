@@ -1,0 +1,15 @@
+{
+  "title": "Doping control analysis of TB-500, a synthetic version of an active region of thymosin β₄, in equine urine and plasma by liquid chromatography-mass spectrometry",
+  "slug": "tb500-equine-pk-ho-2012",
+  "shortName": "Ho et al. (J Chromatogr A)",
+  "authors": "Ho EN, Kwok WH, Lau MY, et al.",
+  "journal": "J Chromatogr A",
+  "year": 2012,
+  "type": "Animal",
+  "sampleSize": "Thoroughbred horses",
+  "finding": "After a single 10 mg subcutaneous dose of veterinary TB-500 (Ac-LKKTETQ) in horses, LC-MS confirmed parent Ac-LKKTETQ down to 0.02 ng/mL in plasma and 0.01 ng/mL in urine alongside sequential C-terminally truncated metabolites formed by rapid peptide cleavage.",
+  "pmid": "23084823",
+  "doi": "10.1016/j.chroma.2012.09.043",
+  "peptides": ["tb-500"],
+  "sample": false
+}

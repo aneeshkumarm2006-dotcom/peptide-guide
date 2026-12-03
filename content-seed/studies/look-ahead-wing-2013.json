@@ -1,0 +1,15 @@
+{
+  "title": "Cardiovascular effects of intensive lifestyle intervention in type 2 diabetes",
+  "slug": "look-ahead-wing-2013",
+  "shortName": "Look AHEAD (Wing et al., 2013)",
+  "authors": "Look AHEAD Research Group, Wing RR, Bolin P, et al.",
+  "journal": "N Engl J Med",
+  "year": 2013,
+  "type": "RCT",
+  "sampleSize": "5,145 adults with overweight or obesity and type 2 diabetes",
+  "finding": "Over a median 9.6-year follow-up, intensive lifestyle intervention produced greater weight loss than diabetes support and education (8.6% vs 0.7% at 1 year; 6.0% vs 3.5% at study end) alongside improved HbA1c and fitness, without lowering major cardiovascular events (HR 0.95, P = 0.51).",
+  "pmid": "23796131",
+  "doi": "10.1056/NEJMoa1212914",
+  "peptides": [],
+  "sample": false
+}

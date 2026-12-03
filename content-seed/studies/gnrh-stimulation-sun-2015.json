@@ -1,0 +1,17 @@
+{
+  "title": "Role of Gonadotropin-releasing Hormone Stimulation Test in Diagnosing Gonadotropin Deficiency in Both Males and Females with Delayed Puberty",
+  "slug": "gnrh-stimulation-sun-2015",
+  "shortName": "Sun et al. (2015)",
+  "authors": "Sun QH, Zheng Y, Zhang XL, et al.",
+  "journal": "Chin Med J (Engl)",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "144 subjects (91 IHH, 27 CDP, 26 controls)",
+  "finding": "In delayed puberty, a gonadorelin stimulation test peak LH cutoff below 9.74 IU/L discriminated male hypogonadotropic hypogonadism from constitutional delay with 80.0% sensitivity and 86.4% specificity.",
+  "pmid": "26365959",
+  "doi": "10.4103/0366-6999.164926",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

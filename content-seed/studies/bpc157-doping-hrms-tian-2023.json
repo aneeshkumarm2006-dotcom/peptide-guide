@@ -1,0 +1,15 @@
+{
+  "title": "Stable Isotope Labeling-Based Nontargeted Strategy for Characterization of the In Vitro Metabolic Profile of a Novel Doping BPC-157 in Doping Control by UHPLC-HRMS",
+  "slug": "bpc157-doping-hrms-tian-2023",
+  "shortName": "Tian et al. (Molecules)",
+  "authors": "Tian T, Jing J, Li Y, et al.",
+  "journal": "Molecules",
+  "year": 2023,
+  "type": "In vitro",
+  "sampleSize": "In vitro metabolism & urine validation",
+  "finding": "Used stable isotope-labelled BPC-157 and UHPLC-HRMS to map nine in vitro biotransformation products and validate a human urine anti-doping assay detecting parent BPC-157 and five main metabolites at 0.01 to 0.11 ng/mL.",
+  "pmid": "37959764",
+  "doi": "10.3390/molecules28217345",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

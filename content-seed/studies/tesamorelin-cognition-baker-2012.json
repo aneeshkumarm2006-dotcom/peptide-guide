@@ -1,0 +1,15 @@
+{
+  "title": "Effects of growth hormone-releasing hormone on cognitive function in adults with mild cognitive impairment and healthy older adults: results of a controlled trial",
+  "slug": "tesamorelin-cognition-baker-2012",
+  "shortName": "Baker et al. (Arch Neurol)",
+  "authors": "Baker LD, Barsness SM, Borson S, et al.",
+  "journal": "Arch Neurol",
+  "year": 2012,
+  "type": "RCT",
+  "sampleSize": "152",
+  "finding": "In 152 older adults aged 55-87 (66 with mild cognitive impairment; 137 completers), nightly subcutaneous tesamorelin 1 mg for 20 weeks raised IGF-1 by 117%, cut body fat by 7.4%, improved executive function (P=0.005), increased fasting insulin by 35% within the normal range in MCI, and caused mild adverse events in 68% versus 36% on placebo.",
+  "pmid": "22869065",
+  "doi": "10.1001/archneurol.2012.1970",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

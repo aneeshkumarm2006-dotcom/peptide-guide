@@ -1,0 +1,17 @@
+{
+  "title": "The efficacy and safety of thymosin α1 for sepsis (TESTS): multicentre, double blinded, randomised, placebo controlled, phase 3 trial",
+  "slug": "ta1-tests-sepsis-bmj-wu-2025",
+  "shortName": "TESTS (Wu et al., 2025)",
+  "authors": "Wu J, Pei F, Zhou L, et al.",
+  "journal": "BMJ",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "1,106 adults with sepsis (1,089 mITT; 22 centres)",
+  "finding": "In a 22-centre double-blind placebo-controlled phase 3 trial of thymosin alpha-1 (SC every 12 hours for 7 days), 28-day all-cause mortality did not differ from placebo (23.4% vs 24.1%; HR 0.99, 95% CI 0.77-1.27, P = 0.93) and no secondary or safety outcome differed; a prespecified subgroup analysis showed HR 1.67 under age 60 and 0.81 at 60 or older (P for interaction 0.01).",
+  "pmid": "39814420",
+  "doi": "10.1136/bmj-2024-082583",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Retatrutide, a GIP, GLP-1 and glucagon receptor agonist, for people with type 2 diabetes: a randomised, double-blind, placebo and active-controlled, parallel-group, phase 2 trial conducted in the USA",
+  "slug": "retatrutide-phase2-t2d-rosenstock-2023",
+  "shortName": "Phase 2 T2D (Rosenstock et al.)",
+  "authors": "Rosenstock J, Frias J, Jastreboff AM, et al.",
+  "journal": "Lancet",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "281",
+  "finding": "In adults with type 2 diabetes, once-weekly retatrutide lowered HbA1c at week 24 by up to -2.02 percentage points (12 mg) versus -0.01 with placebo and -1.41 with dulaglutide 1.5 mg, and reduced body weight at week 36 by up to 16.94% (12 mg) versus 3.00% on placebo; gastrointestinal adverse events occurred in 35% overall.",
+  "pmid": "37385280",
+  "doi": "10.1016/S0140-6736(23)01053-X",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

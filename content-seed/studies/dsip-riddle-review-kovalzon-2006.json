@@ -1,0 +1,17 @@
+{
+  "title": "Delta sleep-inducing peptide (DSIP): a still unresolved riddle",
+  "slug": "dsip-riddle-review-kovalzon-2006",
+  "shortName": "Kovalzon & Strekalova (2006)",
+  "authors": "Kovalzon VM, Strekalova TV",
+  "journal": "J Neurochem",
+  "year": 2006,
+  "type": "Observational",
+  "sampleSize": "Critical neurochemistry review",
+  "finding": "Concluded that nearly three decades after discovery, no mammalian gene, precursor protein, or specific receptor for DSIP has been isolated, leaving its status as a physiological sleep-promoting factor poorly documented and unresolved.",
+  "pmid": "16539679",
+  "doi": "10.1111/j.1471-4159.2006.03693.x",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

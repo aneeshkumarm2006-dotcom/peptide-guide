@@ -1,0 +1,17 @@
+{
+  "title": "Clinical Management of Congenital Hypogonadotropic Hypogonadism",
+  "slug": "gnrh-chh-review-young-2019",
+  "shortName": "Young et al. (2019)",
+  "authors": "Young J, Xu C, Papadakis GE, et al.",
+  "journal": "Endocr Rev",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "Comprehensive clinical management review",
+  "finding": "Confirmed that episodic pulsatile GnRH pump therapy or combined gonadotropin regimens restore fertility in congenital hypogonadotropic hypogonadism, while noting spontaneous axis reversal in roughly 10-20% of male patients.",
+  "pmid": "30698671",
+  "doi": "10.1210/er.2018-00116",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

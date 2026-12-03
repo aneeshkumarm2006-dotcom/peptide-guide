@@ -1,0 +1,17 @@
+{
+  "title": "LL-37 Might Promote Local Invasion of Melanoma by Activating Melanoma Cells and Tumor-Associated Macrophages",
+  "slug": "ll37-melanoma-invasion-ohuchi-2023",
+  "shortName": "Ohuchi et al. (Melanoma invasion)",
+  "authors": "Ohuchi K, Ikawa T, Amagai R, et al.",
+  "journal": "Cancers (Basel)",
+  "year": 2023,
+  "type": "Animal",
+  "sampleSize": "Melanoma biopsies + B16F10 mice",
+  "finding": "LL-37 expression correlated positively with melanoma T-stage severity; stimulating A375 melanoma cells, M2 macrophages, or murine B16F10 tumours with LL-37/CRAMP upregulated pro-angiogenic and invasive mediators (CXCL5, IL23A, MMP-1, MMP-9).",
+  "pmid": "36980564",
+  "doi": "10.3390/cancers15061678",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

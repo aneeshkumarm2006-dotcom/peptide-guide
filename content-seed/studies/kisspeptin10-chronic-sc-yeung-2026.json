@@ -1,0 +1,17 @@
+{
+  "title": "Chronic subcutaneous kisspeptin-10 stimulates gonadotropin secretion for 12 days in healthy men",
+  "slug": "kisspeptin10-chronic-sc-yeung-2026",
+  "shortName": "Yeung et al. (12-day SC KP-10 RCT)",
+  "authors": "Yeung AC, Phylactou M, Koysombat K, et al.",
+  "journal": "Eur J Endocrinol",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "15 treated + 12 control healthy men",
+  "finding": "While 5 days of continuous SC kisspeptin-10 (180 nmol/h) blunted gonadotropins to vehicle levels despite higher testosterone, intermittent daily 8-h SC infusions (150 nmol/h; 8 h on / 16 h off) sustained LH rises through day 12 (+1.14 vs -0.16, P = 0.003) without receptor desensitisation.",
+  "pmid": "42549827",
+  "doi": "10.1093/ejendo/lvag134",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

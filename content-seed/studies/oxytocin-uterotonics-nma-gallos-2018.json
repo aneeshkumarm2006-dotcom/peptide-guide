@@ -1,0 +1,17 @@
+{
+  "title": "Uterotonic agents for preventing postpartum haemorrhage: a network meta-analysis",
+  "slug": "oxytocin-uterotonics-nma-gallos-2018",
+  "shortName": "Gallos et al. (2018, Cochrane NMA)",
+  "authors": "Gallos ID, Papadopoulou A, Man R, et al.",
+  "journal": "Cochrane Database Syst Rev",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "196 trials (135,559 women)",
+  "finding": "Network meta-analysis of 196 trials confirmed oxytocin is effective for preventing postpartum haemorrhage with fewer side effects than combination uterotonics (which increased vomiting RR 2.11-2.93 and fever RR 3.14) and outperformed misoprostol alone for severe bleeding >=1,000 mL.",
+  "pmid": "30569545",
+  "doi": "10.1002/14651858.CD011689.pub3",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "A randomized crossover trial of elamipretide in adults with primary mitochondrial myopathy",
+  "slug": "ss31-mmpower2-karaa-2020",
+  "shortName": "MMPOWER-2 (Karaa et al., 2020)",
+  "authors": "Karaa A, Haas R, Goldstein A, et al.",
+  "journal": "J Cachexia Sarcopenia Muscle",
+  "year": 2020,
+  "type": "RCT",
+  "sampleSize": "30 adults with primary mitochondrial myopathy (crossover)",
+  "finding": "Four weeks of 40 mg/day SC elamipretide missed statistical significance on primary 6MWT (+19.8 m vs placebo, P = 0.0833) while nominally improving PMMSA fatigue scores (P = 0.0006); mild injection-site reactions occurred in 80%.",
+  "pmid": "32096613",
+  "doi": "10.1002/jcsm.12559",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Genotype-specific effects of elamipretide in patients with primary mitochondrial myopathy: a post hoc analysis of the MMPOWER-3 trial",
+  "slug": "ss31-mmpower3-posthoc-karaa-2024",
+  "shortName": "Karaa et al. (2024, Post-Hoc nDNA)",
+  "authors": "Karaa A, Bertini E, Carelli V, et al.",
+  "journal": "Orphanet J Rare Dis",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "Post-hoc genotype split of MMPOWER-3 (n = 218)",
+  "finding": "Post-hoc analysis found zero benefit in the 74% mtDNA-variant subgroup of MMPOWER-3, whereas the smaller nuclear-DNA mtDNA-replisome (POLG/TWNK) subgroup showed a non-significant 6MWT trend (+25.2 vs +2.0 m, P = 0.06), motivating confirmatory genotype-selected trials.",
+  "pmid": "39574155",
+  "doi": "10.1186/s13023-024-03421-5",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

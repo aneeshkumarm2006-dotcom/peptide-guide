@@ -1,0 +1,15 @@
+{
+  "title": "Development of Cagrilintide, a Long-Acting Amylin Analogue",
+  "slug": "cagrilintide-development-kruse-2021",
+  "shortName": "Drug Discovery (Kruse et al.)",
+  "authors": "Kruse T, Hansen JL, Dahl K, et al.",
+  "journal": "J Med Chem",
+  "year": 2021,
+  "type": "In vitro",
+  "sampleSize": "Preclinical structure-activity",
+  "finding": "Describes the medicinal chemistry design of lipidated amylin analogue cagrilintide to prevent human amylin fibril aggregation and extend half-life from the short-acting three-times-daily analogue pramlintide to a stable once-weekly subcutaneous candidate.",
+  "pmid": "34288673",
+  "doi": "10.1021/acs.jmedchem.1c00565",
+  "peptides": ["cagrilintide"],
+  "sample": false
+}

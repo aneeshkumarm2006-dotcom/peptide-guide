@@ -1,0 +1,17 @@
+{
+  "title": "Peptide Selank Enhances the Effect of Diazepam in Reducing Anxiety in Unpredictable Chronic Mild Stress Conditions in Rats",
+  "slug": "selank-diazepam-stress-kasian-2017",
+  "shortName": "Kasian et al. (2017)",
+  "authors": "Kasian A, Kolomin T, Andreeva L, et al.",
+  "journal": "Behav Neurol",
+  "year": 2017,
+  "type": "Animal",
+  "sampleSize": "Rats (unpredictable chronic mild stress, elevated plus maze)",
+  "finding": "In rats exposed to unpredictable chronic mild stress, combining Selank with diazepam restored elevated-plus-maze anxiety scores to pre-stress baseline more effectively than either agent alone.",
+  "pmid": "28280289",
+  "doi": "10.1155/2017/5091027",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

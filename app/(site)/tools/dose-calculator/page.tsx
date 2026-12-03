@@ -7,6 +7,7 @@ import { PageShell } from "@/components/site/page-shell";
 import { formatCalcNumber } from "@/components/tools/calc-format";
 import { CalculatorSkeleton } from "@/components/tools/calculator-skeleton";
 import { DoseCalculator } from "@/components/tools/dose-calculator";
+import { NuqsProvider } from "@/components/tools/nuqs-provider";
 import { ToolCrossLinks } from "@/components/tools/tool-cross-links";
 import {
   MIN_MEASURABLE_UNITS,
@@ -105,7 +106,9 @@ export default async function DoseCalculatorPage() {
       printCardMode
     >
       <Suspense fallback={<CalculatorSkeleton label="dose-to-units calculator" />}>
-        <DoseCalculator />
+        <NuqsProvider>
+          <DoseCalculator />
+        </NuqsProvider>
       </Suspense>
 
       <div className="print-hide">

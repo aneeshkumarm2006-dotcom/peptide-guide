@@ -1,0 +1,15 @@
+{
+  "title": "Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin",
+  "slug": "dpp-lifestyle-knowler-2002",
+  "shortName": "DPP (Knowler et al., 2002)",
+  "authors": "Knowler WC, Barrett-Connor E, Fowler SE, et al.",
+  "journal": "N Engl J Med",
+  "year": 2002,
+  "type": "RCT",
+  "sampleSize": "3,234 nondiabetic adults with elevated glucose",
+  "finding": "Over a mean 2.8-year follow-up, an intensive lifestyle programme targeting at least 7% weight loss and 150 minutes of weekly physical activity reduced type 2 diabetes incidence by 58% versus placebo (4.8 vs 11.0 cases per 100 person-years), outperforming metformin 850 mg twice daily (31% reduction).",
+  "pmid": "11832527",
+  "doi": "10.1056/NEJMoa012512",
+  "peptides": [],
+  "sample": false
+}

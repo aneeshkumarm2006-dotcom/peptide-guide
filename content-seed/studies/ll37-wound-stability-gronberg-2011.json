@@ -1,0 +1,17 @@
+{
+  "title": "Stability of the cathelicidin peptide LL-37 in a non-healing wound environment",
+  "slug": "ll37-wound-stability-gronberg-2011",
+  "shortName": "Grönberg et al. (Wound-fluid stability)",
+  "authors": "Grönberg A, Zettergren L, Agren MS",
+  "journal": "Acta Derm Venereol",
+  "year": 2011,
+  "type": "In vitro",
+  "sampleSize": "9 chronic ulcer fluids",
+  "finding": "Synthetic LL-37 (10 mcg/mL) was completely degraded within 6 hours at 37 C by trypsin (>=10 ng/mL) but resisted matrix metalloproteinase-9 and remained intact for up to 24 hours when incubated in diluted venous leg ulcer fluid.",
+  "pmid": "21547341",
+  "doi": "10.2340/00015555-1102",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

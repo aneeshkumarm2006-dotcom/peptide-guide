@@ -1,0 +1,15 @@
+{
+  "title": "Pentadecapeptide BPC 157 enhances the growth hormone receptor expression in tendon fibroblasts",
+  "slug": "bpc157-ghr-tendon-chang-2014",
+  "shortName": "Chang et al. (Molecules)",
+  "authors": "Chang CH, Tsai WC, Hsu YH, et al.",
+  "journal": "Molecules",
+  "year": 2014,
+  "type": "In vitro",
+  "sampleSize": "Rat Achilles tendon fibroblasts",
+  "finding": "In cultured rat Achilles tendon fibroblasts, BPC-157 dose- and time-dependently upregulated growth hormone receptor mRNA and protein, sensitising cells to exogenous growth hormone-stimulated JAK2 activation and proliferation.",
+  "pmid": "25415472",
+  "doi": "10.3390/molecules191119066",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

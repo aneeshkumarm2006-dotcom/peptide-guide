@@ -1,0 +1,15 @@
+{
+  "title": "Treatment with GHRH(1-29)NH2 in children with idiopathic short stature induces a sustained increase in growth velocity",
+  "slug": "sermorelin-iss-kirk-1994",
+  "shortName": "Kirk et al. (Clin Endocrinol)",
+  "authors": "Kirk JM, Trainer PJ, Majrowski WH, et al.",
+  "journal": "Clin Endocrinol (Oxf)",
+  "year": 1994,
+  "type": "Observational",
+  "sampleSize": "18",
+  "finding": "Twelve months of twice-daily subcutaneous GHRH(1-29)-NH2 at 20 mcg/kg in 18 prepubertal children with idiopathic short stature increased mean height velocity from 4.8 to 7.2 cm/yr (P=0.001) alongside rises in IGF-1, fasting glucose, and insulin, followed by catch-down growth after stopping.",
+  "pmid": "7955460",
+  "doi": "10.1111/j.1365-2265.1994.tb02580.x",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

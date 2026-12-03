@@ -1,5 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { LEGAL_STATUSES } from "@/lib/schemas/index";
+import { readPublishedDbSnapshot } from "./helpers/db-counts";
 
 test.describe("Home page (D10)", () => {
   test("renders D10 sections with computed numbers, honest D2 standards, canonical URL, single H1, zero console errors, and passes axe", async ({
@@ -38,29 +40,29 @@ test.describe("Home page (D10)", () => {
     await expect(headings).toHaveCount(1);
     await expect(headings).toHaveText("Peptides, explained.");
 
-    // Computed counts on legal-status-at-a-glance section
-    await expect(
-      page.locator('[data-home-status-count="approved"]'),
-    ).toContainText("1");
-    await expect(
-      page.locator('[data-home-status-count="compoundable"]'),
-    ).toContainText("1");
-    await expect(
-      page.locator('[data-home-status-count="research-only"]'),
-    ).toContainText("2");
-    await expect(
-      page.locator('[data-home-status-count="restricted"]'),
-    ).toContainText("2");
+    // Computed counts on legal-status-at-a-glance section (from DB)
+    const db = await readPublishedDbSnapshot();
+    for (const status of LEGAL_STATUSES) {
+      await expect(
+        page.locator(`[data-home-status-count="${status}"]`),
+      ).toContainText(String(db.regulatoryCounts[status]));
+    }
     await expect(page.getByTestId("home-legal-updated")).toContainText(
       /Updated \d+ [A-Z][a-z]{2} \d{4}/,
     );
 
-    // Goal tile shows computed count from DB
-    await expect(page.getByText("1 peptide", { exact: true })).toBeVisible();
+    // Goal tiles show computed counts from DB
+    for (const goal of db.goals) {
+      const n = goal.publishedPeptides.length;
+      const tile = page.locator(`a[href="/goals/${goal.slug}"]`).first();
+      await expect(tile).toContainText(
+        `${n} ${n === 1 ? "peptide" : "peptides"}`,
+      );
+    }
 
     // D2: honest standards section (no invented reviewer)
     await expect(
-      page.getByText("Medical reviewer appointment in progress"),
+      page.getByText("No medical reviewer yet"),
     ).toBeVisible();
 
     // Footer disclaimer & Report an error present, and no duplicate newsletter box

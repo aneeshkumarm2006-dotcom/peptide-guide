@@ -1,0 +1,15 @@
+{
+  "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+  "slug": "protein-resistance-morton-2018",
+  "shortName": "Morton et al. (2018)",
+  "authors": "Morton RW, Murphy KT, McKellar SR, et al.",
+  "journal": "Br J Sports Med",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "49 RCTs (1,863 healthy adults)",
+  "finding": "Across 49 randomised trials of resistance training lasting at least 6 weeks, dietary protein supplementation increased one-repetition-maximum strength (+2.49 kg), fat-free mass (+0.30 kg), and muscle fibre cross-sectional area, with fat-free mass gains plateauing beyond 1.62 g/kg/day of total protein.",
+  "pmid": "28698222",
+  "doi": "10.1136/bjsports-2017-097608",
+  "peptides": [],
+  "sample": false
+}

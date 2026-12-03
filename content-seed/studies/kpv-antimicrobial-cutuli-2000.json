@@ -1,0 +1,15 @@
+{
+  "title": "Antimicrobial effects of alpha-MSH peptides",
+  "slug": "kpv-antimicrobial-cutuli-2000",
+  "shortName": "Cutuli et al. (J Leukoc Biol)",
+  "authors": "Cutuli M, Cristiani S, Lipton JM, et al.",
+  "journal": "J Leukoc Biol",
+  "year": 2000,
+  "type": "In vitro",
+  "sampleSize": "Microbial & neutrophil cultures",
+  "finding": "In vitro, both full-length alpha-MSH(1-13) and its C-terminal tripeptide KPV inhibited Staphylococcus aureus colony formation and reduced Candida albicans viability and germ-tube formation down to picomolar concentrations without impairing pathogen killing by human neutrophils.",
+  "pmid": "10670585",
+  "doi": null,
+  "peptides": ["kpv"],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Re-Analyzing Phase III Bremelanotide Trials for \"Hypoactive Sexual Desire Disorder\" in Women",
+  "slug": "pt141-reanalysis-spielmans-2021",
+  "shortName": "Spielmans (Independent NDA re-analysis)",
+  "authors": "Spielmans GI",
+  "journal": "J Sex Res",
+  "year": 2021,
+  "type": "Observational",
+  "sampleSize": "Phase 3 NDA dataset re-analysis",
+  "finding": "Independent re-analysis of the phase 3 regulatory filing highlighted modest efficacy effect sizes alongside substantially higher adverse-event discontinuation (OR 11.98, NNH 6) and lower trial completion plus extension entry on bremelanotide vs placebo (OR 0.30, NNH 4).",
+  "pmid": "33678061",
+  "doi": "10.1080/00224499.2021.1885601",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

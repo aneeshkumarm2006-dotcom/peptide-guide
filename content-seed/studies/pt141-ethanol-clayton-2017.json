@@ -1,0 +1,17 @@
+{
+  "title": "Phase I Randomized Placebo-controlled, Double-blind Study of the Safety and Tolerability of Bremelanotide Coadministered With Ethanol in Healthy Male and Female Participants",
+  "slug": "pt141-ethanol-clayton-2017",
+  "shortName": "Clayton et al. (Ethanol interaction RCT)",
+  "authors": "Clayton AH, Lucas J, DeRogatis LR, et al.",
+  "journal": "Clin Ther",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "24 healthy adults (12 men, 12 women)",
+  "finding": "Co-administering 20 mg intranasal bremelanotide (~1-2x SC exposure) with 0.6 g/kg ethanol was generally well tolerated with no clinically relevant pharmacokinetic interaction, excess hypotension, or discontinuations.",
+  "pmid": "28189361",
+  "doi": "10.1016/j.clinthera.2017.01.018",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

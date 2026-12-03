@@ -1,0 +1,17 @@
+{
+  "title": "Roles and Mechanisms of Human Cathelicidin LL-37 in Cancer",
+  "slug": "ll37-cancer-review-chen-2018",
+  "shortName": "Chen et al. (LL-37 cancer review)",
+  "authors": "Chen X, Zou X, Qi G, et al.",
+  "journal": "Cell Physiol Biochem",
+  "year": 2018,
+  "type": "Observational",
+  "sampleSize": "Narrative oncology review",
+  "finding": "Documented tissue-specific dual oncology roles: LL-37 acts as a tumour promoter in ovarian, lung, breast, prostate, pancreatic, melanoma, and cutaneous squamous malignancies, while showing anti-tumour effects in colon, gastric, oral squamous, and haematologic models.",
+  "pmid": "29843147",
+  "doi": "10.1159/000490183",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

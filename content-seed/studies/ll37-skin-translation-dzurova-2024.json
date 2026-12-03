@@ -1,0 +1,17 @@
+{
+  "title": "Cathelicidins: Opportunities and Challenges in Skin Therapeutics and Clinical Translation",
+  "slug": "ll37-skin-translation-dzurova-2024",
+  "shortName": "Dzurová et al. (Clinical translation)",
+  "authors": "Dzurová L, Holásková E, Pospíšilová H, et al.",
+  "journal": "Antibiotics (Basel)",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "Translational review",
+  "finding": "Reviewed barriers stalling cathelicidin clinical translation, including mixed trial efficacy, host toxicity, rapid proteolysis, manufacturing costs, and emerging bacterial resistance mechanisms.",
+  "pmid": "39858288",
+  "doi": "10.3390/antibiotics14010001",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

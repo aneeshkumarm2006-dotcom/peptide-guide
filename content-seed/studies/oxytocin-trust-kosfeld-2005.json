@@ -1,0 +1,17 @@
+{
+  "title": "Oxytocin increases trust in humans",
+  "slug": "oxytocin-trust-kosfeld-2005",
+  "shortName": "Kosfeld et al. (2005)",
+  "authors": "Kosfeld M, Heinrichs M, Zak PJ, et al.",
+  "journal": "Nature",
+  "year": 2005,
+  "type": "RCT",
+  "sampleSize": "Healthy adult male trust-game cohort",
+  "finding": "Single-dose intranasal oxytocin increased interpersonal monetary transfers in a laboratory trust game without raising general non-social risk tolerance, sparking a decade of social-behavioural research.",
+  "pmid": "15931222",
+  "doi": "10.1038/nature03701",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

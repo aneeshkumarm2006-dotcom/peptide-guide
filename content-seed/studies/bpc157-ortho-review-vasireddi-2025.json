@@ -1,0 +1,15 @@
+{
+  "title": "Emerging Use of BPC-157 in Orthopaedic Sports Medicine: A Systematic Review",
+  "slug": "bpc157-ortho-review-vasireddi-2025",
+  "shortName": "Vasireddi et al. (HSS J)",
+  "authors": "Vasireddi N, Hahamyan H, Salata MJ, et al.",
+  "journal": "HSS J",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "36 studies (35 animal, 1 human)",
+  "finding": "Synthesised 36 musculoskeletal BPC-157 studies (35 preclinical and 1 retrospective human knee-pain series), concluding that while rodent models improved tendon, ligament, muscle, and bone outcomes, clinical human safety data were absent and unregulated manufacturing carries contamination risks.",
+  "pmid": "40756949",
+  "doi": "10.1177/15563316251355551",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

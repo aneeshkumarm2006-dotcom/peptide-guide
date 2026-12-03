@@ -1,0 +1,18 @@
+{
+  "title": "The occurrence of putative cognitive enhancing research peptides in seized pharmaceutical preparations: An incentive for controlling agencies to prepare for future encounters of the kind",
+  "slug": "semax-selank-seized-vanhee-2020",
+  "shortName": "Vanhee et al. (2020)",
+  "authors": "Vanhee C, Francotte A, Janvier S, et al.",
+  "journal": "Drug Test Anal",
+  "year": 2020,
+  "type": "In vitro",
+  "sampleSize": "Seized preparations and 10 online cognitive-enhancing peptides",
+  "finding": "Official medicines-control laboratories identified Semax and Selank in seized unapproved preparations and documented their widespread unregulated online distribution as injectable powders and nasal sprays despite lacking completed modern clinical development.",
+  "pmid": "31667971",
+  "doi": "10.1002/dta.2717",
+  "peptides": [
+    "semax",
+    "selank"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Off-label prescribing among office-based physicians.",
+  "slug": "radley-off-label-prescribing-2006",
+  "shortName": "Radley 2006 (off-label prescribing)",
+  "authors": "Radley DC, Finkelstein SN, Stafford RS.",
+  "journal": "Arch Intern Med",
+  "year": 2006,
+  "type": "Observational",
+  "sampleSize": "160 commonly prescribed drugs, national prescribing survey",
+  "finding": "Across 160 commonly prescribed drugs, an estimated 21% of uses (about 150 million drug mentions in 2001) were off-label, and 73% of those off-label mentions had little or no scientific support.",
+  "pmid": "16682577",
+  "doi": "10.1001/archinte.166.9.1021",
+  "peptides": [],
+  "sample": false
+}

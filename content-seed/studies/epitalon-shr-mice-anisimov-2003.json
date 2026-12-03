@@ -1,0 +1,17 @@
+{
+  "title": "Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice",
+  "slug": "epitalon-shr-mice-anisimov-2003",
+  "shortName": "Anisimov et al. (2003, SHR mice)",
+  "authors": "Anisimov VN, Khavinson VKh, Popovich IG, et al.",
+  "journal": "Biogerontology",
+  "year": 2003,
+  "type": "Animal",
+  "sampleSize": "108 female SHR mice (54 epitalon, 54 saline)",
+  "finding": "Monthly 5-day SC epitalon (1 mcg/mouse, ~30-40 mcg/kg) did not increase mean lifespan or alter total tumour incidence in female outbred SHR mice, but extended last-decile survival by 13.3% (P < 0.01), maximum lifespan by 12.3%, and reduced leukaemia 6-fold.",
+  "pmid": "14501183",
+  "doi": "10.1023/a:1025114230714",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

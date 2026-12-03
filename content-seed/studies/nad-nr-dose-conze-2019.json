@@ -1,0 +1,17 @@
+{
+  "title": "Safety and Metabolism of Long-term Administration of NIAGEN (Nicotinamide Riboside Chloride) in a Randomized, Double-Blind, Placebo-controlled Clinical Trial of Healthy Overweight Adults",
+  "slug": "nad-nr-dose-conze-2019",
+  "shortName": "Conze et al. (2019)",
+  "authors": "Conze D, Brenner C, Kruger CL",
+  "journal": "Sci Rep",
+  "year": 2019,
+  "type": "RCT",
+  "sampleSize": "140 healthy overweight adults (8-week RCT)",
+  "finding": "Oral nicotinamide riboside chloride at 100, 300, and 1,000 mg/day dose-dependently increased whole-blood NAD+ by 22%, 51%, and 142% within 2 weeks through week 8, without flushing, LDL-C elevation, one-carbon dysregulation, or excess adverse events versus placebo.",
+  "pmid": "31278280",
+  "doi": "10.1038/s41598-019-46120-z",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Statistical and Methodological Considerations for the Interpretation of Intranasal Oxytocin Studies",
+  "slug": "oxytocin-power-walum-2016",
+  "shortName": "Walum et al. (2016)",
+  "authors": "Walum H, Waldman ID, Young LJ",
+  "journal": "Biol Psychiatry",
+  "year": 2016,
+  "type": "Observational",
+  "sampleSize": "Methodological power audit of intranasal OT RCTs",
+  "finding": "Demonstrated that human intranasal oxytocin behavioural studies are generally severely underpowered, creating a high probability of false-positive claims across the social-cognition literature.",
+  "pmid": "26210057",
+  "doi": "10.1016/j.biopsych.2015.06.016",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

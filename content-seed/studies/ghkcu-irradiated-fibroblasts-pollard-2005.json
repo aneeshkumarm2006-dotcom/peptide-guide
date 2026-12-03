@@ -1,0 +1,17 @@
+{
+  "title": "Effects of copper tripeptide on the growth and expression of growth factors by normal and irradiated fibroblasts",
+  "slug": "ghkcu-irradiated-fibroblasts-pollard-2005",
+  "shortName": "Pollard et al. (Irradiated fibroblasts)",
+  "authors": "Pollard JD, Quan S, Kang T, et al.",
+  "journal": "Arch Facial Plast Surg",
+  "year": 2005,
+  "type": "In vitro",
+  "sampleSize": "Primary normal & irradiated human fibroblasts",
+  "finding": "Exposure to 1 nM GHK-Cu accelerated population-doubling times of radiation-damaged human dermal fibroblasts toward untreated normal controls and increased early bFGF and VEGF secretion.",
+  "pmid": "15655171",
+  "doi": "10.1001/archfaci.7.1.27",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

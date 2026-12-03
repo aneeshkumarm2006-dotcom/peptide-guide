@@ -1,0 +1,15 @@
+{
+  "title": "Multifactor Quality and Safety Analysis of Semaglutide Products Sold by Online Sellers Without a Prescription: Market Surveillance, Content Analysis, and Product Purchase Evaluation Study",
+  "slug": "ashraf-online-semaglutide-quality-2024",
+  "shortName": "Ashraf et al. (J Med Internet Res)",
+  "authors": "Ashraf AR, Mackey TK, Vida RG, et al.",
+  "journal": "J Med Internet Res",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "6 test orders to illegal online pharmacies (3 vials delivered, 3 pens never arrived)",
+  "finding": "All three semaglutide vials that arrived were judged probable substandard or falsified products. Semaglutide content exceeded the labelled amount by 28.56% to 38.69%, endotoxin was detected in every sample (2.1645 to 8.9511 endotoxin units per mg), no viable microorganisms were found at the time of testing, and measured purity was 7.7% to 14.37% against the 99% claimed on the labels.",
+  "pmid": "39509151",
+  "doi": "10.2196/65440",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

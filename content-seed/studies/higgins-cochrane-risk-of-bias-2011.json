@@ -1,0 +1,15 @@
+{
+  "title": "The Cochrane Collaboration's tool for assessing risk of bias in randomised trials",
+  "slug": "higgins-cochrane-risk-of-bias-2011",
+  "shortName": "Higgins et al. (BMJ)",
+  "authors": "Higgins JP, Altman DG, Gøtzsche PC, et al.",
+  "journal": "BMJ",
+  "year": 2011,
+  "type": "Observational",
+  "sampleSize": "Methods article",
+  "finding": "Describes the Cochrane Collaboration's tool for assessing risk of bias in randomised trials, noting that flaws in the design, conduct, analysis and reporting of trials can cause the effect of an intervention to be underestimated or overestimated.",
+  "pmid": "22008217",
+  "doi": "10.1136/bmj.d5928",
+  "peptides": [],
+  "sample": false
+}

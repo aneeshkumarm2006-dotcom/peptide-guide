@@ -1,0 +1,15 @@
+{
+  "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention",
+  "slug": "surmount-1-3yr-jastreboff-2025",
+  "shortName": "SURMOUNT-1 3-Year (Jastreboff et al.)",
+  "authors": "Jastreboff AM, le Roux CW, Stefanski A, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "1,032 (prediabetes cohort)",
+  "finding": "Over 176 weeks in adults with obesity and prediabetes, once-weekly tirzepatide maintained mean weight reductions of -12.3% (5 mg), -18.7% (10 mg), and -19.7% (15 mg) versus -1.3% on placebo (P<0.001) and lowered progression to type 2 diabetes to 1.3% versus 13.3% (HR 0.07; P<0.001).",
+  "pmid": "39536238",
+  "doi": "10.1056/NEJMoa2410819",
+  "peptides": ["tirzepatide"],
+  "sample": false
+}

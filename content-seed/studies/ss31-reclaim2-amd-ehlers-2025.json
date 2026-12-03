@@ -1,0 +1,17 @@
+{
+  "title": "ReCLAIM-2: A Randomized Phase II Clinical Trial Evaluating Elamipretide in Age-related Macular Degeneration, Geographic Atrophy Growth, Visual Function, and Ellipsoid Zone Preservation",
+  "slug": "ss31-reclaim2-amd-ehlers-2025",
+  "shortName": "ReCLAIM-2 (Ehlers et al., 2025)",
+  "authors": "Ehlers JP, Hu A, Boyer D, et al.",
+  "journal": "Ophthalmol Sci",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "176 adults with dry AMD and noncentral GA (117 active, 59 placebo)",
+  "finding": "Daily SC elamipretide 40 mg for 48 weeks missed both primary endpoints (low-luminance visual acuity and square-root geographic atrophy growth), though predefined secondary OCT analyses showed 43-47% less macular ellipsoid-zone attenuation (nominal P = 0.0034).",
+  "pmid": "39605874",
+  "doi": "10.1016/j.xops.2024.100628",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

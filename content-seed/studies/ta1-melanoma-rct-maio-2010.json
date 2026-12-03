@@ -1,0 +1,17 @@
+{
+  "title": "Large randomized study of thymosin alpha 1, interferon alfa, or both in combination with dacarbazine in patients with metastatic melanoma",
+  "slug": "ta1-melanoma-rct-maio-2010",
+  "shortName": "Maio et al. (2010)",
+  "authors": "Maio M, Mackiewicz A, Testori A, et al.",
+  "journal": "J Clin Oncol",
+  "year": 2010,
+  "type": "RCT",
+  "sampleSize": "488 adults with metastatic melanoma (5 arms)",
+  "finding": "Randomised phase 2 study pairing thymosin alpha-1 (1.6, 3.2, or 6.4 mg) with dacarbazine and interferon met response thresholds in the 3.2 mg arms without added toxicity, while overall survival (9.4 vs 6.6 months, HR 0.80, P = 0.08) and progression-free survival (HR 0.80, P = 0.06) missed statistical significance.",
+  "pmid": "20194853",
+  "doi": "10.1200/JCO.2009.25.5208",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

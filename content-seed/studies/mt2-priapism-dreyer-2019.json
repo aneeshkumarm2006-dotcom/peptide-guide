@@ -1,0 +1,17 @@
+{
+  "title": "Melanotan-induced priapism: a hard-earned tan",
+  "slug": "mt2-priapism-dreyer-2019",
+  "shortName": "Dreyer et al. (Low-flow priapism case)",
+  "authors": "Dreyer BA, Amer T, Fraser M",
+  "journal": "BMJ Case Rep",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "1 patient",
+  "finding": "Abdominal subcutaneous injection of illicit melanotan caused acute low-flow ischaemic priapism requiring emergency cavernosal aspiration, irrigation, and intracavernosal phenylephrine, with persistent erectile dysfunction at 4-week follow-up.",
+  "pmid": "30796078",
+  "doi": "10.1136/bcr-2018-227644",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

@@ -2,41 +2,49 @@
   "peptide": "sermorelin",
   "slug": "sermorelin",
   "legalStatus": "compoundable",
-  "fdaStatus": "Formerly approved as Geref (NDA 020443, approved 26 Sep 1997); commercial product discontinued, with a published determination that it was not withdrawn for safety or effectiveness reasons.",
+  "fdaStatus": "Formerly approved as Geref for pituitary diagnostic testing (NDA 019863, approved 28 Dec 1990) and paediatric idiopathic growth hormone deficiency (NDA 020443, approved 26 Sep 1997). Commercial manufacture was voluntarily discontinued in 2008; a published 4 Mar 2013 Federal Register notice (FR Doc. 2013-04827) determined Geref was not withdrawn from sale for reasons of safety or effectiveness.",
   "approvedBrands": ["Geref (discontinued)"],
-  "compounding503A": "Eligible for patient-specific prescription compounding as a component of a previously approved drug not withdrawn for safety or effectiveness reasons.",
-  "compounding503B": "Outsourcing facility compounding is restricted unless listed on the 503B bulks list or addressing an active shortage.",
-  "compoundingSummary": "Eligible for patient-specific prescription compounding (formerly approved product not withdrawn for safety)",
+  "compounding503A": "Eligible for patient-specific prescription compounding under section 503A as a component of a previously approved drug product determined not to have been withdrawn for safety or effectiveness reasons.",
+  "compounding503B": "Listed as Sermorelin Acetate in 503B Category 1 (Bulk Drug Substances Under Evaluation, noted as a component of an approved drug) on the published 503B interim categories list (updated 21 Mar 2025).",
+  "compoundingSummary": "Formerly approved brand discontinued for commercial reasons (not safety); eligible for prescription compounding (503A) and listed in 503B Category 1",
   "rxRequired": true,
-  "wadaStatus": "Prohibited (S2, growth hormone-releasing factors)",
+  "wadaStatus": "Prohibited at all times (S2.2.4, Growth Hormone-Releasing Factors)",
   "countryNotes": [
     {
       "region": "United States",
-      "note": "Drugs@FDA NDA 020443 lists Geref (sermorelin acetate) as discontinued with a Federal Register determination that it was not withdrawn for safety or effectiveness reasons.",
-      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020443"
+      "note": "FDA determined in 78 FR 14095 (FR Doc. 2013-04827, 4 Mar 2013) that Geref (sermorelin acetate, NDA 020443 and NDA 019863) was not withdrawn for safety or effectiveness reasons. Sermorelin acetate also appears in FDA 503B Category 1 (updated 21 Mar 2025) as a component of an FDA-approved drug.",
+      "sourceUrl": "https://www.federalregister.gov/documents/2013/03/04/2013-04827/determination-that-geref-sermorelin-acetate-injection-05-milligrams-basevial-and-10-milligrams"
     }
   ],
-  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020443",
-  "sourceTitle": "Drugs@FDA: Geref (sermorelin acetate, NDA 020443)",
-  "checkedDate": "2026-12-02",
+  "sourceUrl": "https://www.federalregister.gov/documents/2013/03/04/2013-04827/determination-that-geref-sermorelin-acetate-injection-05-milligrams-basevial-and-10-milligrams",
+  "sourceTitle": "Federal Register 2013-04827: Determination That GEREF (Sermorelin Acetate) Was Not Withdrawn for Safety or Effectiveness",
+  "checkedDate": "2026-12-03",
   "changeLog": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "field": "checkedDate",
-      "from": "Unverified",
-      "to": "Verified discontinued approval not withdrawn for safety or effectiveness (NDA 020443)",
-      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020443",
-      "summary": "Confirmed Geref NDA 020443 discontinuation determination and section 503A compounding pathway."
+      "from": "Sample baseline check",
+      "to": "Verified FR Doc. 2013-04827, Drugs@FDA NDA 020443 / NDA 019863, and 503B Category 1 listing",
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Confirmed Geref non-safety discontinuation determination, absence of active commercial brands on DailyMed, and Sermorelin Acetate placement in 503B Category 1."
     },
     {
-      "date": "2026-12-02",
-      "field": "compounding503A",
-      "from": "Unverified",
-      "to": "Confirmed section 503A statutory compounding criteria",
-      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act",
-      "summary": "Verified section 503A bulk-substance eligibility framework."
+      "date": "2025-03-21",
+      "field": "compounding503B",
+      "from": "Prior interim categories listing",
+      "to": "Retained in 503B Category 1 (Bulk Drug Substances Under Evaluation, component of approved drug)",
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Updated 503B nominated bulk drug substances list retains Sermorelin Acetate in Category 1."
+    },
+    {
+      "date": "2013-03-04",
+      "field": "fdaStatus",
+      "from": "Discontinued NDAs pending determination",
+      "to": "Official determination that Geref (0.05 mg, 0.5 mg, 1.0 mg) was not withdrawn for safety or effectiveness",
+      "sourceUrl": "https://www.federalregister.gov/documents/2013/03/04/2013-04827/determination-that-geref-sermorelin-acetate-injection-05-milligrams-basevial-and-10-milligrams",
+      "summary": "Published determination permitting ANDAs and confirming non-safety commercial withdrawal of Geref."
     }
   ],
   "status": "published",
-  "sample": true
+  "sample": false
 }

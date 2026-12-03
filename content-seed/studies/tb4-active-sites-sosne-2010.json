@@ -1,0 +1,15 @@
+{
+  "title": "Biological activities of thymosin beta4 defined by active sites in short peptide sequences",
+  "slug": "tb4-active-sites-sosne-2010",
+  "shortName": "Sosne et al. (FASEB J)",
+  "authors": "Sosne G, Qiu P, Goldstein AL, et al.",
+  "journal": "FASEB J",
+  "year": 2010,
+  "type": "Observational",
+  "sampleSize": "Mechanistic domain review",
+  "finding": "Mapped distinct functional domains across 43-amino-acid thymosin beta-4: N-terminal Ac-SDKP (aa 1-4) mediates anti-inflammatory and anti-fibrotic actions, residues 1-15 promote cell survival and block apoptosis, and central LKKTETQ (aa 17-23) covers the G-actin-binding domain tied to cell migration and angiogenesis.",
+  "pmid": "20179146",
+  "doi": "10.1096/fj.09-142307",
+  "peptides": ["tb-500"],
+  "sample": false
+}

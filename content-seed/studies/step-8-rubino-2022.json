@@ -1,0 +1,15 @@
+{
+  "title": "Effect of Weekly Subcutaneous Semaglutide vs Daily Liraglutide on Body Weight in Adults With Overweight or Obesity Without Diabetes: The STEP 8 Randomized Clinical Trial",
+  "slug": "step-8-rubino-2022",
+  "shortName": "STEP 8 (Rubino et al.)",
+  "authors": "Rubino DM, Greenway FL, Khalid U, et al.",
+  "journal": "JAMA",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "338",
+  "finding": "Over 68 weeks in adults with overweight or obesity without diabetes, once-weekly semaglutide 2.4 mg achieved -15.8% mean body-weight change versus -6.4% with once-daily liraglutide 3.0 mg (difference -9.4 percentage points; P<0.001) and -1.9% with pooled placebo; discontinuation for any reason was 13.5% vs 27.6%.",
+  "pmid": "35015037",
+  "doi": "10.1001/jama.2021.23619",
+  "peptides": ["semaglutide", "liraglutide"],
+  "sample": false
+}

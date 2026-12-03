@@ -1,0 +1,17 @@
+{
+  "title": "Administration errors of compounded semaglutide reported to a poison control center-Case series",
+  "slug": "semaglutide-syringe-errors-lambson-2023",
+  "shortName": "Lambson et al. (2023)",
+  "authors": "Lambson JE, Flegal SC, Johnson AR",
+  "journal": "J Am Pharm Assoc (2003)",
+  "year": 2023,
+  "type": "Observational",
+  "sampleSize": "3 patients",
+  "finding": "Reported three adverse-event cases after self-injection of compounded semaglutide from vials, including two 10-fold dosing errors; all three had nausea, vomiting and abdominal pain, mostly lasting days, and one patient dosed in millilitres and units rather than milligrams.",
+  "pmid": "37392810",
+  "doi": "10.1016/j.japh.2023.06.017",
+  "peptides": [
+    "semaglutide"
+  ],
+  "sample": false
+}

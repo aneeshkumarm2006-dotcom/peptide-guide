@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone (GH)-releasing peptide stimulates GH release in normal men and acts synergistically with GH-releasing hormone",
+  "slug": "ghrp-ghrh-synergy-bowers-1990",
+  "shortName": "Bowers et al. (J Clin Endocrinol Metab)",
+  "authors": "Bowers CY, Reynolds GA, Durham D, Barrera CM, Pezzoli SS, Thorner MO",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1990,
+  "type": "Observational",
+  "sampleSize": "18",
+  "finding": "In 18 normal men, intravenous bolus doses of the hexapeptide GHRP (0.1, 0.3 and 1.0 mcg/kg) released GH in a dose-dependent way, and submaximal GHRP doses of 0.1 and 0.3 mcg/kg given together with GHRH-(1-44)-NH2 at 1 mcg/kg released GH synergistically; this study used GHRP and native GHRH, not ipamorelin or CJC-1295.",
+  "pmid": "2108187",
+  "doi": "10.1210/jcem-70-4-975",
+  "peptides": ["ipamorelin", "cjc-1295-no-dac"],
+  "sample": false
+}

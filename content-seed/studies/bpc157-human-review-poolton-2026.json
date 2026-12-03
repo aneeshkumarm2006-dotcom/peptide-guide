@@ -1,0 +1,15 @@
+{
+  "title": "Human evidence for BPC-157 in orthopaedic and regenerative medicine: a systematic review of efficacy and safety",
+  "slug": "bpc157-human-review-poolton-2026",
+  "shortName": "Poolton et al. (Acta Orthop Belg)",
+  "authors": "Poolton JT, Minett J, Kazmi A",
+  "journal": "Acta Orthop Belg",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "3 studies (n=30 total)",
+  "finding": "PRISMA systematic review through June 2026 identified only three uncontrolled human studies (n=30 total: knee pain n=16, interstitial cystitis n=12, IV pilot n=2), judging all three poor methodological quality with very low GRADE certainty due to serious risk of bias, indirectness, and imprecision.",
+  "pmid": "42885452",
+  "doi": "10.52628/92.3.15837",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

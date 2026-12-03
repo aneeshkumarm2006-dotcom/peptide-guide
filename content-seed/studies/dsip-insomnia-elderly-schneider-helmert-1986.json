@@ -1,0 +1,17 @@
+{
+  "title": "Efficacy of DSIP to normalize sleep in middle-aged and elderly chronic insomniacs",
+  "slug": "dsip-insomnia-elderly-schneider-helmert-1986",
+  "shortName": "Schneider-Helmert (1986)",
+  "authors": "Schneider-Helmert D",
+  "journal": "Eur Neurol",
+  "year": 1986,
+  "type": "Observational",
+  "sampleSize": "18 middle-aged and older adults with chronic insomnia",
+  "finding": "One week of DSIP (6 x 30 nmol/kg IV) in 18 chronic insomniacs aged 29 to 83: sleep reached normal values by the end of treatment in the middle-aged group and by the end of the follow-up week in the older group, and the effect scaled with the degree of initial sleep disturbance.",
+  "pmid": "3792404",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

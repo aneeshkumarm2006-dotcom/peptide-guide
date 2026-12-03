@@ -1,0 +1,17 @@
+{
+  "title": "High-dose versus low-dose oxytocin infusion regimens for induction of labour at term",
+  "slug": "oxytocin-induction-dose-budden-2014",
+  "shortName": "Budden et al. (2014, Cochrane)",
+  "authors": "Budden A, Chen LJ, Henry A",
+  "journal": "Cochrane Database Syst Rev",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "9 trials (2,391 women and infants)",
+  "finding": "Cochrane review found high-dose vs low-dose IV oxytocin for term labour induction did not change 24-hour vaginal delivery (RR 0.94) or caesarean rates (RR 0.96), but high-dose regimens significantly increased uterine hyperstimulation (RR 1.86, 95% CI 1.55-2.25).",
+  "pmid": "25300173",
+  "doi": "10.1002/14651858.CD009701.pub2",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

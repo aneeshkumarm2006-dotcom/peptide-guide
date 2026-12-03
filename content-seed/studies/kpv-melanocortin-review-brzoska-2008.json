@@ -1,0 +1,15 @@
+{
+  "title": "Alpha-melanocyte-stimulating hormone and related tripeptides: biochemistry, antiinflammatory and protective effects in vitro and in vivo, and future perspectives for the treatment of immune-mediated inflammatory diseases",
+  "slug": "kpv-melanocortin-review-brzoska-2008",
+  "shortName": "Brzoska et al. (Endocr Rev)",
+  "authors": "Brzoska T, Luger TA, Maaser C, et al.",
+  "journal": "Endocr Rev",
+  "year": 2008,
+  "type": "Observational",
+  "sampleSize": "Preclinical literature review",
+  "finding": "Reviewed melanocortin biology across preclinical skin, bowel, ocular, lung, and joint models, detailing why the C-terminal tripeptide KPV retains anti-inflammatory signalling without the skin-darkening melanogenic activity of full-length alpha-MSH.",
+  "pmid": "18612139",
+  "doi": "10.1210/er.2007-0027",
+  "peptides": ["kpv"],
+  "sample": false
+}

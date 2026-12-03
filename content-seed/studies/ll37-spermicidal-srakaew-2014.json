@@ -1,0 +1,17 @@
+{
+  "title": "Antimicrobial host defence peptide, LL-37, as a potential vaginal contraceptive",
+  "slug": "ll37-spermicidal-srakaew-2014",
+  "shortName": "Srakaew et al. (Sperm toxicity)",
+  "authors": "Srakaew N, Young CD, Sae-wu A, et al.",
+  "journal": "Hum Reprod",
+  "year": 2014,
+  "type": "Animal",
+  "sampleSize": "52 mice + human sperm donors",
+  "finding": "LL-37 disrupted sperm plasma membranes via sulfogalactosylglycerolipid binding, immobilising mouse sperm at 3.6 mcM and human sperm at 10.8 mcM, and prevented pregnancy in 26 of 26 inseminated female mice.",
+  "pmid": "24549217",
+  "doi": "10.1093/humrep/deu018",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

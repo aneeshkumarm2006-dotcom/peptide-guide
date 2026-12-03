@@ -1,0 +1,17 @@
+{
+  "title": "Induction of puberty in men by long-term pulsatile administration of low-dose gonadotropin-releasing hormone",
+  "slug": "gnrh-puberty-hoffman-1982",
+  "shortName": "Hoffman & Crowley (1982)",
+  "authors": "Hoffman AR, Crowley WF Jr",
+  "journal": "N Engl J Med",
+  "year": 1982,
+  "type": "Observational",
+  "sampleSize": "6 men with IHH",
+  "finding": "Long-term pulsatile subcutaneous GnRH via portable pump raised serum testosterone from 77 to 520 ng/dL at 1 month (P < 0.001), enlarged testes in 4 of 6 men, and induced spermatogenesis in 3 men by 43 weeks.",
+  "pmid": "6813732",
+  "doi": "10.1056/NEJM198211113072003",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

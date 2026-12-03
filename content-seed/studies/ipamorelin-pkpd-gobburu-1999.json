@@ -1,0 +1,15 @@
+{
+  "title": "Pharmacokinetic-pharmacodynamic modeling of ipamorelin, a growth hormone releasing peptide, in human volunteers",
+  "slug": "ipamorelin-pkpd-gobburu-1999",
+  "shortName": "Gobburu et al. (Pharm Res)",
+  "authors": "Gobburu JV, Agersø H, Jusko WJ, Ynddal L",
+  "journal": "Pharm Res",
+  "year": 1999,
+  "type": "RCT",
+  "sampleSize": "40",
+  "finding": "Across five escalating 15-minute intravenous doses (4.21 to 140.45 nmol/kg; 8 healthy men per level), ipamorelin showed dose-proportional pharmacokinetics with a 2-hour terminal half-life and triggered a single GH pulse peaking at 0.67 hours with high between-person response variability.",
+  "pmid": "10496658",
+  "doi": "10.1023/A:1018955126402",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

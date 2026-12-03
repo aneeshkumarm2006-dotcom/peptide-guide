@@ -1,0 +1,15 @@
+{
+  "title": "Efficacy and safety of retatrutide, a GIP, GLP-1, and glucagon receptor agonist, in people with type 2 diabetes and inadequate glycaemic control with diet and exercise (TRANSCEND-T2D-1): a double-blind, randomised, phase 3 trial",
+  "slug": "retatrutide-transcend-t2d-1-bajaj-2026",
+  "shortName": "TRANSCEND-T2D-1 (Bajaj et al.)",
+  "authors": "Bajaj HS, Welch M, Shah P, et al.",
+  "journal": "Lancet",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "537",
+  "finding": "Over 40 weeks as monotherapy in adults with type 2 diabetes, once-weekly retatrutide lowered HbA1c by -1.69% (4 mg), -1.86% (9 mg), and -1.94% (12 mg) versus -0.81% on placebo (P<0.0001 for all), and changed body weight by -11.5%, -13.9%, and -15.3% versus -2.6%, with no severe hypoglycaemia.",
+  "pmid": "42250575",
+  "doi": "10.1016/S0140-6736(26)00967-0",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

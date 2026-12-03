@@ -1,0 +1,15 @@
+{
+  "title": "Oral ghrelin receptor agonist MK-0677 increases serum insulin-like growth factor 1 in hemodialysis patients: a randomized blinded study",
+  "slug": "mk677-dialysis-campbell-2018",
+  "shortName": "Campbell et al. (Nephrol Dial Transplant)",
+  "authors": "Campbell GA, Patrie JT, Gaylinn BD, et al.",
+  "journal": "Nephrol Dial Transplant",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "26 (22 completed)",
+  "finding": "In a 3-month double-blind crossover trial in haemodialysis patients, oral MK-0677 produced a 65% greater increase in serum IGF-1 relative to placebo (geometric mean ratio 1.65, P<0.001) without serious adverse events attributed to study drug.",
+  "pmid": "28340044",
+  "doi": "10.1093/ndt/gfw474",
+  "peptides": ["mk-677"],
+  "sample": false
+}

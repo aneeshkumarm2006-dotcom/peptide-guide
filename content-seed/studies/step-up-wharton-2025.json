@@ -1,0 +1,15 @@
+{
+  "title": "Once-weekly semaglutide 7.2 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial",
+  "slug": "step-up-wharton-2025",
+  "shortName": "STEP UP (Wharton et al.)",
+  "authors": "Wharton S, Freitas P, Hjelmesaeth J, et al.",
+  "journal": "Lancet Diabetes Endocrinol",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "1,407",
+  "finding": "Over 72 weeks in adults with obesity without diabetes, once-weekly semaglutide 7.2 mg achieved -18.7% mean body-weight change versus -15.6% with 2.4 mg (difference -3.1 percentage points; P<0.0001) and -3.9% with placebo, while gastrointestinal events (70.8% vs 61.2%) and dysaesthesia (22.9% vs 6.0%) rose at the higher dose.",
+  "pmid": "40961952",
+  "doi": "10.1016/S2213-8587(25)00226-8",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

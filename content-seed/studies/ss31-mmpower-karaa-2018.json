@@ -1,0 +1,17 @@
+{
+  "title": "Randomized dose-escalation trial of elamipretide in adults with primary mitochondrial myopathy",
+  "slug": "ss31-mmpower-karaa-2018",
+  "shortName": "MMPOWER (Karaa et al., 2018)",
+  "authors": "Karaa A, Haas R, Goldstein A, et al.",
+  "journal": "Neurology",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "36 adults with primary mitochondrial myopathy",
+  "finding": "In a 5-day dose-escalation IV trial (0.01-0.25 mg/kg/h for 2 h/day), the highest elamipretide dose increased 6-minute walk distance by 64.5 vs 20.4 m on placebo (unadjusted P = 0.053; adjusted 51.2 vs 3.0 m, P = 0.0297) with a positive dose-response trend (P = 0.014).",
+  "pmid": "29500292",
+  "doi": "10.1212/WNL.0000000000005255",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "The mitochondrial-derived peptide MOTS-c is a regulator of plasma metabolites and enhances insulin sensitivity",
+  "slug": "motsc-metabolites-kim-2019",
+  "shortName": "Kim et al. (2019, Physiol Rep)",
+  "authors": "Kim SJ, Miller B, Mehta HH, et al.",
+  "journal": "Physiol Rep",
+  "year": 2019,
+  "type": "Animal",
+  "sampleSize": "Diet-induced obese mouse metabolomics study",
+  "finding": "Unbiased plasma metabolomics in diet-induced obese mice showed MOTS-c suppressed sphingolipid, monoacylglycerol, and dicarboxylate pathways while increasing beta-oxidation and lowering fatty liver and body weight.",
+  "pmid": "31293078",
+  "doi": "10.14814/phy2.14171",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

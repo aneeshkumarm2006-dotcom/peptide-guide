@@ -13,11 +13,12 @@ import {
   correctionToChecklistInput,
   glossaryToChecklistInput,
   goalToChecklistInput,
-  peptideToChecklistInput,
+  pageToChecklistInput,
   personToChecklistInput,
   postToChecklistInput,
   regulatoryToChecklistInput,
 } from "@/lib/admin/checklist-mappers";
+import { runPeptidePublishChecklist } from "@/lib/admin/peptide-publish";
 import {
   runPrePublishChecklist,
   type PrePublishCheckItem,
@@ -26,6 +27,7 @@ import { applySlugRedirects } from "@/lib/admin/redirects-db";
 import { appendRegulatoryStatusChanges } from "@/lib/admin/regulatory-changelog";
 import type { AdminSectionKey } from "@/lib/admin/sections";
 import type { PlannedSlugRedirect } from "@/lib/admin/slug-redirects";
+import { canonicalComparisonSlug } from "@/lib/compare/comparison-helpers";
 import {
   revalidateBlend,
   revalidateComparison,
@@ -37,6 +39,7 @@ import {
   revalidatePost,
   revalidateRedirects,
   revalidateRegulatory,
+  revalidateSitePage,
   revalidateStudy,
 } from "@/lib/data/revalidate";
 import {
@@ -51,6 +54,7 @@ import {
   PostModel,
   RedirectModel,
   RegulatoryEntryModel,
+  SitePageModel,
   StudyModel,
   SubscriberModel,
 } from "@/lib/models/index";
@@ -66,6 +70,7 @@ import {
   postSchema,
   redirectSchema,
   regulatoryEntrySchema,
+  sitePageSchema,
   studySchema,
   subscriberSchema,
   type ContentStatus,
@@ -78,6 +83,7 @@ export type PublishableSectionKey =
   | "comparisons"
   | "glossary"
   | "posts"
+  | "pages"
   | "regulatory"
   | "people"
   | "corrections";
@@ -163,6 +169,34 @@ function revalidateAdminShell(section: AdminSectionKey, id?: string): void {
   }
 }
 
+/**
+ * Cleans blank optional fields inside an array of plain objects. Empty strings
+ * in `stringKeys` become `undefined`; blank or zero-or-less values in
+ * `numberKeys` become `undefined` too, so a cleared number box doesn't fail
+ * validation.
+ */
+function cleanNestedRecords(
+  value: unknown,
+  stringKeys: readonly string[],
+  numberKeys: readonly string[] = [],
+): unknown {
+  if (!Array.isArray(value)) return value;
+  return value.map((item) => {
+    if (typeof item !== "object" || item === null) return item;
+    const copy = stripEmptyOptionalStrings(
+      item as Record<string, unknown>,
+      stringKeys,
+    );
+    for (const key of numberKeys) {
+      const raw = copy[key];
+      if (raw === "" || raw === null || (typeof raw === "number" && !(raw > 0))) {
+        copy[key] = undefined;
+      }
+    }
+    return copy;
+  });
+}
+
 async function resolvePeptideSlugsByIds(
   ids: readonly (Types.ObjectId | string)[],
 ): Promise<string[]> {
@@ -241,6 +275,32 @@ export async function saveAdminDocumentAction(input: {
               : item,
           );
         }
+        // Blank optional fields on price ranges, cited tool data and per-vial entries
+        cleaned.priceRanges = cleanNestedRecords(cleaned.priceRanges, [
+          "notes",
+          "sourceUrl",
+          "sourceLabel",
+        ]);
+        cleaned.mixedShelfLife = cleanNestedRecords(cleaned.mixedShelfLife, [
+          "sourceUrl",
+          "pmid",
+          "doi",
+          "notes",
+        ]);
+        cleaned.perVialNotes = cleanNestedRecords(
+          cleaned.perVialNotes,
+          ["metaDescription", "syringeType"],
+          ["waterMl", "targetDoseMcg"],
+        );
+        if (
+          typeof cleaned.halfLifeData === "object" &&
+          cleaned.halfLifeData !== null
+        ) {
+          cleaned.halfLifeData = stripEmptyOptionalStrings(
+            cleaned.halfLifeData as Record<string, unknown>,
+            ["sourceUrl", "pmid", "doi", "notes"],
+          );
+        }
         const parsed = peptideSchema.safeParse(cleaned);
         if (!parsed.success) {
           return {
@@ -252,7 +312,7 @@ export async function saveAdminDocumentAction(input: {
 
         const value = parsed.data;
         if (value.status === "published") {
-          const checklist = runPrePublishChecklist(peptideToChecklistInput(value));
+          const checklist = runPeptidePublishChecklist(value);
           if (!checklist.canPublish) {
             return {
               ok: false,
@@ -464,6 +524,29 @@ export async function saveAdminDocumentAction(input: {
         }
 
         const value = parsed.data;
+        const pairDocs = await PeptideModel.find({
+          _id: { $in: [value.peptideA, value.peptideB] },
+        })
+          .select({ _id: 1, slug: 1 })
+          .lean();
+        const slugById = new Map(
+          pairDocs.map((p) => [p._id.toHexString(), p.slug]),
+        );
+        const slugA = slugById.get(value.peptideA);
+        const slugB = slugById.get(value.peptideB);
+        if (slugA && slugB) {
+          const expectedSlug = canonicalComparisonSlug(slugA, slugB);
+          if (value.slug !== expectedSlug) {
+            return {
+              ok: false,
+              error: "Comparison slug must follow canonical alphabetical order.",
+              fieldErrors: {
+                slug: `Use canonical alphabetical slug "${expectedSlug}" (reversed URLs redirect automatically).`,
+              },
+            };
+          }
+        }
+
         if (value.status === "published") {
           const checklist = runPrePublishChecklist(
             comparisonToChecklistInput(value),
@@ -671,6 +754,77 @@ export async function saveAdminDocumentAction(input: {
               : value.status === "published"
                 ? "Post saved and published."
                 : "Post draft saved.",
+        };
+      }
+
+      case "pages": {
+        const cleaned = stripEmptyOptionalStrings(
+          rawData,
+          ["eyebrow", "metaDescription"],
+          ["legalReviewStatus"],
+        );
+        const parsed = sitePageSchema.safeParse(cleaned);
+        if (!parsed.success) {
+          return {
+            ok: false,
+            error: "Fix the highlighted validation errors.",
+            fieldErrors: formatZodErrors(parsed.error),
+          };
+        }
+
+        const value = parsed.data;
+        if (value.status === "published") {
+          const checklist = runPrePublishChecklist(pageToChecklistInput(value));
+          if (!checklist.canPublish) {
+            return {
+              ok: false,
+              error: "Cannot publish until all pre-publish blockers pass.",
+              checklistErrors: checklist.blockers,
+            };
+          }
+        }
+
+        let createdRedirects: PlannedSlugRedirect[] = [];
+        let oldSlug: string | null = null;
+        let docId: string;
+
+        if (isUpdate && input.id) {
+          const prev = await SitePageModel.findById(input.id).lean();
+          if (!prev) return { ok: false, error: "Page not found." };
+          oldSlug = prev.slug;
+
+          await SitePageModel.updateOne({ _id: input.id }, { $set: value });
+          docId = input.id;
+
+          if (oldSlug !== value.slug) {
+            createdRedirects = await applySlugRedirects(
+              { section: "pages", slug: oldSlug },
+              { section: "pages", slug: value.slug },
+            );
+          }
+        } else {
+          const created = await SitePageModel.create(value);
+          docId = created._id.toHexString();
+        }
+
+        revalidateSitePage(value.slug, { immediate: true });
+        if (oldSlug && oldSlug !== value.slug) {
+          revalidateSitePage(oldSlug, { immediate: true });
+        }
+        revalidateAdminShell("pages", docId);
+
+        return {
+          ok: true,
+          id: docId,
+          slug: value.slug,
+          status: value.status,
+          createdRedirects,
+          message:
+            createdRedirects.length > 0
+              ? `Saved page and created 301 redirect from /${oldSlug}.`
+              : value.status === "published"
+                ? "Page saved and published."
+                : "Page draft saved.",
         };
       }
 
@@ -1047,7 +1201,12 @@ export async function saveAdminDocumentAction(input: {
         const cleaned = stripEmptyOptionalStrings(
           rawData,
           ["sourcePage"],
-          ["confirmToken", "confirmedAt", "unsubscribedAt"],
+          [
+            "confirmToken",
+            "confirmTokenExpiresAt",
+            "confirmedAt",
+            "unsubscribedAt",
+          ],
         );
         if (!cleaned.unsubscribeToken) {
           cleaned.unsubscribeToken = randomBytes(24).toString("hex");
@@ -1117,17 +1276,15 @@ export async function setPublishStatusAction(input: {
       const doc = await PeptideModel.findById(input.id).lean();
       if (!doc) return { ok: false, error: "Peptide not found." };
       if (input.nextStatus === "published") {
-        const checklist = runPrePublishChecklist(
-          peptideToChecklistInput({
-            ...doc,
-            regulatoryEntry: doc.regulatoryEntry?.toHexString() ?? null,
-            goals: doc.goals.map((g) => g.toHexString()),
-            relatedPeptides: doc.relatedPeptides.map((r) => r.toHexString()),
-            studies: doc.studies.map((s) => s.toHexString()),
-            author: doc.author?.toHexString() ?? null,
-            reviewer: doc.reviewer?.toHexString() ?? null,
-          }),
-        );
+        const checklist = runPeptidePublishChecklist({
+          ...doc,
+          regulatoryEntry: doc.regulatoryEntry?.toHexString() ?? null,
+          goals: doc.goals.map((g) => g.toHexString()),
+          relatedPeptides: doc.relatedPeptides.map((r) => r.toHexString()),
+          studies: doc.studies.map((s) => s.toHexString()),
+          author: doc.author?.toHexString() ?? null,
+          reviewer: doc.reviewer?.toHexString() ?? null,
+        });
         if (!checklist.canPublish) {
           return {
             ok: false,
@@ -1165,6 +1322,7 @@ export async function setPublishStatusAction(input: {
               peptide: c.peptide.toHexString(),
               mg: c.mg,
             })),
+            studies: (doc.studies ?? []).map((s) => s.toHexString()),
             author: doc.author?.toHexString() ?? null,
             reviewer: doc.reviewer?.toHexString() ?? null,
           }),
@@ -1358,6 +1516,37 @@ export async function setPublishStatusAction(input: {
           input.nextStatus === "published"
             ? "Post published."
             : "Post unpublished.",
+      };
+    }
+
+    case "pages": {
+      const doc = await SitePageModel.findById(input.id).lean();
+      if (!doc) return { ok: false, error: "Page not found." };
+      if (input.nextStatus === "published") {
+        const checklist = runPrePublishChecklist(pageToChecklistInput(doc));
+        if (!checklist.canPublish) {
+          return {
+            ok: false,
+            error: "Cannot publish until all pre-publish blockers pass.",
+            checklistErrors: checklist.blockers,
+          };
+        }
+      }
+      await SitePageModel.updateOne(
+        { _id: input.id },
+        { $set: { status: input.nextStatus } },
+      );
+      revalidateSitePage(doc.slug, { immediate: true });
+      revalidateAdminShell("pages", input.id);
+      return {
+        ok: true,
+        id: input.id,
+        slug: doc.slug,
+        status: input.nextStatus,
+        message:
+          input.nextStatus === "published"
+            ? "Page published."
+            : "Page unpublished.",
       };
     }
 
@@ -1713,6 +1902,12 @@ export async function deleteAdminDocumentAction(input: {
       const doc = await PostModel.findByIdAndDelete(input.id).lean();
       if (!doc) return { ok: false, error: "Post not found." };
       revalidatePost(doc.type, doc.slug, { immediate: true });
+      break;
+    }
+    case "pages": {
+      const doc = await SitePageModel.findByIdAndDelete(input.id).lean();
+      if (!doc) return { ok: false, error: "Page not found." };
+      revalidateSitePage(doc.slug, { immediate: true });
       break;
     }
     case "studies": {

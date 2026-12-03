@@ -1,0 +1,15 @@
+{
+  "title": "Safety and Efficacy of Approved and Unapproved Peptide Therapies for Musculoskeletal Injuries and Athletic Performance",
+  "slug": "sports-peptides-review-mendias-2026",
+  "shortName": "Mendias & Awan (Sports Med)",
+  "authors": "Mendias CL, Awan TM",
+  "journal": "Sports Med",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Narrative review",
+  "finding": "Reviewed approved and grey-market peptides marketed for injury recovery and athletic performance (including BPC-157, CJC-1295, thymosin beta-4, and TB-500), concluding that while animal models suggest tissue repair, human safety data are scarce and unregulated products carry potential for serious harm.",
+  "pmid": "41966639",
+  "doi": "10.1007/s40279-026-02437-0",
+  "peptides": ["cjc-1295-dac", "bpc-157", "tb-500"],
+  "sample": false
+}

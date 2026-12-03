@@ -1,0 +1,15 @@
+{
+  "title": "Triple-Hormone-Receptor Agonist Retatrutide for Obesity - A Phase 2 Trial",
+  "slug": "retatrutide-phase2-obesity-jastreboff-2023",
+  "shortName": "Phase 2 Obesity (Jastreboff et al.)",
+  "authors": "Jastreboff AM, Kaplan LM, Frias JP, et al.",
+  "journal": "N Engl J Med",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "338",
+  "finding": "Over 48 weeks in adults with obesity or overweight without diabetes, once-weekly retatrutide achieved mean weight changes of -8.7% (1 mg), -17.1% (4 mg), -22.8% (8 mg), and -24.2% (12 mg) versus -2.1% with placebo; gastrointestinal events were partially eased by a 2 mg starting dose, and dose-dependent heart-rate rises peaked at week 24.",
+  "pmid": "37366315",
+  "doi": "10.1056/NEJMoa2301972",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

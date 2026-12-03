@@ -1,0 +1,17 @@
+{
+  "title": "Co-administration of low doses of intranasal PT-141, a melanocortin receptor agonist, and sildenafil to men with erectile dysfunction results in an enhanced erectile response",
+  "slug": "pt141-sildenafil-ed-diamond-2005",
+  "shortName": "Diamond et al. (PT-141 + sildenafil)",
+  "authors": "Diamond LE, Earle DC, Garcia WD, et al.",
+  "journal": "Urology",
+  "year": 2005,
+  "type": "RCT",
+  "sampleSize": "19 men with ED",
+  "finding": "In a randomised crossover study of 19 men with erectile dysfunction, 7.5 mg intranasal PT-141 plus 25 mg oral sildenafil produced a significantly stronger RigiScan erectile response than 25 mg sildenafil alone without new adverse events.",
+  "pmid": "15833522",
+  "doi": "10.1016/j.urology.2004.10.060",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

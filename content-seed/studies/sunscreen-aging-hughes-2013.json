@@ -1,0 +1,15 @@
+{
+  "title": "Sunscreen and prevention of skin aging: a randomized trial",
+  "slug": "sunscreen-aging-hughes-2013",
+  "shortName": "Hughes et al. (2013)",
+  "authors": "Hughes MC, Williams GM, Baker P, et al.",
+  "journal": "Ann Intern Med",
+  "year": 2013,
+  "type": "RCT",
+  "sampleSize": "903 community adults under age 55",
+  "finding": "Over 4.5 years, participants assigned to daily broad-spectrum sunscreen showed no detectable increase in skin microtopography aging and had 24% less skin aging than the discretionary sunscreen group (relative odds 0.76, 95% CI 0.59-0.98), whereas beta-carotene had no overall effect.",
+  "pmid": "23732711",
+  "doi": "10.7326/0003-4819-158-11-201306040-00002",
+  "peptides": [],
+  "sample": false
+}

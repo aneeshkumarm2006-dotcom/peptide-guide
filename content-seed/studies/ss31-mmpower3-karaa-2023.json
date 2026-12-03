@@ -1,0 +1,17 @@
+{
+  "title": "Efficacy and Safety of Elamipretide in Individuals With Primary Mitochondrial Myopathy: The MMPOWER-3 Randomized Clinical Trial",
+  "slug": "ss31-mmpower3-karaa-2023",
+  "shortName": "MMPOWER-3 (Karaa et al., 2023)",
+  "authors": "Karaa A, Bertini E, Carelli V, et al.",
+  "journal": "Neurology",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "218 adults with PMM (109 active, 109 placebo)",
+  "finding": "In a landmark 24-week phase 3 RCT of 40 mg/day SC elamipretide in primary mitochondrial myopathy, elamipretide was well tolerated but missed both primary endpoints: 6MWT difference -3.2 m (P = 0.69) and PMMSA fatigue -0.07 (P = 0.37).",
+  "pmid": "37268435",
+  "doi": "10.1212/WNL.0000000000207402",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Effects of delta-sleep-inducing peptide on 24-hour sleep-wake behaviour in severe chronic insomnia",
+  "slug": "dsip-insomnia-24h-schneider-helmert-1987",
+  "shortName": "Schneider-Helmert (1987)",
+  "authors": "Schneider-Helmert D",
+  "journal": "Eur Neurol",
+  "year": 1987,
+  "type": "Observational",
+  "sampleSize": "14 middle-aged adults with severe chronic insomnia",
+  "finding": "In 14 middle-aged chronic insomniacs, seven successive nightly DSIP infusions (with placebo baseline and one placebo post-treatment night) improved night sleep to the level of normal controls and raised daytime alertness and performance; benefit carried into the first post-treatment night.",
+  "pmid": "3622582",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Effects of the COOH-terminal tripeptide alpha-MSH(11-13) on corneal epithelial wound healing: role of nitric oxide",
+  "slug": "kpv-corneal-healing-bonfiglio-2006",
+  "shortName": "Bonfiglio et al. (Exp Eye Res)",
+  "authors": "Bonfiglio V, Camillieri G, Avitabile T, et al.",
+  "journal": "Exp Eye Res",
+  "year": 2006,
+  "type": "Animal",
+  "sampleSize": "Rabbit corneal abrasion model",
+  "finding": "Topical eye drops of KPV (1, 5, or 10 mg/mL, two drops four times daily for 4 days) produced complete corneal re-epithelialisation in 8 of 8 abraded rabbit corneas by 60 hours versus 0 of 8 on vehicle (P<0.05), an effect blocked by the nitric-oxide synthase inhibitor L-NAME.",
+  "pmid": "16965771",
+  "doi": "10.1016/j.exer.2006.07.014",
+  "peptides": ["kpv"],
+  "sample": false
+}

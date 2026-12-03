@@ -20,6 +20,8 @@ export const CACHE_TAGS = {
   glossaryTerm: (slug: string) => `glossary:${slug}`,
   posts: "posts",
   post: (slug: string) => `post:${slug}`,
+  pages: "pages",
+  page: (slug: string) => `page:${slug}`,
   corrections: "corrections",
   redirects: "redirects",
   stats: "stats",

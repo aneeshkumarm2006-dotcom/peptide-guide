@@ -1,0 +1,50 @@
+{
+  "peptide": "ghk-cu",
+  "slug": "ghk-cu",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved as a prescription drug; regulatory treatment splits sharply by route. Injectable GHK-Cu is listed on the official compounding safety-risks page (previously Category 2, withdrawn) citing immunogenicity, aggregation, peptide-related impurities, and limited human safety data. Non-injectable GHK-Cu was restored to 503A Category 1 (under evaluation, with PCAC consultation planned before the end of February 2027) on 14 May 2026, and topical GHK-Cu is also marketed as a non-drug cosmetic ingredient.",
+  "approvedBrands": [],
+  "compounding503A": "Route-specific split: injectable GHK-Cu is excluded from Category 1 and listed on the compounding safety-risks page (withdrawn from Category 2). Non-injectable GHK-Cu (except for injectable routes of administration) was restored to 503A Category 1 (under evaluation) on 14 May 2026 after a nominator clarified withdrawal applied to injectable routes only, with PCAC consultation planned before the end of February 2027.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding via any route.",
+  "compoundingSummary": "Unapproved drug; injectable route restricted on safety-risks page; non-injectable route in 503A Category 1 (PCAC review planned before Feb 2027); also sold as a cosmetic ingredient",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times for systemic or injectable use (S0, Non-Approved Substances)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA safety-risks page (current as of 22 Apr 2026) lists 'GHK-Cu (for injectable routes of administration)' under nominated-but-withdrawn substances previously in Category 2, citing immunogenicity risk from aggregation and peptide-related impurities and limited human safety data. Separately, FDA's 14 May 2026 503A Nominated Bulk Drug Substances Categories update restored 'GHK-Cu (except for injectable routes of administration)' to Category 1 after a 5 May 2026 nominator clarification, noting FDA intends to consult PCAC before the end of February 2027. Topical cosmetic skincare products containing copper tripeptide-1 are marketed as cosmetics rather than approved drugs.",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified split route status: injectable GHK-Cu on safety-risks page; non-injectable GHK-Cu restored to 503A Category 1",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment",
+      "summary": "Confirmed injectable GHK-Cu remains excluded and listed on the safety-risks page while non-injectable GHK-Cu remains in 503A Category 1 pending PCAC review before end of February 2027."
+    },
+    {
+      "date": "2026-05-14",
+      "field": "compounding503A",
+      "from": "Removed from 503A Category 1 following 22 Apr 2026 nomination withdrawal",
+      "to": "Non-injectable GHK-Cu restored to 503A Category 1; injectable GHK-Cu remains excluded",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment",
+      "summary": "Following a 5 May 2026 nominator clarification retaining non-injectable routes only, 'GHK-Cu (except for injectable routes of administration)' returned to 503A Category 1 with PCAC consultation planned before end of February 2027."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Split Category 1 (non-injectable) and Category 2 (injectable)",
+      "to": "Injectable GHK-Cu listed under withdrawn Category 2 on compounding safety-risks page",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Compounding safety-risks page retains injectable GHK-Cu safety summary citing immunogenicity from aggregation and peptide-related impurities plus limited human data."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

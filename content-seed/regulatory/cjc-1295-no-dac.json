@@ -1,0 +1,42 @@
+{
+  "peptide": "cjc-1295-no-dac",
+  "slug": "cjc-1295-no-dac",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved substance; CJC-1295 is listed on the official compounding safety-risks page under substances previously placed in Category 2 whose nominations were withdrawn, citing immunogenicity, peptide-related impurities, limited clinical data, and serious adverse events including increased heart rate and systemic vasodilatory reaction.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the 503A bulks list, not a component of an approved drug, and not included in the October 2026 draft HHS 503A enforcement-discretion policy. Previously placed in Category 2 before nomination withdrawal; listed on the official safety-risks page.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding.",
+  "compoundingSummary": "Unapproved; listed under CJC-1295 on compounding safety-risks page (previously Category 2, withdrawn); not eligible for 503A or 503B compounding",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S2.2.4, Growth Hormone-Releasing Factors)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA safety-risks page (current as of 22 Apr 2026) lists CJC-1295 under bulk drug substances nominated but withdrawn (previously Category 2), citing potential immunogenicity for certain routes, peptide-related impurities and API characterization complexities, limited clinical data, and serious adverse events including increased heart rate and systemic vasodilatory reaction.",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified unapproved status, compounding safety-risks listing under CJC-1295, and WADA S2.2.4 prohibition",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Confirmed CJC-1295 remains listed on the compounding safety-risks page with no 503A/503B compounding pathway and is excluded from the October 2026 draft HHS policy."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Active Category 2 safety-risks listing",
+      "to": "Listed under bulk drug substances nominated but withdrawn alongside safety-risk summary",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Updated safety-risks page retains CJC-1295 summary noting immunogenicity, impurities, limited clinical data, increased heart rate, and systemic vasodilatory reactions."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

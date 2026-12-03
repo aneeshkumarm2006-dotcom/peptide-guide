@@ -1,0 +1,15 @@
+{
+  "title": "Effects of tesamorelin on non-alcoholic fatty liver disease in HIV: a randomised, double-blind, multicentre trial",
+  "slug": "tesamorelin-nafld-stanley-2019",
+  "shortName": "Stanley et al. (Lancet HIV)",
+  "authors": "Stanley TL, Fourman LT, Feldpausch MN, et al.",
+  "journal": "Lancet HIV",
+  "year": 2019,
+  "type": "RCT",
+  "sampleSize": "61",
+  "finding": "Over 12 months in people with HIV and fatty liver disease (>=5% hepatic fat fraction), daily tesamorelin 2 mg reduced liver fat by 4.1 percentage points absolute (-37% relative, P=0.016) versus placebo, with 35% reaching normal liver fat (<5%) versus 4% on placebo (P=0.0069).",
+  "pmid": "31611038",
+  "doi": "10.1016/S2352-3018(19)30338-8",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

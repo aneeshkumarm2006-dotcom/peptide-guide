@@ -1,0 +1,46 @@
+{
+  "peptide": "selank",
+  "slug": "selank",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved synthetic heptapeptide; Selank acetate (TP-7) is listed on the official compounding safety-risks page under substances previously placed in Category 2 whose nominations were withdrawn, citing immunogenicity risks from aggregation and peptide-related impurities and stating that regulators lack important safety information for human administration.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the statutory 503A bulks list, not a component of an approved drug, and not among the six peptides in the appendix to the October 2026 draft HHS 503A enforcement-discretion policy. Previously placed in Category 2 as Selank acetate (TP-7) before nomination withdrawal; listed on the official safety-risks page.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding.",
+  "compoundingSummary": "Unapproved; listed on compounding safety-risks page (withdrawn Category 2 as Selank acetate [TP-7]); not among the six peptides in the October 2026 draft HHS policy and ineligible for 503A or 503B compounding",
+  "rxRequired": false,
+  "wadaStatus": "Not explicitly named on the 2026 WADA Prohibited List; unapproved preparations, injectable products, and modified analogues carry S0 (Non-Approved Substances) anti-doping risk",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA safety-risks page (current as of 22 Apr 2026) lists Selank acetate (TP-7) under bulk drug substances nominated but withdrawn (previously Category 2), noting immunogenicity risk for certain routes due to aggregation and peptide-related impurities and lack of important human safety information. Not listed on the 14 May 2026 503A Category 1 list, not evaluated at the July 2026 PCAC meeting, and not among the six peptides in the appendix to the October 2026 draft HHS 503A policy (91 FR 68526).",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    },
+    {
+      "region": "Russian Federation",
+      "note": "A peer-reviewed clinical pharmacology review (Doyno & White 2021, J Clin Pharmacol, PMID 34396551) describes Selank as a poorly studied Russian drug with GABAergic effects that is sold to US consumers as a dietary supplement. FDA's safety-risks page lists Selank acetate (TP-7) as unapproved for compounding use; no other regulator's status was verified."
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified unapproved status, compounding safety-risks listing under Selank acetate (TP-7), exclusion from 503A Category 1 and the Oct 2026 draft HHS policy, and 2026 WADA status",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Confirmed Selank acetate (TP-7) remains on the compounding safety-risks page with no 503A or 503B compounding pathway and is not among the six peptides in the October 2026 draft HHS policy."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Active Category 2 safety-risks listing",
+      "to": "Listed under bulk drug substances nominated but withdrawn alongside safety-risk summary",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Updated compounding safety-risks page retains Selank acetate (TP-7) safety summary citing immunogenicity from aggregation and peptide-related impurities and missing human safety data."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

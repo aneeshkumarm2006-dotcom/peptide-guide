@@ -1,0 +1,15 @@
+{
+  "title": "LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss: From discovery to clinical proof of concept",
+  "slug": "retatrutide-discovery-coskun-2022",
+  "shortName": "Preclinical & Phase 1 (Coskun et al.)",
+  "authors": "Coskun T, Urva S, Roell WC, et al.",
+  "journal": "Cell Metab",
+  "year": 2022,
+  "type": "Animal",
+  "sampleSize": "Obese mice + phase 1 SAD",
+  "finding": "In vitro, LY3437943 showed balanced glucagon and GLP-1 receptor activity with stronger GIP receptor potency. In obese mice, glucagon-receptor-mediated increases in energy expenditure added to GIP/GLP-1 appetite suppression to drive weight loss, and a single human phase 1 dose produced weight reduction persisting up to day 43.",
+  "pmid": "35985340",
+  "doi": "10.1016/j.cmet.2022.07.013",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

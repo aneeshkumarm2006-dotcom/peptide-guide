@@ -1,0 +1,17 @@
+{
+  "title": "A phase 2/3 randomized clinical trial followed by an open-label extension to evaluate the effectiveness of elamipretide in Barth syndrome, a genetic disorder of mitochondrial cardiolipin metabolism",
+  "slug": "ss31-tazpower-barth-thompson-2021",
+  "shortName": "TAZPOWER (Thompson et al., 2021)",
+  "authors": "Reid Thompson W, Hornby B, Manuel R, et al.",
+  "journal": "Genet Med",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "12 males with Barth syndrome (10 OLE, 8 at 36 wk)",
+  "finding": "In the 12-week double-blind crossover phase, 40 mg/day SC elamipretide missed both primary endpoints (6MWT and BTHS-SA fatigue); during the 36-week open-label extension, 6MWT rose +95.9 m (P = 0.024) and BTHS-SA fatigue improved -2.1 points (P = 0.031) alongside knee extensor strength gains.",
+  "pmid": "33077895",
+  "doi": "10.1038/s41436-020-01006-8",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

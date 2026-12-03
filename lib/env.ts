@@ -1,3 +1,4 @@
+import "@/lib/zod-config";
 import { z } from "zod";
 
 const emptyToUndefined = (value: unknown): unknown =>

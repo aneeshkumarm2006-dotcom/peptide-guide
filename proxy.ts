@@ -5,8 +5,13 @@ import {
 } from "@/lib/admin/session";
 import { loadProxyRedirectMap } from "@/lib/redirects/proxy-cache";
 import { normalizeRoutePath } from "@/lib/schemas/common";
+import { buildContentSecurityPolicy, generateNonce } from "@/lib/security/csp";
 
-const DEV_ONLY_PREFIXES = ["/dev/preview", "/dev/data-test"] as const;
+const DEV_ONLY_PREFIXES = [
+  "/dev/preview",
+  "/dev/data-test",
+  "/dev/consent",
+] as const;
 
 function isDevOnlyPath(pathname: string): boolean {
   return DEV_ONLY_PREFIXES.some(
@@ -20,6 +25,27 @@ function isAdminApiPath(pathname: string): boolean {
 
 function isAdminPagePath(pathname: string): boolean {
   return pathname === "/admin" || pathname.startsWith("/admin/");
+}
+
+/**
+ * `/admin/*` renders per request, so it can use a real nonce. The CSP goes on
+ * the request (Next.js reads the nonce from it and stamps framework scripts)
+ * and on the response (the browser enforces it). Public pages are prerendered
+ * and get the allowlist CSP from `next.config.ts` instead.
+ */
+function nextWithNonceCsp(request: NextRequest): NextResponse {
+  const nonce = generateNonce();
+  const csp = buildContentSecurityPolicy({
+    mode: "nonce",
+    nonce,
+    isDev: process.env.NODE_ENV === "development",
+  });
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set("x-nonce", nonce);
+  requestHeaders.set("Content-Security-Policy", csp);
+  const response = NextResponse.next({ request: { headers: requestHeaders } });
+  response.headers.set("Content-Security-Policy", csp);
+  return response;
 }
 
 async function hasValidAdminSession(
@@ -41,7 +67,9 @@ async function hasValidAdminSession(
  *    `/admin/*` except `/admin/login` (redirects to `/admin/login`).
  * 2. Blocks dev-only preview/test routes with a true HTTP 404 in production
  *    unless ENABLE_DEV_PREVIEW=1.
- * 3. Serves cached redirects from the `redirects` collection with zero DB
+ * 3. Sends a per-request nonce CSP for `/admin/*` (public pages are static and
+ *    get their CSP from `next.config.ts`; see `lib/security/csp.ts`).
+ * 4. Serves cached redirects from the `redirects` collection with zero DB
  *    reads per request (backed by `'use cache'` tagged `redirects`).
  */
 export async function proxy(request: NextRequest) {
@@ -69,7 +97,7 @@ export async function proxy(request: NextRequest) {
   if (isAdminPagePath(pathname)) {
     const normalized = normalizeRoutePath(pathname);
     const isLoginRoute = normalized === "/admin/login";
-    const response = NextResponse.next();
+    const response = nextWithNonceCsp(request);
     response.headers.set("X-Robots-Tag", "noindex, nofollow");
     const authenticated = await hasValidAdminSession(request, response);
 

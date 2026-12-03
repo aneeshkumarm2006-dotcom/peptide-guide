@@ -1,0 +1,15 @@
+{
+  "title": "A novel, widespread impurity in mass-compounded tirzepatide/B12 products: potential patient safety implications",
+  "slug": "jordan-tirzepatide-b12-impurity-2026",
+  "shortName": "Jordan et al. (Expert Opin Drug Saf)",
+  "authors": "Jordan B, Arbogast L, Clemens M, et al.",
+  "journal": "Expert Opin Drug Saf",
+  "year": 2026,
+  "type": "In vitro",
+  "sampleSize": "Samples of compounded tirzepatide-B12 products from various sources (number not given in the abstract)",
+  "finding": "Laboratory testing of compounded tirzepatide and vitamin B12 combination products found a widespread, previously unidentified impurity formed by a chemical reaction between tirzepatide and certain B12 analogues. The clinical effects of the impurity are unknown. All authors work for the maker of approved tirzepatide.",
+  "pmid": "42010938",
+  "doi": "10.1080/14740338.2026.2663185",
+  "peptides": ["tirzepatide"],
+  "sample": false
+}

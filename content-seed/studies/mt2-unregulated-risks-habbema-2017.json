@@ -1,0 +1,17 @@
+{
+  "title": "Risks of unregulated use of alpha-melanocyte-stimulating hormone analogues: a review",
+  "slug": "mt2-unregulated-risks-habbema-2017",
+  "shortName": "Habbema et al. (Melanotan safety review)",
+  "authors": "Habbema L, Halk AB, Neumann M, et al.",
+  "journal": "Int J Dermatol",
+  "year": 2017,
+  "type": "Observational",
+  "sampleSize": "Dermatology clinical review",
+  "finding": "Reviewed unregulated melanotan I and II use versus approved afamelanotide, documenting eruptive dysplastic nevi, darkening of existing moles, and four published cases of melanoma arising from pre-existing moles during or soon after melanotan exposure.",
+  "pmid": "28266027",
+  "doi": "10.1111/ijd.13585",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

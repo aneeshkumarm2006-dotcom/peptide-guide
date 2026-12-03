@@ -1,0 +1,15 @@
+{
+  "title": "Preclinical safety evaluation of body protective compound-157, a potential drug for treating various wounds",
+  "slug": "bpc157-preclinical-safety-xu-2020",
+  "shortName": "Xu et al. (Regul Toxicol Pharmacol)",
+  "authors": "Xu C, Sun L, Ren F, et al.",
+  "journal": "Regul Toxicol Pharmacol",
+  "year": 2020,
+  "type": "Animal",
+  "sampleSize": "Mice, rats, rabbits & dogs",
+  "finding": "Single- and repeat-dose intramuscular preclinical toxicology studies across mice, rats, rabbits, and dogs reported mild local irritation, a reversible drop in serum creatinine in dogs at 2 mg/kg, and no detected genotoxicity or embryo-fetal toxicity; oral, subcutaneous, and nasal toxicology were not tested.",
+  "pmid": "32334036",
+  "doi": "10.1016/j.yrtph.2020.104665",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

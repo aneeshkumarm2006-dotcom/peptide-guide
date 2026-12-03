@@ -1,0 +1,17 @@
+{
+  "title": "The NADPARK study: A randomized phase I trial of nicotinamide riboside supplementation in Parkinson's disease",
+  "slug": "nad-nadpark-brakedal-2022",
+  "shortName": "NADPARK (Brakedal et al., 2022)",
+  "authors": "Brakedal B, Dölle C, Riemer F, et al.",
+  "journal": "Cell Metab",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "30 newly diagnosed Parkinson disease patients",
+  "finding": "Thirty days of oral nicotinamide riboside 1,000 mg/day was well tolerated, variably raised cerebral NAD+ on 31P magnetic resonance spectroscopy and CSF metabolites, lowered serum and CSF inflammatory cytokines, and altered brain FDG-PET metabolism.",
+  "pmid": "35235774",
+  "doi": "10.1016/j.cmet.2022.02.001",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

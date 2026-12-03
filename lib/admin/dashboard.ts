@@ -11,6 +11,7 @@ import {
   PostModel,
   RedirectModel,
   RegulatoryEntryModel,
+  SitePageModel,
   StudyModel,
   SubscriberModel,
 } from "@/lib/models/index";
@@ -99,6 +100,8 @@ export async function getAdminDashboardData(
     glossaryDraft,
     postPublished,
     postDraft,
+    pagePublished,
+    pageDraft,
     correctionPublished,
     correctionDraft,
     redirectTotal,
@@ -116,6 +119,7 @@ export async function getAdminDashboardData(
     draftPeople,
     draftGlossary,
     draftPosts,
+    draftPages,
     draftCorrections,
     // Reviewable pages (published pages checked against 6-month cycle)
     reviewPeptides,
@@ -144,6 +148,8 @@ export async function getAdminDashboardData(
     GlossaryTermModel.countDocuments({ status: "draft" }),
     PostModel.countDocuments({ status: "published" }),
     PostModel.countDocuments({ status: "draft" }),
+    SitePageModel.countDocuments({ status: "published" }),
+    SitePageModel.countDocuments({ status: "draft" }),
     CorrectionModel.countDocuments({ status: "published" }),
     CorrectionModel.countDocuments({ status: "draft" }),
     RedirectModel.countDocuments(),
@@ -192,6 +198,11 @@ export async function getAdminDashboardData(
       .sort({ updatedAt: -1 })
       .limit(20)
       .select({ _id: 1, title: 1, slug: 1, type: 1, updatedAt: 1 })
+      .lean(),
+    SitePageModel.find({ status: "draft" })
+      .sort({ updatedAt: -1 })
+      .limit(20)
+      .select({ _id: 1, title: 1, slug: 1, updatedAt: 1 })
       .lean(),
     CorrectionModel.find({ status: "draft" })
       .sort({ updatedAt: -1 })
@@ -300,6 +311,13 @@ export async function getAdminDashboardData(
       detail: `${postPublished} published · ${postDraft} draft`,
     },
     {
+      key: "pages",
+      label: "Trust & Utility Pages",
+      href: "/admin/pages",
+      total: pagePublished + pageDraft,
+      detail: `${pagePublished} published · ${pageDraft} draft`,
+    },
+    {
       key: "corrections",
       label: "Corrections",
       href: "/admin/corrections",
@@ -402,6 +420,15 @@ export async function getAdminDashboardData(
       updatedAt: doc.updatedAt.toISOString(),
       href: `/admin/posts/${doc._id.toHexString()}`,
     })),
+    ...draftPages.map((doc) => ({
+      id: doc._id.toHexString(),
+      collection: "pages" as const,
+      collectionLabel: "Page",
+      title: doc.title,
+      slug: doc.slug,
+      updatedAt: doc.updatedAt.toISOString(),
+      href: `/admin/pages/${doc._id.toHexString()}`,
+    })),
     ...draftCorrections.map((doc) => ({
       id: doc._id.toHexString(),
       collection: "corrections" as const,
@@ -501,6 +528,7 @@ export async function getAdminDashboardData(
     personDraft +
     glossaryDraft +
     postDraft +
+    pageDraft +
     correctionDraft;
 
   const totalDocuments = collectionCounts.reduce(
@@ -551,6 +579,8 @@ export async function getSectionDocumentCount(
       return GlossaryTermModel.countDocuments();
     case "posts":
       return PostModel.countDocuments();
+    case "pages":
+      return SitePageModel.countDocuments();
     case "corrections":
       return CorrectionModel.countDocuments();
     case "redirects":

@@ -1,0 +1,17 @@
+{
+  "title": "Effect of delta-sleep inducing peptide-containing preparation Deltaran on biomarkers of aging, life span and spontaneous tumor incidence in female SHR mice",
+  "slug": "dsip-deltaran-mice-popovich-2003",
+  "shortName": "Popovich et al. (2003)",
+  "authors": "Popovich IG, Voitenkov BO, Anisimov VN, et al.",
+  "journal": "Mech Ageing Dev",
+  "year": 2003,
+  "type": "Animal",
+  "sampleSize": "108 female SHR mice (54 Deltaran, 54 saline)",
+  "finding": "Female SHR mice given monthly 5-day subcutaneous courses of the DSIP preparation Deltaran (2.5 mcg/mouse, about 100 mcg/kg) from age 3 months showed no change in mean lifespan, but maximum lifespan rose 24.1%, bone-marrow chromosome aberrations fell 22.6% and total spontaneous tumour incidence fell 2.6-fold versus saline.",
+  "pmid": "12782416",
+  "doi": "10.1016/s0047-6374(03)00082-4",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

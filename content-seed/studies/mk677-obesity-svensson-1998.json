@@ -1,0 +1,15 @@
+{
+  "title": "Two-month treatment of obese subjects with the oral growth hormone (GH) secretagogue MK-677 increases GH secretion, fat-free mass, and energy expenditure",
+  "slug": "mk677-obesity-svensson-1998",
+  "shortName": "Svensson et al. (JCEM)",
+  "authors": "Svensson J, Lönn L, Jansson JO, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1998,
+  "type": "RCT",
+  "sampleSize": "24",
+  "finding": "In 24 obese men treated for 8 weeks with oral MK-677 25 mg daily or placebo, IGF-1 rose ~40% and fat-free mass increased significantly while total and visceral fat did not change; basal metabolic rate rose transiently at 2 weeks only, and oral glucose tolerance worsened at both 2 and 8 weeks.",
+  "pmid": "9467542",
+  "doi": "10.1210/jcem.83.2.4539",
+  "peptides": ["mk-677"],
+  "sample": false
+}

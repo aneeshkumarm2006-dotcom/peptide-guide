@@ -1,0 +1,17 @@
+{
+  "title": "A Systematic Review of the Mechanisms and Therapeutic Applications of GHK-Cu (Glycyl-L-Histidyl-L-Lysine-Copper Complex) in Topical Microneedle Delivery: A Case for Expanded Clinical Trials",
+  "slug": "ghkcu-microneedle-review-najafi-2026",
+  "shortName": "Najafi et al. (2026 Microneedle review)",
+  "authors": "Najafi N, Maatouk H, Vardanyan KG, et al.",
+  "journal": "Arch Intern Med Res",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "64 studies (from 1,247 records)",
+  "finding": "PRISMA synthesis of 64 studies (2005-2026) found thin, fragmented human cosmetic data and zero registered, adequately powered peer-reviewed human RCTs evaluating microneedle-assisted GHK-Cu delivery despite strong ex-vivo uptake gains.",
+  "pmid": "42787770",
+  "doi": "10.26502/aimr.0255",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

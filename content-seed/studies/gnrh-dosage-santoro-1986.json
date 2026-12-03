@@ -1,0 +1,17 @@
+{
+  "title": "Intravenous administration of pulsatile gonadotropin-releasing hormone in hypothalamic amenorrhea: effects of dosage",
+  "slug": "gnrh-dosage-santoro-1986",
+  "shortName": "Santoro et al. (1986, JCEM)",
+  "authors": "Santoro N, Wierman ME, Filicori M, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1986,
+  "type": "Observational",
+  "sampleSize": "18 women (30 cycles vs 62 normal cycles)",
+  "finding": "Pulsatile IV GnRH at 25 ng/kg every 60-90 min induced ovulation in 80% of hypothalamic amenorrhoea cycles (2 of 5 pregnant) with lower peak oestradiol than normal cycles, whereas 100 ng/kg doses were tested to define dose-response.",
+  "pmid": "3079597",
+  "doi": "10.1210/jcem-62-1-109",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

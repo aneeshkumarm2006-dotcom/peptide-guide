@@ -1,5 +1,9 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { calculateReconstitution } from "@/lib/calc";
+import { formatCalcNumber } from "@/components/tools/calc-format";
+import { LEGAL_STATUSES } from "@/lib/schemas/index";
+import { readPublishedDbSnapshot } from "./helpers/db-counts";
 
 const TOOL_ROUTES = [
   { path: "/tools", titlePattern: /Peptide Calculators and Tools/i },
@@ -106,13 +110,24 @@ test.describe("Stage 5 calculators and tools", () => {
     ).toHaveAttribute("aria-pressed", "true");
     await freshPage.close();
 
-    // DB preset button works (Sermorelin 9 mg / 3 mL / 300 mcg => 10 units, 30 doses)
+    // DB preset button works (computed from Sermorelin's live DB preset)
+    const db = await readPublishedDbSnapshot();
+    const sermorelinPreset = db.peptidesBySlug["sermorelin"]?.reconstitutionPreset;
+    expect(sermorelinPreset).toBeTruthy();
+    const expectedRecon = calculateReconstitution({
+      vial: { value: sermorelinPreset!.vialMg, unit: "mg" },
+      waterMl: sermorelinPreset!.waterMl,
+      dose: { value: sermorelinPreset!.targetDoseMcg, unit: "mcg" },
+      syringe: sermorelinPreset!.syringeType,
+    });
     await page
       .getByRole("group", { name: "Peptide vial presets" })
       .getByRole("button", { name: /Sermorelin/i })
       .click();
-    await expect(unitsOut).toHaveText("10");
-    await expect(page.getByTestId("recon-doses-output")).toContainText("30");
+    await expect(unitsOut).toHaveText(formatCalcNumber(expectedRecon.unitsToDraw));
+    await expect(page.getByTestId("recon-doses-output")).toContainText(
+      formatCalcNumber(expectedRecon.dosesPerVial, 0),
+    );
 
     // Blend mode works (2 peptides in one vial)
     await page
@@ -159,13 +174,15 @@ test.describe("Stage 5 calculators and tools", () => {
   test("legal-status tracker renders computed counts, filters by D7 status, and lists change log newest first", async ({
     page,
   }) => {
+    const db = await readPublishedDbSnapshot();
     await page.goto("/tools/legal-status");
 
-    // Summary count cards show exact computed counts from seeded DB (6 regulatory entries)
-    await expect(page.locator('[data-status-count="approved"]')).toContainText("1");
-    await expect(page.locator('[data-status-count="compoundable"]')).toContainText("1");
-    await expect(page.locator('[data-status-count="research-only"]')).toContainText("2");
-    await expect(page.locator('[data-status-count="restricted"]')).toContainText("2");
+    // Summary count cards show exact computed counts from published DB entries
+    for (const status of LEGAL_STATUSES) {
+      await expect(
+        page.locator(`[data-status-count="${status}"]`),
+      ).toContainText(String(db.trackerRegulatoryCounts[status]));
+    }
 
     const filterGroup = page.getByRole("group", {
       name: "Filter by legal status",

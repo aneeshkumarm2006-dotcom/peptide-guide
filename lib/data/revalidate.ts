@@ -47,6 +47,13 @@ export function revalidatePeptide(
   revalidatePath("/");
   revalidatePath("/peptides");
   revalidatePath(`/peptides/${slug}`);
+  // Pages built from the same peptide record: cost explainer, tools, per-vial pages.
+  revalidatePath(`/peptides/${slug}/cost`);
+  revalidatePath("/tools");
+  revalidatePath("/tools/reconstitution-calculator");
+  revalidatePath("/tools/half-life-calculator");
+  revalidatePath("/tools/shelf-life-calculator");
+  revalidatePath("/tools/reconstitution-calculator/[vial]", "page");
 }
 
 export function revalidateBlend(
@@ -55,6 +62,7 @@ export function revalidateBlend(
 ): void {
   invalidateTags([CACHE_TAGS.blends, CACHE_TAGS.blend(slug)], options);
   revalidatePath(`/peptides/blends/${slug}`);
+  revalidatePath("/tools/reconstitution-calculator");
 }
 
 export function revalidateGoal(
@@ -75,12 +83,19 @@ export function revalidateComparison(
   options?: RevalidateOptions,
 ): void {
   invalidateTags(
-    [CACHE_TAGS.comparisons, CACHE_TAGS.comparison(slug), CACHE_TAGS.stats],
+    [
+      CACHE_TAGS.comparisons,
+      CACHE_TAGS.comparison(slug),
+      CACHE_TAGS.redirects,
+      CACHE_TAGS.stats,
+    ],
     options,
   );
   revalidatePath("/");
   revalidatePath("/compare");
   revalidatePath(`/compare/${slug}`);
+  revalidatePath("/api/internal/redirects");
+  clearProxyRedirectCache();
 }
 
 export function revalidateStudy(
@@ -179,6 +194,14 @@ export function revalidatePost(
   const base = type === "news" ? "/news" : "/guides";
   revalidatePath(base);
   revalidatePath(`${base}/${slug}`);
+}
+
+export function revalidateSitePage(
+  slug: string,
+  options?: RevalidateOptions,
+): void {
+  invalidateTags([CACHE_TAGS.pages, CACHE_TAGS.page(slug)], options);
+  revalidatePath(`/${slug}`);
 }
 
 export function revalidateCorrections(options?: RevalidateOptions): void {

@@ -175,6 +175,7 @@ export function UnitConverter() {
 
   return (
     <section
+      data-calculator-root="true"
       aria-label="Unit converter instrument"
       className="print-card card-surface overflow-hidden p-4 sm:p-6"
     >

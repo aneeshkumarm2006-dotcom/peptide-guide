@@ -1,0 +1,17 @@
+{
+  "title": "Effect of long-term intranasal oxytocin on sexual dysfunction in premenopausal and postmenopausal women: a randomized trial",
+  "slug": "oxytocin-female-sexual-muin-2015",
+  "shortName": "Muin et al. (2015)",
+  "authors": "Muin DA, Wolzt M, Marculescu R, et al.",
+  "journal": "Fertil Steril",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "30 women with sexual dysfunction (22-week crossover)",
+  "finding": "On-demand intranasal oxytocin (32 IU before intercourse for 8 weeks) showed no superiority over placebo on FSFI (+26% vs +31%), FSDS distress (-36% vs -45%), or sexual quality of life.",
+  "pmid": "26151620",
+  "doi": "10.1016/j.fertnstert.2015.06.010",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

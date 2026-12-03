@@ -1,0 +1,17 @@
+{
+  "title": "Hypogonadotropic disorders in men and women: diagnosis and therapy with pulsatile gonadotropin-releasing hormone",
+  "slug": "gnrh-review-santoro-1986",
+  "shortName": "Santoro et al. (1986, Endocr Rev)",
+  "authors": "Santoro N, Filicori M, Crowley WF Jr",
+  "journal": "Endocr Rev",
+  "year": 1986,
+  "type": "Observational",
+  "sampleSize": "Clinical review of men and women with HH",
+  "finding": "Physiological pulsatile exogenous GnRH mimicking endogenous episodic hypothalamic secretion normalises pituitary-gonadal reproductive function across men and women with hypogonadotropic hypogonadism.",
+  "pmid": "3082615",
+  "doi": "10.1210/edrv-7-1-11",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

@@ -21,6 +21,9 @@ export interface StudyDocument {
   pmid: string | null;
   doi: string | null;
   url?: string;
+  summary?: string;
+  summaryHeadline?: string;
+  summaryMetaDescription?: string;
   peptides: Types.ObjectId[];
   sample: boolean;
   createdAt: Date;
@@ -65,6 +68,9 @@ const studyMongooseSchema = new Schema<StudyDocument>(
       },
     },
     url: { type: String, trim: true },
+    summary: { type: String, trim: true },
+    summaryHeadline: { type: String, trim: true },
+    summaryMetaDescription: { type: String, trim: true },
     peptides: [{ type: Schema.Types.ObjectId, ref: "Peptide" }],
     sample: { type: Boolean, default: false },
   },

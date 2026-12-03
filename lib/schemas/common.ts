@@ -1,21 +1,19 @@
+import "@/lib/zod-config";
 import { z } from "zod";
 
 /** Canonical publication status shared by content collections. */
 export const CONTENT_STATUSES = ["draft", "published"] as const;
 export type ContentStatus = (typeof CONTENT_STATUSES)[number];
 
-/** D6 canonical 4-tier evidence grades. */
-export const EVIDENCE_GRADES = ["A", "B", "C", "D"] as const;
-export type EvidenceGrade = (typeof EVIDENCE_GRADES)[number];
+import {
+  EVIDENCE_GRADES,
+  LEGAL_STATUSES,
+  type EvidenceGrade,
+  type LegalStatus,
+} from "@/lib/schemas/constants";
 
-/** D7 canonical legal-status categories (never name regulators in badge labels). */
-export const LEGAL_STATUSES = [
-  "approved",
-  "compoundable",
-  "research-only",
-  "restricted",
-] as const;
-export type LegalStatus = (typeof LEGAL_STATUSES)[number];
+export { EVIDENCE_GRADES, LEGAL_STATUSES };
+export type { EvidenceGrade, LegalStatus };
 
 /** PRD §7/§9 ordering: approved medicines before compoundable/research/restricted. */
 export const LEGAL_STATUS_PRIORITY: Readonly<Record<LegalStatus, number>> = {

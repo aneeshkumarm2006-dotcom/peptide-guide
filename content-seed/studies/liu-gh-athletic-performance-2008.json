@@ -1,0 +1,15 @@
+{
+  "title": "Systematic review: the effects of growth hormone on athletic performance",
+  "slug": "liu-gh-athletic-performance-2008",
+  "shortName": "Liu et al. (Ann Intern Med)",
+  "authors": "Liu H, Bravata DM, Olkin I, et al.",
+  "journal": "Ann Intern Med",
+  "year": 2008,
+  "type": "RCT",
+  "sampleSize": "27 study samples (303 participants given growth hormone)",
+  "finding": "Systematic review of randomised trials in healthy people aged 13 to 45 found that growth hormone increased lean body mass by 2.1 kg, but strength and exercise capacity did not seem to improve, exercise lactate was higher in 2 of 3 studies that measured it, and soft-tissue oedema and fatigue were more frequent. The authors concluded that claims that growth hormone enhances physical performance are not supported by the scientific literature.",
+  "pmid": "18347346",
+  "doi": "10.7326/0003-4819-148-10-200805200-00215",
+  "peptides": [],
+  "sample": false
+}

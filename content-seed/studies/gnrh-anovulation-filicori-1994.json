@@ -1,0 +1,17 @@
+{
+  "title": "Treatment of anovulation with pulsatile gonadotropin-releasing hormone: prognostic factors and clinical results in 600 cycles",
+  "slug": "gnrh-anovulation-filicori-1994",
+  "shortName": "Filicori et al. (1994)",
+  "authors": "Filicori M, Flamigni C, Dellai P, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1994,
+  "type": "Observational",
+  "sampleSize": "292 anovulatory women (600 cycles)",
+  "finding": "Pulsatile IV GnRH (mostly 2.5-5.0 mcg every 60-90 min) achieved a 75% overall ovulatory rate, 105 pregnancies (18% per cycle; 23% per ovulatory cycle), and only 3.8% multiple pregnancies, performing best in primary hypogonadotropic amenorrhoea.",
+  "pmid": "7962297",
+  "doi": "10.1210/jcem.79.4.7962297",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Natural history comparison study to assess the efficacy of elamipretide in patients with Barth syndrome",
+  "slug": "ss31-barth-nhc-hornby-2022",
+  "shortName": "Hornby et al. (2022, Barth NHC)",
+  "authors": "Hornby B, Thompson WR, Almuqbil M, et al.",
+  "journal": "Orphanet J Rare Dis",
+  "year": 2022,
+  "type": "Observational",
+  "sampleSize": "8 TAZPOWER OLE vs 19 untreated Barth natural-history controls",
+  "finding": "Propensity-matched natural-history comparison favoured continuous 40 mg/day SC elamipretide on 6MWT (+79.7 m at week 64, P = 0.0004; +91.0 m at week 76, P = 0.0005), handheld dynamometry muscle strength (+40.8 to +56.7 N), and LV stroke volume.",
+  "pmid": "36056411",
+  "doi": "10.1186/s13023-022-02469-5",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

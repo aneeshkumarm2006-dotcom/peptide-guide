@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone (GH)-releasing hormone-(1-29) twice daily reverses the decreased GH and insulin-like growth factor-I levels in old men",
+  "slug": "sermorelin-aging-corpas-1992",
+  "shortName": "Corpas et al. (JCEM)",
+  "authors": "Corpas E, Harman SM, Piñeyro MA, Roberson R, Blackman MR",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1992,
+  "type": "RCT",
+  "sampleSize": "19",
+  "finding": "In 10 healthy older men (mean age 68) compared with 9 young men, subcutaneous GHRH(1-29) 1 mg twice daily for 14 days restored mean 24-hour GH, peak amplitude, and serum IGF-1 to young-adult levels without altering fasting glucose, whereas 0.5 mg twice daily did not significantly raise IGF-1.",
+  "pmid": "1379256",
+  "doi": "10.1210/jcem.75.2.1379256",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

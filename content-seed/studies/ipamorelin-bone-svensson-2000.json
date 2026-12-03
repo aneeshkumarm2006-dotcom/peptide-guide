@@ -1,0 +1,15 @@
+{
+  "title": "The GH secretagogues ipamorelin and GH-releasing peptide-6 increase bone mineral content in adult female rats",
+  "slug": "ipamorelin-bone-svensson-2000",
+  "shortName": "Svensson et al. (J Endocrinol)",
+  "authors": "Svensson J, Lall S, Dickson SL, et al.",
+  "journal": "J Endocrinol",
+  "year": 2000,
+  "type": "Animal",
+  "sampleSize": "22+ adult female rats",
+  "finding": "Twelve weeks of continuous subcutaneous ipamorelin (0.5 mg/kg/day; n=7) increased body weight and tibial and vertebral bone mineral content by enlarging cross-sectional bone dimensions without increasing volumetric bone mineral density.",
+  "pmid": "10828840",
+  "doi": "10.1677/joe.0.1650569",
+  "peptides": ["ipamorelin"],
+  "sample": false
+}

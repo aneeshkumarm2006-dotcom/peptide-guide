@@ -1,0 +1,17 @@
+{
+  "title": "LY3298176, a novel dual GIP and GLP-1 receptor agonist for the treatment of type 2 diabetes mellitus: From discovery to clinical proof of concept.",
+  "slug": "coskun-tirzepatide-discovery-2018",
+  "shortName": "Coskun 2018 (tirzepatide discovery)",
+  "authors": "Coskun T, Sloop KW, Loghin C, et al.",
+  "journal": "Mol Metab",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "142 people (phase 1) plus mouse studies",
+  "finding": "The dual GIP and GLP-1 receptor agonist LY3298176 (tirzepatide) lowered body weight and food intake in mice more than a GLP-1 receptor agonist did. In a phase 1 randomised, placebo-controlled study, 10 mg and 15 mg doses lowered fasting glucose in people with type 2 diabetes, and its pharmacokinetics supported once-weekly dosing.",
+  "pmid": "30473097",
+  "doi": "10.1016/j.molmet.2018.09.009",
+  "peptides": [
+    "tirzepatide"
+  ],
+  "sample": false
+}

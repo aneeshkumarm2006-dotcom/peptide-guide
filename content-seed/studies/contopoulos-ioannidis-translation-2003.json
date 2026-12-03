@@ -1,0 +1,15 @@
+{
+  "title": "Translation of highly promising basic science research into clinical applications",
+  "slug": "contopoulos-ioannidis-translation-2003",
+  "shortName": "Contopoulos-Ioannidis et al. (Am J Med)",
+  "authors": "Contopoulos-Ioannidis DG, Ntzani E, Ioannidis JP",
+  "journal": "Am J Med",
+  "year": 2003,
+  "type": "Observational",
+  "sampleSize": "101 articles",
+  "finding": "Of 101 highly promising basic-science articles published over five years, 27 had led to at least one published randomised trial and five had reached licensed clinical use by the end of follow-up. Promising technologies that were not tested in humans within 10 to 12 years were unlikely to be tested later, and the authors conclude that adoption in clinical practice is rare.",
+  "pmid": "12731504",
+  "doi": "10.1016/s0002-9343(03)00013-5",
+  "peptides": [],
+  "sample": false
+}

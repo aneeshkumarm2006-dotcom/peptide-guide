@@ -1,0 +1,18 @@
+{
+  "title": "Functional Connectomic Approach to Studying Selank and Semax Effects",
+  "slug": "semax-selank-fmri-panikratova-2020",
+  "shortName": "Panikratova et al. (2020)",
+  "authors": "Panikratova YR, Lebedeva IS, Sokolov OY, et al.",
+  "journal": "Dokl Biol Sci",
+  "year": 2020,
+  "type": "RCT",
+  "sampleSize": "52 healthy adults (Semax, Selank, or placebo)",
+  "finding": "Resting-state fMRI before and 5 and 20 minutes after a single dose of Semax, Selank or placebo in 52 healthy participants showed group and condition differences in functional connectivity between the right amygdala and right temporal regions (fusiform, inferior and middle temporal, parahippocampal gyri), with both shared and distinct effects of the two peptides.",
+  "pmid": "32342318",
+  "doi": "10.1134/S001249662001007X",
+  "peptides": [
+    "semax",
+    "selank"
+  ],
+  "sample": false
+}

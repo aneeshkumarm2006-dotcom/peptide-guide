@@ -20,7 +20,7 @@ import {
   hasActivePeptideFilters,
   type PeptideFilterState,
 } from "@/lib/peptides/filters";
-import { EVIDENCE_GRADES, LEGAL_STATUSES } from "@/lib/schemas/index";
+import { EVIDENCE_GRADES, LEGAL_STATUSES } from "@/lib/schemas/constants";
 
 export interface PeptideIndexClientProps {
   peptides: readonly PeptideSummaryDTO[];

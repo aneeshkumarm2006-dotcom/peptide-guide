@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 348" width="720" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">Side-by-side comparison of U-100, U-50, and U-30 insulin syringe scales at 10 units</title>
+  <desc id="desc">Diagram comparing U-100 (1.0 mL, 2-unit minor ticks), U-50 (0.5 mL, 1-unit minor ticks), and U-30 (0.3 mL, 1-unit minor ticks) insulin syringes all drawn to 10 units (0.10 mL), showing the leading edge of the rubber stopper aligned with the 10-unit graduation line.</desc>
+  <rect width="720" height="348" rx="16" fill="#F3F7F8" stroke="#D9E3E7" stroke-width="1.5"/>
+  <text x="28" y="30" font-family="monospace" font-size="11.5" font-weight="600" fill="#0E5A7A" letter-spacing="1.1">SAME VOLUME (10 UNITS = 0.10 mL) ACROSS THREE SYRINGE BARRELS</text>
+  <text x="692" y="30" text-anchor="end" font-family="monospace" font-size="11" fill="#5E6D78">100 units = 1.0 mL on all three</text>
+  <!-- U-100 row -->
+  <rect x="24" y="50" width="672" height="82" rx="12" fill="#FFFFFF" stroke="#D9E3E7" stroke-width="1.25"/>
+  <text x="40" y="76" font-family="monospace" font-size="15" font-weight="700" fill="#0C1A24">U-100</text>
+  <text x="40" y="94" font-family="sans-serif" font-size="11.5" fill="#384853">1.0 mL · 100 units max</text>
+  <text x="40" y="111" font-family="monospace" font-size="10.5" fill="#0E5A7A">Minor tick = 2 units</text>
+  <line x1="182" y1="89" x2="204" y2="89" stroke="#52626E" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="204" y="81" width="8" height="16" rx="1.5" fill="#0E5A7A"/>
+  <path d="M212 79 L216 74 L216 104 L212 99 Z" fill="#EAF2F6" stroke="#384853" stroke-width="1.1"/>
+  <rect x="282" y="84.5" width="392" height="9" fill="#F3F7F8" stroke="#687A86" stroke-width="1"/>
+  <rect x="674" y="75" width="7" height="28" rx="3" fill="#FFFFFF" stroke="#384853" stroke-width="1.2"/>
+  <rect x="216" y="72" width="432" height="34" rx="3" fill="#F8FBFD" stroke="#384853" stroke-width="1.25"/>
+  <rect x="218" y="74" width="48" height="30" fill="#1FA59C" fill-opacity="0.30"/>
+  <line x1="266" y1="74" x2="266" y2="104" stroke="#0E5A7A" stroke-width="1.8"/>
+  <rect x="266" y="74" width="5" height="30" rx="1" fill="#0C1A24"/>
+  <rect x="271" y="77" width="6" height="24" fill="#384853"/>
+  <rect x="277" y="74" width="5" height="30" rx="1" fill="#0C1A24"/>
+  <rect x="648" y="62" width="7" height="54" rx="3" fill="#FFFFFF" stroke="#384853" stroke-width="1.2"/>
+  <line x1="226" y1="72" x2="226" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="226" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">0</text>
+  <line x1="234" y1="72" x2="234" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="242" y1="72" x2="242" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="250" y1="72" x2="250" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="258" y1="72" x2="258" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="266" y1="72" x2="266" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="266" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#0E5A7A">10</text>
+  <line x1="274" y1="72" x2="274" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="282" y1="72" x2="282" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="290" y1="72" x2="290" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="298" y1="72" x2="298" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="306" y1="72" x2="306" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="306" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">20</text>
+  <line x1="314" y1="72" x2="314" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="322" y1="72" x2="322" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="330" y1="72" x2="330" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="338" y1="72" x2="338" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="346" y1="72" x2="346" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="346" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">30</text>
+  <line x1="354" y1="72" x2="354" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="362" y1="72" x2="362" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="370" y1="72" x2="370" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="378" y1="72" x2="378" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="386" y1="72" x2="386" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="386" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">40</text>
+  <line x1="394" y1="72" x2="394" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="402" y1="72" x2="402" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="410" y1="72" x2="410" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="418" y1="72" x2="418" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="426" y1="72" x2="426" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="426" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">50</text>
+  <line x1="434" y1="72" x2="434" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="442" y1="72" x2="442" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="450" y1="72" x2="450" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="458" y1="72" x2="458" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="466" y1="72" x2="466" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="466" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">60</text>
+  <line x1="474" y1="72" x2="474" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="482" y1="72" x2="482" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="490" y1="72" x2="490" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="498" y1="72" x2="498" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="506" y1="72" x2="506" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="506" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">70</text>
+  <line x1="514" y1="72" x2="514" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="522" y1="72" x2="522" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="530" y1="72" x2="530" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="538" y1="72" x2="538" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="546" y1="72" x2="546" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="546" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">80</text>
+  <line x1="554" y1="72" x2="554" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="562" y1="72" x2="562" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="570" y1="72" x2="570" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="578" y1="72" x2="578" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="586" y1="72" x2="586" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="586" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">90</text>
+  <line x1="594" y1="72" x2="594" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="602" y1="72" x2="602" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="610" y1="72" x2="610" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="618" y1="72" x2="618" y2="78.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="626" y1="72" x2="626" y2="86" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="626" y="66" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">100</text>
+  <polygon points="266,108 262,115 270,115" fill="#0E5A7A"/>
+  <text x="276" y="120" font-family="monospace" font-size="10.5" fill="#0E5A7A">10 units (0.10 mL)</text>
+  <!-- U-50 row -->
+  <rect x="24" y="144" width="672" height="82" rx="12" fill="#FFFFFF" stroke="#D9E3E7" stroke-width="1.25"/>
+  <text x="40" y="170" font-family="monospace" font-size="15" font-weight="700" fill="#0C1A24">U-50</text>
+  <text x="40" y="188" font-family="sans-serif" font-size="11.5" fill="#384853">0.5 mL · 50 units max</text>
+  <text x="40" y="205" font-family="monospace" font-size="10.5" fill="#0E5A7A">Minor tick = 1 unit</text>
+  <line x1="182" y1="183" x2="204" y2="183" stroke="#52626E" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="204" y="175" width="8" height="16" rx="1.5" fill="#0E5A7A"/>
+  <path d="M212 173 L216 168 L216 198 L212 193 Z" fill="#EAF2F6" stroke="#384853" stroke-width="1.1"/>
+  <rect x="322" y="178.5" width="352" height="9" fill="#F3F7F8" stroke="#687A86" stroke-width="1"/>
+  <rect x="674" y="169" width="7" height="28" rx="3" fill="#FFFFFF" stroke="#384853" stroke-width="1.2"/>
+  <rect x="216" y="166" width="432" height="34" rx="3" fill="#F8FBFD" stroke="#384853" stroke-width="1.25"/>
+  <rect x="218" y="168" width="88" height="30" fill="#1FA59C" fill-opacity="0.30"/>
+  <line x1="306" y1="168" x2="306" y2="198" stroke="#0E5A7A" stroke-width="1.8"/>
+  <rect x="306" y="168" width="5" height="30" rx="1" fill="#0C1A24"/>
+  <rect x="311" y="171" width="6" height="24" fill="#384853"/>
+  <rect x="317" y="168" width="5" height="30" rx="1" fill="#0C1A24"/>
+  <rect x="648" y="156" width="7" height="54" rx="3" fill="#FFFFFF" stroke="#384853" stroke-width="1.2"/>
+  <line x1="226" y1="166" x2="226" y2="180" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="226" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">0</text>
+  <line x1="234" y1="166" x2="234" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="242" y1="166" x2="242" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="250" y1="166" x2="250" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="258" y1="166" x2="258" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="266" y1="166" x2="266" y2="176" stroke="#384853" stroke-width="1.05"/>
+  <line x1="274" y1="166" x2="274" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="282" y1="166" x2="282" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="290" y1="166" x2="290" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="298" y1="166" x2="298" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="306" y1="166" x2="306" y2="180" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="306" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#0E5A7A">10</text>
+  <line x1="314" y1="166" x2="314" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="322" y1="166" x2="322" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="330" y1="166" x2="330" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="338" y1="166" x2="338" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="346" y1="166" x2="346" y2="176" stroke="#384853" stroke-width="1.05"/>
+  <line x1="354" y1="166" x2="354" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="362" y1="166" x2="362" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="370" y1="166" x2="370" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="378" y1="166" x2="378" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="386" y1="166" x2="386" y2="180" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="386" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">20</text>
+  <line x1="394" y1="166" x2="394" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="402" y1="166" x2="402" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="410" y1="166" x2="410" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="418" y1="166" x2="418" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="426" y1="166" x2="426" y2="176" stroke="#384853" stroke-width="1.05"/>
+  <line x1="434" y1="166" x2="434" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="442" y1="166" x2="442" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="450" y1="166" x2="450" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="458" y1="166" x2="458" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="466" y1="166" x2="466" y2="180" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="466" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">30</text>
+  <line x1="474" y1="166" x2="474" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="482" y1="166" x2="482" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="490" y1="166" x2="490" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="498" y1="166" x2="498" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="506" y1="166" x2="506" y2="176" stroke="#384853" stroke-width="1.05"/>
+  <line x1="514" y1="166" x2="514" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="522" y1="166" x2="522" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="530" y1="166" x2="530" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="538" y1="166" x2="538" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="546" y1="166" x2="546" y2="180" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="546" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">40</text>
+  <line x1="554" y1="166" x2="554" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="562" y1="166" x2="562" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="570" y1="166" x2="570" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="578" y1="166" x2="578" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="586" y1="166" x2="586" y2="176" stroke="#384853" stroke-width="1.05"/>
+  <line x1="594" y1="166" x2="594" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="602" y1="166" x2="602" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="610" y1="166" x2="610" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="618" y1="166" x2="618" y2="172.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="626" y1="166" x2="626" y2="180" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="626" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">50</text>
+  <polygon points="306,202 302,209 310,209" fill="#0E5A7A"/>
+  <text x="316" y="214" font-family="monospace" font-size="10.5" fill="#0E5A7A">10 units (0.10 mL)</text>
+  <!-- U-30 row -->
+  <rect x="24" y="238" width="672" height="82" rx="12" fill="#FFFFFF" stroke="#D9E3E7" stroke-width="1.25"/>
+  <text x="40" y="264" font-family="monospace" font-size="15" font-weight="700" fill="#0C1A24">U-30</text>
+  <text x="40" y="282" font-family="sans-serif" font-size="11.5" fill="#384853">0.3 mL · 30 units max</text>
+  <text x="40" y="299" font-family="monospace" font-size="10.5" fill="#0E5A7A">Minor tick = 1 unit</text>
+  <line x1="182" y1="277" x2="204" y2="277" stroke="#52626E" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="204" y="269" width="8" height="16" rx="1.5" fill="#0E5A7A"/>
+  <path d="M212 267 L216 262 L216 292 L212 287 Z" fill="#EAF2F6" stroke="#384853" stroke-width="1.1"/>
+  <rect x="375.3" y="272.5" width="298.7" height="9" fill="#F3F7F8" stroke="#687A86" stroke-width="1"/>
+  <rect x="674" y="263" width="7" height="28" rx="3" fill="#FFFFFF" stroke="#384853" stroke-width="1.2"/>
+  <rect x="216" y="260" width="432" height="34" rx="3" fill="#F8FBFD" stroke="#384853" stroke-width="1.25"/>
+  <rect x="218" y="262" width="141.3" height="30" fill="#1FA59C" fill-opacity="0.30"/>
+  <line x1="359.3" y1="262" x2="359.3" y2="292" stroke="#0E5A7A" stroke-width="1.8"/>
+  <rect x="359.3" y="262" width="5" height="30" rx="1" fill="#0C1A24"/>
+  <rect x="364.3" y="265" width="6" height="24" fill="#384853"/>
+  <rect x="370.3" y="262" width="5" height="30" rx="1" fill="#0C1A24"/>
+  <rect x="648" y="250" width="7" height="54" rx="3" fill="#FFFFFF" stroke="#384853" stroke-width="1.2"/>
+  <line x1="226" y1="260" x2="226" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="226" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">0</text>
+  <line x1="239.3" y1="260" x2="239.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="252.7" y1="260" x2="252.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="266" y1="260" x2="266" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="279.3" y1="260" x2="279.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="292.7" y1="260" x2="292.7" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="292.7" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">5</text>
+  <line x1="306" y1="260" x2="306" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="319.3" y1="260" x2="319.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="332.7" y1="260" x2="332.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="346" y1="260" x2="346" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="359.3" y1="260" x2="359.3" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="359.3" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#0E5A7A">10</text>
+  <line x1="372.7" y1="260" x2="372.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="386" y1="260" x2="386" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="399.3" y1="260" x2="399.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="412.7" y1="260" x2="412.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="426" y1="260" x2="426" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="426" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">15</text>
+  <line x1="439.3" y1="260" x2="439.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="452.7" y1="260" x2="452.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="466" y1="260" x2="466" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="479.3" y1="260" x2="479.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="492.7" y1="260" x2="492.7" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="492.7" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">20</text>
+  <line x1="506" y1="260" x2="506" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="519.3" y1="260" x2="519.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="532.7" y1="260" x2="532.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="546" y1="260" x2="546" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="559.3" y1="260" x2="559.3" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="559.3" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">25</text>
+  <line x1="572.7" y1="260" x2="572.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="586" y1="260" x2="586" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="599.3" y1="260" x2="599.3" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="612.7" y1="260" x2="612.7" y2="266.5" stroke="#5E6D78" stroke-width="0.85"/>
+  <line x1="626" y1="260" x2="626" y2="274" stroke="#0C1A24" stroke-width="1.3"/>
+  <text x="626" y="254" text-anchor="middle" font-family="monospace" font-size="11" font-weight="500" fill="#384853">30</text>
+  <polygon points="359.3,296 355.3,303 363.3,303" fill="#0E5A7A"/>
+  <text x="369.3" y="311" font-family="monospace" font-size="11" font-weight="600" fill="#0E5A7A">Leading edge (top ring) aligns with 10</text>
+</svg>

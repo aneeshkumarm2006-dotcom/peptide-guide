@@ -1,0 +1,17 @@
+{
+  "title": "Development of an enzyme immunoassay for delta sleep-inducing peptide (DSIP) and its use in the determination of the metabolic clearance rate of DSIP administered to dogs",
+  "slug": "dsip-clearance-kato-1984",
+  "shortName": "Kato et al. (1984)",
+  "authors": "Kato N, Honda Y, Ebihara S, et al.",
+  "journal": "Neuroendocrinology",
+  "year": 1984,
+  "type": "Animal",
+  "sampleSize": "4 dogs, 1 monkey, and 3 rats (IV bolus PK)",
+  "finding": "Enzyme immunoassay measured an ultra-short plasma elimination half-life after IV DSIP of 4.0 +/- 0.7 min in dogs (clearance 30.7 mL/kg/min), 2.9 min in a monkey, and 2.0 +/- 0.54 min in rats.",
+  "pmid": "6379493",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

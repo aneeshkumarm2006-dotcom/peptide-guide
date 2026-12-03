@@ -7,7 +7,11 @@ import {
   serializeGoalDetail,
   serializeGoalSummary,
 } from "@/lib/data/serializers";
-import type { GoalDetailDTO, GoalSummaryDTO } from "@/lib/data/types";
+import type {
+  GoalDetailDTO,
+  GoalRefDTO,
+  GoalSummaryDTO,
+} from "@/lib/data/types";
 
 export async function getPublishedGoals(): Promise<GoalSummaryDTO[]> {
   "use cache";
@@ -53,6 +57,7 @@ export async function getGoalBySlug(
     .populate({
       path: "peptides",
       match: { status: "published" },
+      populate: { path: "studies" },
     })
     .populate({
       path: "relatedGoals",
@@ -65,4 +70,34 @@ export async function getGoalBySlug(
 
   if (!doc) return null;
   return serializeGoalDetail(doc);
+}
+
+/**
+ * Returns published goal hubs containing any of the given peptide IDs,
+ * driving data-backed related links from guides, news, and comparisons.
+ */
+export async function getGoalsForPeptides(
+  peptideIds: readonly string[],
+): Promise<GoalRefDTO[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CACHE_TAGS.goals, CACHE_TAGS.peptides);
+
+  const uniqueIds = Array.from(new Set(peptideIds.filter(Boolean)));
+  if (uniqueIds.length === 0) return [];
+
+  await connectToDatabase();
+  const docs = await GoalModel.find({
+    status: "published",
+    peptides: { $in: uniqueIds },
+  })
+    .select({ name: 1, slug: 1 })
+    .sort({ displayOrder: 1, name: 1 })
+    .lean();
+
+  return docs.map((doc) => ({
+    id: doc._id.toHexString(),
+    name: doc.name,
+    slug: doc.slug,
+  }));
 }

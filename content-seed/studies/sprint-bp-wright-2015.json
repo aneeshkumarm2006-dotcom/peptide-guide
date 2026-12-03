@@ -1,0 +1,15 @@
+{
+  "title": "A Randomized Trial of Intensive versus Standard Blood-Pressure Control",
+  "slug": "sprint-bp-wright-2015",
+  "shortName": "SPRINT (Wright et al., 2015)",
+  "authors": "SPRINT Research Group, Wright JT Jr, Williamson JD, et al.",
+  "journal": "N Engl J Med",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "9,361 high-cardiovascular-risk adults without diabetes",
+  "finding": "Targeting systolic blood pressure below 120 mmHg versus below 140 mmHg cut major cardiovascular events by 25% (1.65% vs 2.19% per year; HR 0.75, P < 0.001) and all-cause mortality by 27% (HR 0.73, P = 0.003) over a median 3.26 years, while increasing hypotension, syncope, electrolyte abnormalities, and acute kidney injury.",
+  "pmid": "26551272",
+  "doi": "10.1056/NEJMoa1511939",
+  "peptides": [],
+  "sample": false
+}

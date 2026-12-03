@@ -1,0 +1,17 @@
+{
+  "title": "Anticoagulation and antiplatelet effects of semax under conditions of acute and chronic immobilization stress",
+  "slug": "semax-anticoagulation-grigorjeva-2010",
+  "shortName": "Grigorjeva & Lyapina (2010)",
+  "authors": "Grigorjeva ME, Lyapina LA",
+  "journal": "Bull Exp Biol Med",
+  "year": 2010,
+  "type": "Animal",
+  "sampleSize": "Albino rats under acute and chronic immobilisation stress",
+  "finding": "In albino rats under acute and chronic immobilisation stress, repeated intranasal Semax showed a protective antistress effect against stress-induced hypercoagulation, stimulating the anticoagulation system (anticoagulant, fibrinolytic and platelet components were measured).",
+  "pmid": "21113455",
+  "doi": "10.1007/s10517-010-0871-x",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

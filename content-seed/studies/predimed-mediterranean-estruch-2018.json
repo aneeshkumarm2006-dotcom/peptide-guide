@@ -1,0 +1,15 @@
+{
+  "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts",
+  "slug": "predimed-mediterranean-estruch-2018",
+  "shortName": "PREDIMED (Estruch et al., 2018)",
+  "authors": "Estruch R, Ros E, Salas-Salvadó J, et al.",
+  "journal": "N Engl J Med",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "7,447 high-cardiovascular-risk adults",
+  "finding": "In the revised intention-to-treat analysis over a median 4.8 years, a Mediterranean diet supplemented with extra-virgin olive oil (HR 0.69, 95% CI 0.53-0.91) or mixed nuts (HR 0.72, 95% CI 0.54-0.95) lowered major cardiovascular events compared with a reduced-fat control diet.",
+  "pmid": "29897866",
+  "doi": "10.1056/NEJMoa1800389",
+  "peptides": [],
+  "sample": false
+}

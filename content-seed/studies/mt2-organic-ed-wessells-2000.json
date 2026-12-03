@@ -1,0 +1,17 @@
+{
+  "title": "Effect of an alpha-melanocyte stimulating hormone analog on penile erection and sexual desire in men with organic erectile dysfunction",
+  "slug": "mt2-organic-ed-wessells-2000",
+  "shortName": "Wessells et al. (Organic ED RCT)",
+  "authors": "Wessells H, Gralnek D, Dorr R, et al.",
+  "journal": "Urology",
+  "year": 2000,
+  "type": "RCT",
+  "sampleSize": "10 men",
+  "finding": "In 10 men with organic ED receiving 0.025 mg/kg SC crossover dosing, Melanotan II induced erections after 12 of 19 doses vs 1 of 21 placebo doses (45.3 vs 1.9 min tip rigidity >80%, P = 0.047) and raised sexual desire, but caused severe nausea in 4 of 19 injections.",
+  "pmid": "11018622",
+  "doi": "10.1016/s0090-4295(00)00680-4",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

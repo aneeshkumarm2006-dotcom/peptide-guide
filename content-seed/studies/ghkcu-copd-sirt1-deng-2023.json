@@ -1,0 +1,17 @@
+{
+  "title": "Glycyl-l-histidyl-l-lysine-Cu(2+) rescues cigarette smoking-induced skeletal muscle dysfunction via a sirtuin 1-dependent pathway",
+  "slug": "ghkcu-copd-sirt1-deng-2023",
+  "shortName": "Deng et al. (COPD plasma & mouse SIRT1)",
+  "authors": "Deng M, Zhang Q, Yan L, et al.",
+  "journal": "J Cachexia Sarcopenia Muscle",
+  "year": 2023,
+  "type": "Animal",
+  "sampleSize": "9 COPD + 11 healthy adults; CS mice",
+  "finding": "Plasma GHK was lower in COPD patients than healthy controls (70.3 vs 133.0 ng/mL, P = 0.009); GHK-Cu (0.2 and 2 mg/kg) rescued smoke-induced skeletal muscle loss and grip weakness in mice via SIRT1 activation.",
+  "pmid": "36905132",
+  "doi": "10.1002/jcsm.13213",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

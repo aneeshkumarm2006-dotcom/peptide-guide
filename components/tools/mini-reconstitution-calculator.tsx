@@ -128,6 +128,7 @@ export function MiniReconstitutionCalculator({
 
   return (
     <aside
+      data-calculator-root="true"
       data-calculator-embed="true"
       data-peptide={peptide ?? ""}
       aria-label={

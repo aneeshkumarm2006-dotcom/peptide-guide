@@ -1,0 +1,15 @@
+{
+  "title": "Age-related changes in slow wave sleep and REM sleep and relationship with growth hormone and cortisol levels in healthy men",
+  "slug": "sleep-gh-aging-vancauter-2000",
+  "shortName": "Van Cauter et al. (2000)",
+  "authors": "Van Cauter E, Leproult R, Plat L",
+  "journal": "JAMA",
+  "year": 2000,
+  "type": "Observational",
+  "sampleSize": "149 healthy men aged 16 to 83",
+  "finding": "Across 24-hour hormone and polysomnography profiles, deep slow-wave sleep dropped from 18.9% in early adulthood to 3.4% by midlife, closely paralleling a major drop in growth hormone secretion (-372 mcg per decade, P < 0.001), with slow-wave sleep strongly predicting GH output independent of age.",
+  "pmid": "10938176",
+  "doi": "10.1001/jama.284.7.861",
+  "peptides": [],
+  "sample": false
+}

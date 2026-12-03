@@ -1,0 +1,15 @@
+{
+  "title": "Comparison of treatment effects between animal experiments and clinical trials: systematic review",
+  "slug": "perel-animal-vs-human-effects-2007",
+  "shortName": "Perel et al. (BMJ)",
+  "authors": "Perel P, Roberts I, Sena E, et al.",
+  "journal": "BMJ",
+  "year": 2007,
+  "type": "Observational",
+  "sampleSize": "6 interventions",
+  "finding": "Systematic review comparing treatment effects in animal experiments with clinical trials for six interventions. Corticosteroids showed no benefit in head-injury trials but did in animal models, and tirilazad reduced infarct volume by 29% in animal models of stroke yet was associated with a worse outcome in patients. The authors suggest discordance may be due to bias or to animal models failing to mimic clinical disease adequately.",
+  "pmid": "17175568",
+  "doi": "10.1136/bmj.39048.407928.BE",
+  "peptides": [],
+  "sample": false
+}

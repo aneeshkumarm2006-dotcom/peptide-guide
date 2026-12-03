@@ -121,6 +121,10 @@ export const ALLOWED_SOURCE_DOMAINS: readonly string[] = [
   "tga.gov.au",
   "medsafe.govt.nz",
 
+  // Public price data (non-seller sources for cost explainers)
+  "medicaid.gov",
+  "cms.gov",
+
   // Peer-reviewed medical & scientific journals / publishers
   "cochrane.org",
   "cochranelibrary.com",

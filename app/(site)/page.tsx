@@ -60,47 +60,47 @@ const HOME_FAQS: readonly FaqItem[] = [
   {
     question: "Is a peptide the same as a protein?",
     answer:
-      "Both are chains of amino acids joined by peptide bonds. Peptides are the shorter chains. Many textbooks place the cut-off around 50 amino acids, though exact definitions vary by source.",
+      "Both are chains of amino acids joined by peptide bonds. Peptides are the shorter chains, usually up to about 50 amino acids, though the exact cut-off differs between textbooks and regulators.",
   },
   {
     question: "Are peptides legal?",
     answer:
-      "Status depends on the specific compound and how it is supplied. Approved peptide drugs are dispensed on prescription, some discontinued medicines remain eligible for patient-specific compounding, and many advertised vials are unapproved research chemicals.",
+      "It depends on the compound and on how it is supplied. Approved peptide medicines are dispensed on prescription, some discontinued medicines remain eligible for patient-specific compounding, and many advertised vials are unapproved research chemicals. Rules change and differ between places, and none of this is legal advice.",
   },
   {
     question: "What do the four legal-status badges mean?",
     answer:
-      "Approved covers medicines cleared for specific medical indications. Compoundable covers substances eligible for licensed patient-specific compounding. Research only covers unapproved compounds without human approval. Restricted flags substances subject to compounding safety-risk restrictions.",
+      "Approved means a regulator has authorised the medicine for a defined medical use. Compoundable means the substance is eligible for patient-specific prescription compounding. Research only means it is not approved and has no cleared route to human use. Restricted means it sits on a regulator's compounding safety-risk list or is covered by a restriction notice.",
   },
   {
-    question: "What do Evidence Grades A through D mean?",
+    question: "What do evidence grades A to D mean?",
     answer:
-      "Grade A marks an approved drug or multiple large human randomised trials. Grade B marks human trials with consistent findings. Grade C covers small early human studies or strong animal work. Grade D means animal or laboratory data only, without reliable human trials.",
+      "A grade shows how strong the human evidence is for a compound's main studied use. Grade A is an approved prescription medicine, or an unapproved compound backed by at least two agreeing phase 3 randomised trials. Grade B is consistent human trial results with fewer than two phase 3 trials. Grade C is small pilot studies, mixed results or strong animal work. Grade D is animal or laboratory data only. A grade is not a safety rating.",
   },
   {
     question: "What does \"research use only\" mean on a vial label?",
     answer:
-      "It signals a chemical reagent sold for laboratory work, not human use. Those vials bypass pharmaceutical checks for sterility, bacterial endotoxins, peptide identity, and accurate fill weight.",
+      "It is the seller's own statement that the product is meant for laboratory work, not for people. It is not a quality grade or a licence, and such products skip the checks that apply to medicines: sterility, bacterial endotoxin limits, confirmed identity and accurate fill weight.",
+  },
+  {
+    question: "Are peptides safe, and which side effects should I watch for?",
+    answer:
+      "It depends on the compound. Approved medicines have the best record, and for the GLP-1 drugs the common side effects are nausea, vomiting, diarrhoea and constipation. Research compounds usually rest on case reports, small trials and animal work, and missing reports are not the same as safety. Swelling of the face or throat, trouble breathing or severe abdominal pain that will not ease need urgent medical help.",
   },
   {
     question: "Do your calculators give dosing advice?",
     answer:
-      "No. Maths, not prescriptions: our calculators convert vial strength, diluent volume, and target amounts into syringe units and concentrations inside your browser. They never recommend a dose, schedule, or personal plan.",
-  },
-  {
-    question: "Why are compounds like MK-677 labelled \"Not a peptide\"?",
-    answer:
-      "Some frequently searched compounds, such as MK-677 (ibutamoren) and NAD+, are non-peptide small molecules or coenzymes rather than amino-acid chains. We catalogue them because readers compare them with peptides, and flag them clearly so their chemistry stays accurate.",
+      "No. Maths, not prescriptions. The calculators turn vial strength, water volume and a target amount into concentration and syringe units, and they run in your browser. They never suggest a dose, a schedule or a stack, and we do not store what you enter.",
   },
   {
     question: "Does My Peptide Guide sell peptides or recommend clinics?",
     answer:
-      "No. My Peptide Guide is operated by Davnoot as an independent reference. We sell nothing, list no sellers, clinics, or pharmacies, carry no affiliate links, and link outward only to primary sources.",
+      "No. Davnoot runs the site as an information-only reference. We sell nothing, list no sellers, clinics or pharmacies, carry no affiliate links and take no commissions. Outbound links go to primary sources.",
   },
   {
-    question: "Are health pages on this site medically reviewed?",
+    question: "Are health pages medically reviewed?",
     answer:
-      "Every health page is drafted from primary trials, drug labels, and official notices. We are appointing a licensed medical reviewer (MD, PharmD, or NP) to sign off clinical pages; until a real reviewer is linked, each health page shows a \"Medical review pending\" notice and makes no reviewed claim.",
+      "Not yet. Pages are written from primary trials, prescribing labels and regulator notices, but we have not appointed a medical reviewer. Each health page shows a \"Medical review pending\" note and makes no claim of review. When a licensed clinician signs a page, their name and review date will appear on it.",
   },
 ];
 
@@ -841,14 +841,13 @@ export default async function HomePage() {
                     />
                     <div className="space-y-1">
                       <p className="text-[14.5px] font-semibold text-ink">
-                        Medical reviewer appointment in progress
+                        No medical reviewer yet
                       </p>
                       <p className="text-[13.5px] leading-[1.55] text-body">
-                        We are appointing a licensed clinician (MD, PharmD, or
-                        NP) to review health pages before clinical sign-off is
-                        claimed. Until a real reviewer is appointed and linked,
-                        health pages display a neutral &ldquo;Medical review
-                        pending&rdquo; notice.
+                        No licensed clinician (MD, PharmD, or NP) has been
+                        linked to review health pages, so we do not claim
+                        clinical sign-off. Until one is, health pages display a
+                        neutral &ldquo;Medical review pending&rdquo; notice.
                       </p>
                     </div>
                   </div>

@@ -5,7 +5,10 @@ export type ToolKey =
   | "reconstitution"
   | "dose"
   | "converter"
-  | "legal-status";
+  | "legal-status"
+  | "half-life"
+  | "shelf-life"
+  | "chart";
 
 interface ToolLinkCard {
   key: ToolKey;
@@ -47,6 +50,30 @@ const ALL_TOOLS: readonly ToolLinkCard[] = [
     description:
       "Filterable table of regulatory status, compounding eligibility, prescription requirements, WADA status, and a dated change log.",
     href: "/tools/legal-status",
+  },
+  {
+    key: "half-life",
+    eyebrow: "Time and clearance",
+    title: "Half-life calculator",
+    description:
+      "See how much of a dose is left after a set time, from a cited half-life or your own figure.",
+    href: "/tools/half-life-calculator",
+  },
+  {
+    key: "shelf-life",
+    eyebrow: "After mixing",
+    title: "Shelf-life calculator",
+    description:
+      "Count the days left inside a cited storage limit once a vial is mixed.",
+    href: "/tools/shelf-life-calculator",
+  },
+  {
+    key: "chart",
+    eyebrow: "Printable table",
+    title: "Reconstitution chart",
+    description:
+      "Syringe units per dose for common vial sizes and water volumes, ready to print.",
+    href: "/tools/reconstitution-chart",
   },
 ];
 

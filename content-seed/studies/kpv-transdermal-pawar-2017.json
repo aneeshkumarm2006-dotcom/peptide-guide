@@ -1,0 +1,15 @@
+{
+  "title": "Transdermal Iontophoretic Delivery of Lysine-Proline-Valine (KPV) Peptide Across Microporated Human Skin",
+  "slug": "kpv-transdermal-pawar-2017",
+  "shortName": "Pawar et al. (J Pharm Sci)",
+  "authors": "Pawar K, Kolli CS, Rangari VK, et al.",
+  "journal": "J Pharm Sci",
+  "year": 2017,
+  "type": "In vitro",
+  "sampleSize": "Ex vivo human cadaver skin",
+  "finding": "Passive topical diffusion of KPV across dermatomed human skin fell below the 0.01 mcg/mL limit of detection; microneedles raised permeation to 4.4 mcg/cm2/h, while iontophoresis and combined microneedles plus iontophoresis increased permeation 8-fold and 35-fold, respectively.",
+  "pmid": "28343991",
+  "doi": "10.1016/j.xphs.2017.03.017",
+  "peptides": ["kpv"],
+  "sample": false
+}

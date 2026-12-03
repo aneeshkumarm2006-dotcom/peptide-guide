@@ -1,0 +1,15 @@
+{
+  "title": "Growth response to growth hormone-releasing hormone(1-29)-NH2 compared with growth hormone",
+  "slug": "sermorelin-gh-compare-neyzi-1993",
+  "shortName": "Neyzi et al. (Acta Paediatr Suppl)",
+  "authors": "Neyzi O, Yordam N, Ocal G, et al.",
+  "journal": "Acta Paediatr Suppl",
+  "year": 1993,
+  "type": "RCT",
+  "sampleSize": "43",
+  "finding": "Over 6 months in 43 prepubertal children with hypothalamic GH deficiency randomised to GHRH(1-29)-NH2 30 or 60 mcg/kg/day (in 3 divided SC doses) or daily GH 0.1 IU/kg, the higher GHRH dose matched GH for short-term height velocity, whereas only GH improved height SDS for bone age.",
+  "pmid": "8329826",
+  "doi": "10.1111/j.1651-2227.1993.tb12828.x",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

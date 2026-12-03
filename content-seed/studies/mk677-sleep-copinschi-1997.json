@@ -1,0 +1,15 @@
+{
+  "title": "Prolonged oral treatment with MK-677, a novel growth hormone secretagogue, improves sleep quality in man",
+  "slug": "mk677-sleep-copinschi-1997",
+  "shortName": "Copinschi et al. (Neuroendocrinology)",
+  "authors": "Copinschi G, Leproult R, Van Onderbergen A, et al.",
+  "journal": "Neuroendocrinology",
+  "year": 1997,
+  "type": "RCT",
+  "sampleSize": "14 (8 young, 6 older)",
+  "finding": "In double-blind crossover trials of bedtime oral MK-677 (5 or 25 mg for 7 days in 8 young men; 2 and 25 mg for 14 days in 6 older men), 25 mg increased stage IV sleep by ~50% and REM sleep by >20% in young men, and increased REM sleep by nearly 50% with fewer sleep deviations in older men.",
+  "pmid": "9349662",
+  "doi": null,
+  "peptides": ["mk-677"],
+  "sample": false
+}

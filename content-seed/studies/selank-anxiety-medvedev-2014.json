@@ -1,0 +1,17 @@
+{
+  "title": "[A comparison of the anxiolytic effect and tolerability of selank and phenazepam in the treatment of anxiety disorders]",
+  "slug": "selank-anxiety-medvedev-2014",
+  "shortName": "Medvedev et al. (2014)",
+  "authors": "Medvedev VE, Tereshchenko ON, Israelian AIu, et al.",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 2014,
+  "type": "Observational",
+  "sampleSize": "60 patients with phobic-anxiety and somatoform disorders",
+  "finding": "In a comparative study of 60 patients with phobic-anxiety and somatoform disorders, Selank was reported to have pronounced anxiolytic and mild nootropic effects, to last a week after the last dose, and to improve quality of life, compared with phenazepam.",
+  "pmid": "25176261",
+  "doi": null,
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

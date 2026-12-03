@@ -1,0 +1,15 @@
+{
+  "title": "Safety and Tolerability of the Hexadecapeptide AOD9604 in Humans",
+  "slug": "aod9604-human-safety-stier-2013",
+  "shortName": "Stier, Vos & Kenley (J Endocrinol Metab)",
+  "authors": "Stier H, Vos E, Kenley D",
+  "journal": "J Endocrinol Metab",
+  "year": 2013,
+  "type": "RCT",
+  "sampleSize": "893 (6 RCTs)",
+  "finding": "Across six randomised placebo-controlled human trials (two single-dose IV studies at 25-400 mcg/kg; four oral studies up to 54 mg/day acute and 0.25-30 mg/day over 12-24 weeks), AOD9604 did not raise serum IGF-1, impair oral glucose tolerance, or induce anti-AOD9604 antibodies, while 54 mg oral increased gastrointestinal complaints and five non-drug-attributed cancer/lipoma SAEs occurred in the 12-week 300-adult study.",
+  "pmid": null,
+  "doi": "10.4021/jem157w",
+  "peptides": ["aod-9604"],
+  "sample": false
+}

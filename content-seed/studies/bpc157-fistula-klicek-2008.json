@@ -1,0 +1,15 @@
+{
+  "title": "Pentadecapeptide BPC 157, in clinical trials as a therapy for inflammatory bowel disease (PL14736), is effective in the healing of colocutaneous fistulas in rats: role of the nitric oxide-system",
+  "slug": "bpc157-fistula-klicek-2008",
+  "shortName": "Klicek et al. (J Pharmacol Sci)",
+  "authors": "Klicek R, Sever M, Radic B, et al.",
+  "journal": "J Pharmacol Sci",
+  "year": 2008,
+  "type": "Animal",
+  "sampleSize": "Rat fistula model",
+  "finding": "Oral (drinking water) and intraperitoneal BPC-157 (10 ng/kg or 10 mcg/kg) accelerated closure of surgically created colocutaneous fistulas in rats over 28 days and counteracted L-NAME nitric-oxide blockade, though comparable effects across a 1,000-fold dose spread lacked a clear dose-response curve.",
+  "pmid": "18818478",
+  "doi": "10.1254/jphs.fp0072161",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

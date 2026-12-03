@@ -1,0 +1,17 @@
+{
+  "title": "Effects of nicotinamide riboside on NAD+ levels, cognition, and symptom recovery in long-COVID: a randomized controlled trial",
+  "slug": "nad-long-covid-wu-2025",
+  "shortName": "Wu et al. (2025, Long-COVID)",
+  "authors": "Wu CY, Reynolds WC, Abril I, et al.",
+  "journal": "EClinicalMedicine",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "58 adults with long-COVID",
+  "finding": "Oral nicotinamide riboside 2,000 mg/day raised NAD+ 2.6- to 3.1-fold over 5 to 10 weeks, yet showed no significant between-group improvement on primary cognitive scales (ECog, RBANS, TMT-B; P = 0.47-0.74) with 51.4% dropout by 20 weeks in the active arm.",
+  "pmid": "41357333",
+  "doi": "10.1016/j.eclinm.2025.103633",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

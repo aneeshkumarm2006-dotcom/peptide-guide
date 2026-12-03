@@ -1,0 +1,17 @@
+{
+  "title": "Neurotrophin gene expression in rat brain under the action of Semax, an analogue of ACTH 4-10",
+  "slug": "semax-neurotrophin-agapova-2007",
+  "shortName": "Agapova et al. (2007)",
+  "authors": "Agapova TY, Agniullin YV, Shadrina MI, et al.",
+  "journal": "Neurosci Lett",
+  "year": 2007,
+  "type": "Animal",
+  "sampleSize": "Male Wistar rats (50 mcg/kg intranasal)",
+  "finding": "Within 1 hour of a single 50 mcg/kg intranasal dose, Semax raised hippocampal BDNF and NGF mRNA and brainstem/cerebellar BDNF mRNA while decreasing frontal cortex NGF mRNA, showing rapid region-specific gene shifts.",
+  "pmid": "17353092",
+  "doi": "10.1016/j.neulet.2007.02.042",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

@@ -1,7 +1,9 @@
 import Link from "next/link";
-import { Flag } from "lucide-react";
 import { BrandLogo } from "@/components/site/brand-logo";
+import { CookieSettingsLink } from "@/components/site/cookie-settings-link";
+import { FooterReportErrorLink } from "@/components/site/footer-report-error-link";
 import { FooterNewsletter } from "@/components/newsletter/footer-newsletter";
+import { getPublicEnv } from "@/lib/env-client";
 import { SITE_NAME } from "@/lib/site";
 
 const FOOTER_COLUMNS = [
@@ -31,6 +33,7 @@ const FOOTER_COLUMNS = [
     heading: "Learn",
     links: [
       { label: "Guides", href: "/guides" },
+      { label: "Research summaries", href: "/research" },
       { label: "Updates & news", href: "/news" },
       { label: "FAQ", href: "/faq" },
       { label: "Methodology", href: "/methodology" },
@@ -50,6 +53,8 @@ const FOOTER_COLUMNS = [
 ] as const;
 
 export function SiteFooter() {
+  const { NEXT_PUBLIC_GA_ID, NEXT_PUBLIC_CLARITY_ID } = getPublicEnv();
+
   return (
     <footer className="mt-16 border-t border-border bg-paper-2 pt-12 pb-12 sm:mt-20 sm:pt-16">
       <div className="wrap space-y-10">
@@ -117,16 +122,13 @@ export function SiteFooter() {
               >
                 Terms
               </Link>
+              <CookieSettingsLink
+                gaId={NEXT_PUBLIC_GA_ID}
+                clarityId={NEXT_PUBLIC_CLARITY_ID}
+              />
             </div>
 
-            <Link
-              href="/contact?type=error"
-              prefetch={false}
-              className="inline-flex items-center gap-1.5 font-medium text-primary transition-colors hover:text-primary-hover"
-            >
-              <Flag className="h-3.5 w-3.5" aria-hidden="true" />
-              Report an error
-            </Link>
+            <FooterReportErrorLink />
           </div>
         </div>
       </div>

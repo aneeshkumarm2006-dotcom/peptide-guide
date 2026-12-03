@@ -1,0 +1,17 @@
+{
+  "title": "Thymosin alpha 1 activates dendritic cells for antifungal Th1 resistance through toll-like receptor signaling",
+  "slug": "ta1-tlr-dendritic-romani-2004",
+  "shortName": "Romani et al. (2004)",
+  "authors": "Romani L, Bistoni F, Gaziano R, et al.",
+  "journal": "Blood",
+  "year": 2004,
+  "type": "Animal",
+  "sampleSize": "Dendritic cells & murine bone-marrow transplant aspergillosis model",
+  "finding": "Demonstrated that thymosin alpha-1 activates dendritic cell maturation and IL-12 production through Toll-like receptor/MyD88/p38 MAPK/NF-kappaB signalling, promoting Th1 immunity and myeloid recovery in immunosuppressed transplant mice.",
+  "pmid": "14982877",
+  "doi": "10.1182/blood-2003-11-4036",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

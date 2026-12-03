@@ -1,0 +1,42 @@
+{
+  "peptide": "tirzepatide",
+  "slug": "tirzepatide",
+  "legalStatus": "approved",
+  "fdaStatus": "Approved prescription medicine for type 2 diabetes in adults and pediatric patients aged 10 years and older and cardiovascular risk reduction in high-risk type 2 diabetes (Mounjaro NDA 215866), and for chronic weight management and moderate-to-severe obstructive sleep apnoea in adults with obesity (Zepbound NDA 217806).",
+  "approvedBrands": ["Mounjaro", "Zepbound"],
+  "compounding503A": "Tirzepatide injection shortage was resolved; 503A compounding is restricted to narrow patient-specific statutory exceptions where an approved commercial formulation cannot meet a documented clinical need.",
+  "compounding503B": "Not permitted for essentially copying commercially available approved tirzepatide products outside a declared shortage.",
+  "compoundingSummary": "Approved medicine; shortage resolved, compounding restricted to narrow patient-specific exceptions",
+  "rxRequired": true,
+  "wadaStatus": "Not prohibited (2026 WADA Monitoring Program — in and out of competition)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "Approved under NDA 215866 (Mounjaro) and NDA 217806 (Zepbound). FDA unapproved GLP-1 safety advisory logged over 900 adverse event reports tied to compounded tirzepatide through 31 Oct 2026.",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806",
+  "sourceTitle": "Drugs@FDA: Zepbound (Tirzepatide, NDA 217806)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Sample baseline check",
+      "to": "Verified November 2026 prescribing labels and unapproved GLP-1 safety advisory",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "summary": "Confirmed Mounjaro pediatric (>=10) and high-risk cardiovascular indications, Zepbound sleep apnoea indication, multi-dose vials/KwikPen formats, and over 900 adverse event reports tied to compounded tirzepatide through Oct 2026."
+    },
+    {
+      "date": "2026-11-23",
+      "field": "fdaStatus",
+      "from": "Adult type 2 diabetes and weight management labels",
+      "to": "Updated November 2026 Mounjaro and Zepbound labels adding cardiovascular risk reduction in type 2 diabetes, pediatric type 2 diabetes (>=10), and KwikPen/multi-dose vial formats",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+      "summary": "Updated DailyMed prescribing labels verified for Mounjaro and Zepbound."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

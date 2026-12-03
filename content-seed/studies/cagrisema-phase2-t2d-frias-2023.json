@@ -1,0 +1,15 @@
+{
+  "title": "Efficacy and safety of co-administered once-weekly cagrilintide 2.4 mg with once-weekly semaglutide 2.4 mg in type 2 diabetes: a multicentre, randomised, double-blind, active-controlled, phase 2 trial",
+  "slug": "cagrisema-phase2-t2d-frias-2023",
+  "shortName": "Phase 2 T2D (Frias et al.)",
+  "authors": "Frias JP, Deenadayalan S, Erichsen L, et al.",
+  "journal": "Lancet",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "92",
+  "finding": "Over 32 weeks in adults with type 2 diabetes, once-weekly cagrilintide 2.4 mg alone changed HbA1c by -0.9 percentage points and body weight by -8.1%, compared with -1.8 points and -5.1% on semaglutide 2.4 mg alone and -2.2 points and -15.6% on CagriSema (both 2.4 mg; P<0.0001 for weight vs either monotherapy).",
+  "pmid": "37364590",
+  "doi": "10.1016/S0140-6736(23)01163-7",
+  "peptides": ["cagrilintide", "semaglutide"],
+  "sample": false
+}

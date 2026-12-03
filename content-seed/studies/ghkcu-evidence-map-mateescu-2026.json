@@ -1,0 +1,17 @@
+{
+  "title": "GHK-Cu as a Bioactive Metallopeptide and Drug-Delivery Cargo: Coordination Chemistry, Formulation Science, Therapeutic Evidence, and a Translational Roadmap",
+  "slug": "ghkcu-evidence-map-mateescu-2026",
+  "shortName": "Mateescu et al. (2026 Evidence map)",
+  "authors": "Mateescu DM, Gavrilescu DM, Mincioaga RI, et al.",
+  "journal": "Pharmaceutics",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Systematic evidence map (through Aug 2026)",
+  "finding": "Structured mapping through August 2026 concluded that preclinical matrix-remodelling data are abundant but human clinical trials remain sparse, unstandardised in copper speciation and molar occupancy, and insufficient to classify GHK-Cu as a validated regenerative medicine.",
+  "pmid": "42797253",
+  "doi": "10.3390/pharmaceutics18091077",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

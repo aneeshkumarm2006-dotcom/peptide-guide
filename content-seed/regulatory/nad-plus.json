@@ -1,0 +1,58 @@
+{
+  "peptide": "nad-plus",
+  "slug": "nad-plus",
+  "legalStatus": "compoundable",
+  "fdaStatus": "Not approved as a prescription drug product. Sterile injectable and intravenous NAD+ preparations are compounded under interim bulk drug substance policies (503A and 503B Category 1, under evaluation). Regulators issued a sterile-compounding safety reminder (current as of 30 October 2024) warning that food-grade NAD+ sold by repackagers is unsuitable for sterile injections after adverse event reports of severe chills, shaking, vomiting, and fatigue consistent with excessive bacterial endotoxins.",
+  "approvedBrands": [],
+  "compounding503A": "Nicotinamide Adenine Dinucleotide (NAD) and Nicotinamide Adenine Dinucleotide Disodium Reduced (NADH) appear in 503A Category 1 (Bulk Drug Substances Under Evaluation) on the 14 May 2026 categories list, allowing patient-specific prescription compounding under interim policy conditions while formal evaluation continues (Beta-Nicotinamide Adenine Dinucleotide appears separately in 503A Category 3 as an inadequately supported nomination). Compounded drugs are not approved or reviewed for safety, effectiveness, or quality prior to marketing.",
+  "compounding503B": "Beta-Nicotinamide Adenine Dinucleotide appears in 503B Category 1 (Bulk Drug Substances Under Evaluation) on the 21 March 2025 outsourcing-facility categories list (with a separate older nomination entry retained in 503B Category 3).",
+  "compoundingSummary": "Not an approved drug; listed in 503A and 503B Category 1 (under evaluation) for prescription sterile compounding, with an Oct 2024 endotoxin safety warning against food-grade bulk ingredients",
+  "rxRequired": true,
+  "wadaStatus": "Not prohibited as a substance; intravenous infusions exceeding 100 mL per 12-hour period are prohibited at all times (M2.2, Chemical and Physical Manipulation)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "No FDA-approved finished drug product contains NAD+ as an active pharmaceutical ingredient. FDA's 14 May 2026 503A Nominated Bulk Drug Substances Categories PDF lists Nicotinamide Adenine Dinucleotide (NAD) and Nicotinamide Adenine Dinucleotide Disodium Reduced (NADH) in Category 1 (under evaluation) and Beta-Nicotinamide Adenine Dinucleotide in Category 3. FDA's 21 March 2025 503B Categories PDF lists Beta-Nicotinamide Adenine Dinucleotide in Category 1 (and a separate entry in Category 3). On 30 October 2024, FDA issued a sterile-compounding safety alert warning compounders against using food-grade NAD+ from repackagers for intravenous products following adverse event reports (severe chills, shaking, vomiting, fatigue) consistent with excessive endotoxins.",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-use-ingredients-suitable-sterile-compounding"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-use-ingredients-suitable-sterile-compounding",
+  "sourceTitle": "FDA: FDA reminds compounders to use ingredients suitable for sterile compounding (NAD+ endotoxin alert)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified 503A Category 1 (14 May 2026 PDF), 503B Category 1 (21 Mar 2025 PDF), Oct 2024 sterile-compounding endotoxin alert, and 2026 WADA M2.2 intravenous-volume restriction",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment",
+      "summary": "Confirmed NAD remains in 503A Category 1 and Beta-NAD remains in 503B Category 1, with no approved prescription NAD+ drug product and the 100 mL per 12-hour WADA M2.2 rule governing IV infusions."
+    },
+    {
+      "date": "2026-05-14",
+      "field": "compounding503A",
+      "from": "Prior 503A Category 1 listing",
+      "to": "Retained Nicotinamide Adenine Dinucleotide (NAD) and NADH in 503A Category 1 (under evaluation)",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment",
+      "summary": "Updated 503A nominated bulk drug substances list retains NAD and NADH in Category 1 while retaining a separate Beta-Nicotinamide Adenine Dinucleotide entry in Category 3."
+    },
+    {
+      "date": "2025-03-21",
+      "field": "compounding503B",
+      "from": "Prior 503B interim categories listing",
+      "to": "Retained Beta-Nicotinamide Adenine Dinucleotide in 503B Category 1 (under evaluation)",
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Updated 503B outsourcing-facility categories PDF retains Beta-Nicotinamide Adenine Dinucleotide in Category 1."
+    },
+    {
+      "date": "2024-10-30",
+      "field": "fdaStatus",
+      "from": "Category 1 interim compounding without dedicated sterile-ingredient safety notice",
+      "to": "Published sterile-compounding safety reminder warning against food-grade NAD+ ingredients and citing endotoxin-consistent adverse events",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-use-ingredients-suitable-sterile-compounding",
+      "summary": "Regulators reported severe chills, shaking, vomiting, and fatigue requiring medical care after compounded injectable NAD+ products and warned that food-grade repackaged NAD+ is unsuitable for sterile drugs."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

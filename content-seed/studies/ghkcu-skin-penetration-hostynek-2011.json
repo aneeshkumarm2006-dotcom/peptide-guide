@@ -1,0 +1,17 @@
+{
+  "title": "Human skin penetration of a copper tripeptide in vitro as a function of skin layer",
+  "slug": "ghkcu-skin-penetration-hostynek-2011",
+  "shortName": "Hostynek et al. (48 h diffusion cells)",
+  "authors": "Hostynek JJ, Dreher F, Maibach HI",
+  "journal": "Inflamm Res",
+  "year": 2011,
+  "type": "In vitro",
+  "sampleSize": "Human cadaver skin layers",
+  "finding": "Under infinite-dose 0.68% aqueous exposure over 48 hours, GHK-Cu achieved a permeability coefficient of 2.43 x 10^-4 cm/h across dermatomed human skin, with 136.2 mcg/cm2 copper permeating and 97 mcg/cm2 retained in tissue.",
+  "pmid": "20721598",
+  "doi": "10.1007/s00011-010-0238-9",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

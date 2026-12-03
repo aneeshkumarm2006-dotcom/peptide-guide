@@ -1,0 +1,15 @@
+{
+  "title": "Antiinflammatory activity of a COOH-terminal fragment of the neuropeptide alpha-MSH",
+  "slug": "kpv-antiinflammatory-hiltz-1989",
+  "shortName": "Hiltz & Lipton (FASEB J)",
+  "authors": "Hiltz ME, Lipton JM",
+  "journal": "FASEB J",
+  "year": 1989,
+  "type": "Animal",
+  "sampleSize": "Mouse ear-swelling model",
+  "finding": "Demonstrated that graded doses of the C-terminal alpha-MSH(11-13) tripeptide (lysine-proline-valine, KPV) inhibited picryl chloride-induced ear swelling in mice in a dose-related fashion compared with saline controls.",
+  "pmid": "2550304",
+  "doi": null,
+  "peptides": ["kpv"],
+  "sample": false
+}

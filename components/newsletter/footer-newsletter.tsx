@@ -1,36 +1,35 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Mail } from "lucide-react";
+import { Loader2, Mail } from "lucide-react";
+import { useNewsletterSubscribe } from "@/components/newsletter/use-newsletter-subscribe";
+import { TurnstileWidget } from "@/components/site/turnstile-widget";
 
 export function FooterNewsletter() {
   const pathname = usePathname();
-  const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<string | null>(null);
+  const form = useNewsletterSubscribe({ placement: "footer" });
 
-  // Home renders the full D10 V3 newsletter CTA directly above the footer.
-  if (pathname === "/") {
+  // Home, /news, and transactional /newsletter/* pages omit the duplicate footer sign-up box.
+  if (
+    pathname === "/" ||
+    pathname === "/news" ||
+    pathname.startsWith("/newsletter")
+  ) {
     return null;
   }
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const trimmed = email.trim();
-    if (!trimmed || !trimmed.includes("@") || !trimmed.includes(".")) {
-      setStatus("Enter a valid email address to continue.");
-      return;
-    }
-    setStatus(
-      "Newsletter delivery is being wired up for launch. Nothing was stored or sent.",
-    );
-    setEmail("");
-  }
+  const buttonLabel =
+    form.submitPhase === "verifying"
+      ? "Verifying…"
+      : form.submitPhase === "submitting"
+        ? "Subscribing…"
+        : "Subscribe";
 
   return (
     <div
       id="footer-newsletter"
+      data-testid="footer-newsletter-box"
       className="rounded-[20px] border border-border bg-card p-5 sm:p-6"
     >
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
@@ -46,7 +45,7 @@ export function FooterNewsletter() {
         </div>
 
         <form
-          onSubmit={handleSubmit}
+          onSubmit={form.handleSubmit}
           noValidate
           className="w-full max-w-md shrink-0"
         >
@@ -58,19 +57,54 @@ export function FooterNewsletter() {
               id="footer-newsletter-email"
               name="email"
               type="email"
-              value={email}
-              onChange={(event) => setEmail(event.target.value)}
+              value={form.email}
+              onFocus={form.turnstile.activate}
+              onChange={(event) => form.setEmail(event.target.value)}
               placeholder="you@example.com"
               autoComplete="email"
               className="h-[44px] flex-1 rounded-full border border-input bg-paper-2 px-4 text-[15px] text-ink placeholder:text-eyebrow/85"
             />
-            <button type="submit" className="btn btn-dark btn-sm h-[44px]">
-              <Mail className="h-4 w-4" aria-hidden="true" />
-              Subscribe
+            <button
+              type="submit"
+              disabled={form.isSubmitting}
+              className="btn btn-dark btn-sm h-[44px] disabled:cursor-not-allowed disabled:opacity-65"
+            >
+              {form.isSubmitting ? (
+                <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+              ) : (
+                <Mail className="h-4 w-4" aria-hidden="true" />
+              )}
+              {buttonLabel}
             </button>
           </div>
+
+          <div className="sr-only" aria-hidden="true">
+            <label htmlFor="footer-newsletter-website">
+              Leave this field empty
+            </label>
+            <input
+              id="footer-newsletter-website"
+              name="website"
+              type="text"
+              tabIndex={-1}
+              autoComplete="off"
+              value={form.honeypot}
+              onChange={(event) => form.setHoneypot(event.target.value)}
+            />
+          </div>
+
+          {form.turnstile.enabled ? (
+            <TurnstileWidget
+              enabled={form.turnstile.enabled}
+              resetKey={form.turnstile.resetKey}
+              onTokenChange={form.turnstile.handleTokenChange}
+              onStatusChange={form.turnstile.handleStatusChange}
+              className="mt-2.5"
+            />
+          ) : null}
+
           <p className="mt-2 text-[12.5px] text-eyebrow">
-            Double opt-in. Read our{" "}
+            Double opt-in, once a month. Read our{" "}
             <Link
               href="/privacy"
               prefetch={false}
@@ -80,13 +114,19 @@ export function FooterNewsletter() {
             </Link>
             .
           </p>
-          {status ? (
+
+          {form.feedback ? (
             <p
-              role="status"
+              role={form.feedback.kind === "error" ? "alert" : "status"}
               aria-live="polite"
-              className="mt-2 text-[13.5px] font-medium text-primary-hover"
+              data-testid="footer-newsletter-status"
+              className={
+                form.feedback.kind === "error"
+                  ? "mt-2 text-[13.5px] font-medium text-destructive"
+                  : "mt-2 text-[13.5px] font-medium text-status-approved-fg"
+              }
             >
-              {status}
+              {form.feedback.text}
             </p>
           ) : null}
         </form>

@@ -1,0 +1,15 @@
+{
+  "title": "Design and biological activities of L-163,191 (MK-0677): a potent, orally active growth hormone secretagogue",
+  "slug": "mk677-discovery-patchett-1995",
+  "shortName": "Patchett et al. (PNAS)",
+  "authors": "Patchett AA, Nargund RP, Tata JR, et al.",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 1995,
+  "type": "Animal",
+  "sampleSize": "Rat cells & dogs",
+  "finding": "Characterised the non-peptide spiroindoline L-163,191 (MK-0677), showing potent GH release from rat pituitary cells (EC50 1.3 nM) via the GHRP-6 receptor rather than the GHRH receptor, oral GH stimulation in dogs from 0.125 mg/kg, and modest cortisol rises without significant prolactin or thyroxine changes at 1 mg/kg.",
+  "pmid": "7624358",
+  "doi": "10.1073/pnas.92.15.7001",
+  "peptides": ["mk-677"],
+  "sample": false
+}

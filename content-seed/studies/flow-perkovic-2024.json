@@ -1,0 +1,15 @@
+{
+  "title": "Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes",
+  "slug": "flow-perkovic-2024",
+  "shortName": "FLOW (Perkovic et al.)",
+  "authors": "Perkovic V, Tuttle KR, Rossing P, et al.",
+  "journal": "N Engl J Med",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "3,533",
+  "finding": "Over a median 3.4-year follow-up in adults with type 2 diabetes and chronic kidney disease, once-weekly semaglutide 1.0 mg cut major kidney disease events by 24% versus placebo (331 vs 410 events; HR 0.76, 95% CI 0.66 to 0.88; P=0.0003), slowed annual eGFR decline by 1.16 mL/min/1.73 m2, and lowered all-cause mortality by 20% (HR 0.80; P=0.01).",
+  "pmid": "38785209",
+  "doi": "10.1056/NEJMoa2403347",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

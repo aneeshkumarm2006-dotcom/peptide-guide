@@ -1,0 +1,17 @@
+{
+  "title": "Efficacy of Kisspeptin-54 to Trigger Oocyte Maturation in Women at High Risk of Ovarian Hyperstimulation Syndrome (OHSS) During In Vitro Fertilization (IVF) Therapy",
+  "slug": "kisspeptin-ivf-ohss-abbara-2015",
+  "shortName": "Abbara et al. (Phase 2 OHSS-risk RCT)",
+  "authors": "Abbara A, Jayasena CN, Christopoulos G, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "60 high-OHSS-risk IVF women",
+  "finding": "Single SC kisspeptin-54 (3.2 to 12.8 nmol/kg) triggered oocyte maturation in 95% of high-OHSS-risk women, achieving 45% live birth per transfer overall (62% at 9.6 nmol/kg) with zero cases of moderate, severe, or critical OHSS.",
+  "pmid": "26192876",
+  "doi": "10.1210/jc.2015-2332",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Effects of benzyl alcohol on aggregation of recombinant human interleukin-1-receptor antagonist in reconstituted lyophilized formulations",
+  "slug": "benzyl-alcohol-lyophilized-roy-2005",
+  "shortName": "Roy et al. (J Pharm Sci)",
+  "authors": "Roy S, Jung R, Kerwin BA, et al.",
+  "journal": "J Pharm Sci",
+  "year": 2005,
+  "type": "In vitro",
+  "sampleSize": "Lyophilized protein formulations reconstituted with 0.9% w/v benzyl alcohol vs water",
+  "finding": "Reconstituting a freeze-dried protein (recombinant IL-1 receptor antagonist) with 0.9% (w/v) benzyl alcohol caused more aggregation than reconstituting with water; the effect depended on how well the protein kept its structure during drying (sucrose helped, sodium chloride hurt). Benzyl alcohol did not speed aggregation during room-temperature storage afterwards.",
+  "pmid": "15614819",
+  "doi": "10.1002/jps.20258",
+  "peptides": [],
+  "sample": false
+}

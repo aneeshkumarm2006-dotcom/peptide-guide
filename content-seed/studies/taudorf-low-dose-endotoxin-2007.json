@@ -1,0 +1,15 @@
+{
+  "title": "Human models of low-grade inflammation: bolus versus continuous infusion of endotoxin.",
+  "slug": "taudorf-low-dose-endotoxin-2007",
+  "shortName": "Taudorf 2007 (low-dose endotoxin in people)",
+  "authors": "Taudorf S, Krabbe KS, Berg RM, et al.",
+  "journal": "Clin Vaccine Immunol",
+  "year": 2007,
+  "type": "RCT",
+  "sampleSize": "10 healthy men",
+  "finding": "A small intravenous dose of Escherichia coli endotoxin (0.3 ng/kg) given as a bolus or as a 4-hour infusion raised body temperature slightly and increased TNF-alpha, interleukin-6 and neutrophil counts compared with saline, with the bolus producing the earlier and larger response.",
+  "pmid": "17267590",
+  "doi": "10.1128/CVI.00380-06",
+  "peptides": [],
+  "sample": false
+}

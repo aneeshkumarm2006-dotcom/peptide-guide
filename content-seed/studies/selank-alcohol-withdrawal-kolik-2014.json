@@ -1,0 +1,17 @@
+{
+  "title": "Efficacy of peptide anxiolytic selank during modeling of withdrawal syndrome in rats with stable alcoholic motivation",
+  "slug": "selank-alcohol-withdrawal-kolik-2014",
+  "shortName": "Kolik et al. (2014)",
+  "authors": "Kolik LG, Nadorova AV, Kozlovskaya MM",
+  "journal": "Bull Exp Biol Med",
+  "year": 2014,
+  "type": "Animal",
+  "sampleSize": "Outbred alcohol-preferring rats (0.3 mg/kg IP)",
+  "finding": "A single 0.3 mg/kg IP dose of Selank eliminated acute 48-hour alcohol-withdrawal anxiety and prevented mechanical allodynia in ethanol-dependent rats without reducing voluntary alcohol intake.",
+  "pmid": "24913576",
+  "doi": "10.1007/s10517-014-2490-4",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

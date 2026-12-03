@@ -1,0 +1,17 @@
+{
+  "title": "Inhibitory effect of peptide Epitalon on colon carcinogenesis induced by 1,2-dimethylhydrazine in rats",
+  "slug": "epitalon-colon-rats-anisimov-2002",
+  "shortName": "Anisimov et al. (2002, Cancer Lett)",
+  "authors": "Anisimov VN, Khavinson VKh, Popovich IG, et al.",
+  "journal": "Cancer Lett",
+  "year": 2002,
+  "type": "Animal",
+  "sampleSize": "80 male LIO rats (4 groups)",
+  "finding": "Subcutaneous epitalon (1 mcg, 5 days/week) did not prevent carcinogen-induced colon cancer (90-100% incidence) but reduced average colon tumours per rat from 4.1 to 2.7 when given throughout 1,2-dimethylhydrazine exposure.",
+  "pmid": "12049808",
+  "doi": "10.1016/s0304-3835(02)00090-3",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

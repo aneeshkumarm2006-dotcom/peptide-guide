@@ -1,0 +1,15 @@
+{
+  "title": "The effect of fiber supplementation on irritable bowel syndrome: a systematic review and meta-analysis",
+  "slug": "ibs-fiber-moayyedi-2014",
+  "shortName": "Moayyedi et al. (2014)",
+  "authors": "Moayyedi P, Quigley EM, Lacy BE, et al.",
+  "journal": "Am J Gastroenterol",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "14 RCTs (906 adults with IBS)",
+  "finding": "Soluble fibre supplementation reduced persistent irritable bowel syndrome symptoms versus control (RR 0.83, 95% CI 0.73-0.94; number needed to treat 7), whereas insoluble wheat bran showed no statistically significant benefit (RR 0.90, 95% CI 0.79-1.03).",
+  "pmid": "25070054",
+  "doi": "10.1038/ajg.2014.195",
+  "peptides": [],
+  "sample": false
+}

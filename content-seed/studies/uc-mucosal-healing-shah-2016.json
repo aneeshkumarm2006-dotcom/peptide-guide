@@ -1,0 +1,15 @@
+{
+  "title": "Mucosal Healing Is Associated With Improved Long-term Outcomes of Patients With Ulcerative Colitis: A Systematic Review and Meta-analysis",
+  "slug": "uc-mucosal-healing-shah-2016",
+  "shortName": "Shah et al. (2016)",
+  "authors": "Shah SC, Colombel JF, Sands BE, et al.",
+  "journal": "Clin Gastroenterol Hepatol",
+  "year": 2016,
+  "type": "Observational",
+  "sampleSize": "13 prospective studies (2,073 patients with active UC)",
+  "finding": "Achieving endoscopic mucosal healing on established ulcerative colitis therapy strongly predicted >=52-week clinical remission (pooled OR 4.50, 95% CI 2.12-9.52), remaining colectomy-free (OR 4.15), and long-term mucosal healing (OR 8.40) across biologic and non-biologic treatments.",
+  "pmid": "26829025",
+  "doi": "10.1016/j.cgh.2016.01.015",
+  "peptides": [],
+  "sample": false
+}

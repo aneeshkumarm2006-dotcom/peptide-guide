@@ -1,0 +1,15 @@
+{
+  "title": "Gastric pentadecapeptide BPC 157 accelerates healing of transected rat Achilles tendon and in vitro stimulates tendocytes growth",
+  "slug": "bpc157-achilles-rat-staresinic-2003",
+  "shortName": "Staresinic et al. (J Orthop Res)",
+  "authors": "Staresinic M, Sebecic B, Patrlj L, et al.",
+  "journal": "J Orthop Res",
+  "year": 2003,
+  "type": "Animal",
+  "sampleSize": "Rat tendon model & cells",
+  "finding": "Daily intraperitoneal BPC-157 (10 pg, 10 ng, or 10 mcg/kg) improved Achilles functional index, load to failure, Young's modulus, collagen formation, and macroscopic tendon integrity in rats with transected Achilles tendons and counteracted 4-hydroxynonenal growth inhibition in cultured tendocytes.",
+  "pmid": "14554208",
+  "doi": "10.1016/S0736-0266(03)00110-4",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

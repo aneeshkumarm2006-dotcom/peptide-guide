@@ -1,0 +1,17 @@
+{
+  "title": "Effects of Semax on the Default Mode Network of the Brain",
+  "slug": "semax-dmn-fmri-lebedeva-2018",
+  "shortName": "Lebedeva et al. (2018)",
+  "authors": "Lebedeva IS, Panikratova YR, Sokolov OY, et al.",
+  "journal": "Bull Exp Biol Med",
+  "year": 2018,
+  "type": "RCT",
+  "sampleSize": "24 healthy adults (14 Semax, 10 placebo)",
+  "finding": "Resting-state fMRI before and 5 and 20 minutes after intranasal 1% Semax (14 subjects) or placebo (10 subjects) showed a larger volume of the rostral medial frontal cortex subcomponent of the default mode network in the Semax group.",
+  "pmid": "30225715",
+  "doi": "10.1007/s10517-018-4234-3",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

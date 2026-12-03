@@ -1,0 +1,17 @@
+{
+  "title": "Kisspeptin-54 stimulates the hypothalamic-pituitary gonadal axis in human males",
+  "slug": "kisspeptin-hpg-men-dhillo-2005",
+  "shortName": "Dhillo et al. (First human HPG RCT)",
+  "authors": "Dhillo WS, Chaudhri OB, Patterson M, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2005,
+  "type": "RCT",
+  "sampleSize": "6 healthy men",
+  "finding": "90-min IV kisspeptin-54 (4 pmol/kg/min) raised plasma LH (10.8 vs 4.2 U/L), FSH (3.9 vs 3.2 U/L), and 180-min testosterone (24.9 vs 21.7 nmol/L; all P < 0.001) and established a human plasma half-life of 27.6 +/- 1.1 minutes.",
+  "pmid": "16174713",
+  "doi": "10.1210/jc.2005-1468",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Glucagon-Like Peptide-1 Receptor Agonists and Gastrointestinal Adverse Events: A Systematic Review and Meta-Analysis",
+  "slug": "chiang-glp1-gi-adverse-events-2025",
+  "shortName": "Chiang et al. (Gastroenterology)",
+  "authors": "Chiang CH, Jaroenlapnopparat A, Colak SC, et al.",
+  "journal": "Gastroenterology",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "55 placebo-controlled trials, 106,395 participants",
+  "finding": "GLP-1 receptor agonists increased the risk of gallstones (cholelithiasis; risk ratio 1.46, 95% CI 1.09 to 1.97, about 2 more cases per 1,000) and probably increased gastro-oesophageal reflux (risk ratio 2.19, 95% CI 1.48 to 3.25, about 4 more per 1,000) compared with placebo. They probably had little or no effect on the other gastrointestinal and biliary events analysed, which included pancreatitis and cholecystitis.",
+  "pmid": "40499738",
+  "doi": "10.1053/j.gastro.2025.06.003",
+  "peptides": ["semaglutide", "tirzepatide", "liraglutide"],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Effect of lifestyle changes on erectile dysfunction in obese men: a randomized controlled trial",
+  "slug": "ed-lifestyle-esposito-2004",
+  "shortName": "Esposito et al. (2004)",
+  "authors": "Esposito K, Giugliano F, Di Palo C, et al.",
+  "journal": "JAMA",
+  "year": 2004,
+  "type": "RCT",
+  "sampleSize": "110 obese men with erectile dysfunction",
+  "finding": "Over 2 years, structured calorie reduction and physical activity (rising from 48 to 195 min/week) cut mean BMI from 36.9 to 31.2, raised mean IIEF erectile score from 13.9 to 17.0 (P < 0.001 vs stable controls), and restored IIEF >=22 in 17 of 55 men versus 3 of 55 controls (P = 0.001).",
+  "pmid": "15213209",
+  "doi": "10.1001/jama.291.24.2978",
+  "peptides": [],
+  "sample": false
+}

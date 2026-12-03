@@ -1,0 +1,42 @@
+{
+  "peptide": "retatrutide",
+  "slug": "retatrutide",
+  "legalStatus": "research-only",
+  "fdaStatus": "Unapproved investigational triple-receptor agonist (LY3437943) in late-stage clinical development. Not approved for any human condition; official regulatory safety notices state that retatrutide cannot be used in compounding under federal law.",
+  "approvedBrands": [],
+  "compounding503A": "Not permitted. Official regulatory notices explicitly state that retatrutide is not a component of any approved drug and cannot be compounded under section 503A.",
+  "compounding503B": "Not permitted. Retatrutide is excluded from 503B compounding and regulators have issued warnings to outsourcing facilities and API distributors handling unapproved retatrutide.",
+  "compoundingSummary": "Unapproved investigational drug; explicitly prohibited from 503A and 503B compounding",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S0, Non-Approved Substances)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "No FDA-approved NDA or BLA exists as of 3 Dec 2026. FDA's unapproved GLP-1 safety page explicitly states that retatrutide cannot be used in compounding under federal law and cites warning letters to telehealth companies, API distributors, and outsourcing facilities.",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+  "sourceTitle": "FDA: Concerns with Unapproved GLP-1 Drugs Used for Weight Loss",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified unapproved investigational status and compounding prohibition",
+      "sourceUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "summary": "Confirmed no marketing approval exists and official safety guidance explicitly prohibits compounding of retatrutide."
+    },
+    {
+      "date": "2026-11-05",
+      "field": "fdaStatus",
+      "from": "Phase 2 investigational candidate",
+      "to": "Phase 3 TRIUMPH-1 obesity trial (NCT05929066) completed and published; remains unapproved",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05929066",
+      "summary": "Phase 3 TRIUMPH-1 trial results published in Nov 2026 alongside TRIUMPH-2 and TRANSCEND-T2D-1; regulatory approval has not been granted."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

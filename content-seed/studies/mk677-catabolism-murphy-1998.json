@@ -1,0 +1,15 @@
+{
+  "title": "MK-677, an orally active growth hormone secretagogue, reverses diet-induced catabolism",
+  "slug": "mk677-catabolism-murphy-1998",
+  "shortName": "Murphy et al. (JCEM)",
+  "authors": "Murphy MG, Plunkett LM, Gertz BJ, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1998,
+  "type": "RCT",
+  "sampleSize": "8",
+  "finding": "In a crossover trial of 8 healthy adults calorically restricted to 18 kcal/kg/day for 14 days, oral MK-677 25 mg daily during days 8 to 14 reversed negative nitrogen balance (+0.31 vs -1.48 g/day placebo, P<0.01) and raised IGF-1 to 264 vs 188 ng/mL without higher 7-day cortisol or prolactin.",
+  "pmid": "9467534",
+  "doi": "10.1210/jcem.83.2.4551",
+  "peptides": ["mk-677"],
+  "sample": false
+}

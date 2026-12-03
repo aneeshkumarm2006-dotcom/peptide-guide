@@ -1,0 +1,15 @@
+{
+  "title": "Advances in the detection of growth hormone releasing hormone synthetic analogs",
+  "slug": "ghrh-analogs-detection-memdouh-2021",
+  "shortName": "Memdouh et al. (Drug Test Anal)",
+  "authors": "Memdouh S, Gavrilović I, Ng K, Cowan D, Abbate V",
+  "journal": "Drug Test Anal",
+  "year": 2021,
+  "type": "In vitro",
+  "sampleSize": "Urine metabolite assays",
+  "finding": "Mapped 19 in vitro metabolites across sermorelin, tesamorelin, non-DAC CJC-1295, and CJC-1295 with DAC and validated an LC-MS/MS urine screening method meeting WADA sensitivity targets of 1 ng/mL or lower.",
+  "pmid": "34665524",
+  "doi": "10.1002/dta.3183",
+  "peptides": ["cjc-1295-no-dac", "cjc-1295-dac", "sermorelin", "tesamorelin"],
+  "sample": false
+}

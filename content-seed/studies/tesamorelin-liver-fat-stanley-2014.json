@@ -1,0 +1,15 @@
+{
+  "title": "Effect of tesamorelin on visceral fat and liver fat in HIV-infected patients with abdominal fat accumulation: a randomized clinical trial",
+  "slug": "tesamorelin-liver-fat-stanley-2014",
+  "shortName": "Stanley et al. (JAMA)",
+  "authors": "Stanley TL, Feldpausch MN, Oh J, et al.",
+  "journal": "JAMA",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "50",
+  "finding": "Over 6 months in 48 treated adults with HIV-associated abdominal fat, daily tesamorelin 2 mg lowered visceral adipose tissue by -34 cm2 versus +8 cm2 on placebo (P=0.005) and reduced liver fat lipid-to-water percentage by a net -2.9% (P=0.003); fasting glucose rose transiently at 2 weeks (+7 mg/dL net) but was not significantly different at 6 months.",
+  "pmid": "25038357",
+  "doi": "10.1001/jama.2014.8334",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

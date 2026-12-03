@@ -5,16 +5,19 @@ import {
   PeptideModel,
   PostModel,
   RegulatoryEntryModel,
+  SitePageModel,
 } from "@/lib/models/index";
 import {
   CONTENT_STATUSES,
   EVIDENCE_GRADES,
   LEGAL_STATUSES,
+  PAGE_CATEGORIES,
   POST_TYPES,
   glossaryTermSchema,
   peptideSchema,
   postSchema,
   regulatoryEntrySchema,
+  sitePageSchema,
 } from "@/lib/schemas/index";
 
 function getMongooseRequiredTopLevelFields(schema: mongoose.Schema): string[] {
@@ -179,5 +182,18 @@ describe("Zod and Mongoose schema agreement", () => {
       PostModel.schema.path("type") as unknown as { enumValues: string[] }
     ).enumValues;
     expect(postTypeEnum).toEqual([...POST_TYPES]);
+  });
+
+  it("keeps SitePage schema aligned with Mongoose", () => {
+    expect(Object.keys(sitePageSchema.shape).sort()).toEqual(
+      [...getMongooseTopLevelFields(SitePageModel.schema)].sort(),
+    );
+
+    const categoryEnum = (
+      SitePageModel.schema.path("category") as unknown as {
+        enumValues: string[];
+      }
+    ).enumValues;
+    expect(categoryEnum).toEqual([...PAGE_CATEGORIES]);
   });
 });

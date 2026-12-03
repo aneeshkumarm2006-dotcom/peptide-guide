@@ -1,0 +1,17 @@
+{
+  "title": "Peptide promotes overcoming of the division limit in human somatic cell",
+  "slug": "epitalon-hayflick-khavinson-2004",
+  "shortName": "Khavinson et al. (2004, Hayflick)",
+  "authors": "Khavinson VKh, Bondarev IE, Butyugov AA, et al.",
+  "journal": "Bull Exp Biol Med",
+  "year": 2004,
+  "type": "In vitro",
+  "sampleSize": "24-week human fetal pulmonary fibroblast cultures",
+  "finding": "Untreated human fetal lung fibroblasts stopped dividing at passage 34, whereas epitalon-treated aging cells elongated telomeres back toward passage-10 lengths and completed 10 extra divisions (to passage 44) beyond the Hayflick limit.",
+  "pmid": "15455129",
+  "doi": "10.1023/b:bebm.0000038164.49947.8c",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

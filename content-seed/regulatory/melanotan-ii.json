@@ -1,0 +1,47 @@
+{
+  "peptide": "melanotan-ii",
+  "slug": "melanotan-ii",
+  "legalStatus": "restricted",
+  "fdaStatus": "Unapproved new drug everywhere; listed on the official compounding safety-risks page under substances previously placed in Category 2 whose nominations were withdrawn, citing immunogenicity, aggregation, peptide-related impurities, and published case reports of melanoma, posterior reversible encephalopathy syndrome (PRES), sympathomimetic toxidrome, and priapism. Subject to repeated public health warnings and enforcement actions against unlicensed tanning injections and nasal sprays.",
+  "approvedBrands": [],
+  "compounding503A": "Not on the statutory 503A bulks list, not a component of an approved drug, and not included in the October 2026 draft HHS 503A enforcement-discretion policy. Previously placed in Category 2 before nomination withdrawal; listed on the official safety-risks page.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for outsourcing-facility compounding.",
+  "compoundingSummary": "Unapproved and restricted; listed on compounding safety-risks page citing melanoma, PRES, sympathomimetic toxidrome, and priapism; subject to health-authority safety warnings",
+  "rxRequired": false,
+  "wadaStatus": "Prohibited at all times (S0, Non-Approved Substances)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA safety-risks page (current as of 22 Apr 2026) lists Melanotan II under bulk drug substances nominated but withdrawn (previously Category 2), citing immunogenicity from aggregation or peptide-related impurities and published serious adverse events including melanoma, posterior reversible encephalopathy syndrome (PRES), sympathomimetic toxidrome, and priapism. FDA has also issued warning letters and enforcement actions against unapproved Melanotan II tanning products.",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    },
+    {
+      "region": "Australia",
+      "note": "The Therapeutic Goods Administration (TGA) classifies melanotan as an unapproved prescription-only substance, warns consumers not to use injectable or nasal-spray melanotan tanning products due to serious safety risks and unknown purity, and conducts border enforcement against illicit imports.",
+      "sourceUrl": "https://www.tga.gov.au/news/blog/dont-risk-using-tanning-products-containing-melanotan"
+    }
+  ],
+  "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+  "sourceTitle": "FDA: Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified unapproved status, compounding safety-risks listing, consumer safety alerts, and WADA S0 prohibition",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Confirmed Melanotan II remains on the compounding safety-risks page citing melanoma, PRES, sympathomimetic toxidrome, and priapism, with no 503A/503B compounding pathway."
+    },
+    {
+      "date": "2026-04-22",
+      "field": "compounding503A",
+      "from": "Active Category 2 safety-risks listing",
+      "to": "Listed under bulk drug substances nominated but withdrawn alongside safety-risk summary",
+      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "summary": "Updated compounding safety-risks page retains Melanotan II serious adverse-event and immunogenicity summary."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

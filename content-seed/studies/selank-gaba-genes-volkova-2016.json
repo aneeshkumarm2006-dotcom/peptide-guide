@@ -1,0 +1,17 @@
+{
+  "title": "Selank Administration Affects the Expression of Some Genes Involved in GABAergic Neurotransmission",
+  "slug": "selank-gaba-genes-volkova-2016",
+  "shortName": "Volkova et al. (2016)",
+  "authors": "Volkova A, Shadrina M, Kolomin T, et al.",
+  "journal": "Front Pharmacol",
+  "year": 2016,
+  "type": "Animal",
+  "sampleSize": "Rats (300 mcg/kg frontal cortex qPCR panel of 84 genes)",
+  "finding": "Selank (300 mcg/kg) altered expression of 45 neurotransmission genes in rat frontal cortex at 1 hour and 22 genes at 3 hours, correlating positively with GABA administration and supporting indirect allosteric modulation of GABAergic signalling.",
+  "pmid": "26924987",
+  "doi": "10.3389/fphar.2016.00031",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

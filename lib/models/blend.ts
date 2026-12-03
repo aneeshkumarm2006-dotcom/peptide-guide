@@ -1,5 +1,7 @@
 import mongoose, { Schema, type Model, type Types } from "mongoose";
 import {
+  BLEND_MAX_COMPONENTS,
+  BLEND_MIN_COMPONENTS,
   CONTENT_STATUSES,
   SLUG_REGEX,
   type ContentStatus,
@@ -21,6 +23,8 @@ export interface BlendDocument {
   components: BlendComponentDocument[];
   commonVialSizes: string[];
   notes: string;
+  combinationEvidence?: string;
+  studies: Types.ObjectId[];
   faqs: FaqItemInput[];
   author: Types.ObjectId | null;
   reviewer: Types.ObjectId | null;
@@ -55,12 +59,16 @@ const blendMongooseSchema = new Schema<BlendDocument>(
       type: [blendComponentSubSchema],
       required: true,
       validate: {
-        validator: (value: BlendComponentDocument[]) => value.length >= 2,
-        message: "A blend must contain at least 2 peptide components",
+        validator: (value: BlendComponentDocument[]) =>
+          value.length >= BLEND_MIN_COMPONENTS &&
+          value.length <= BLEND_MAX_COMPONENTS,
+        message: "A blend must contain 2 to 4 peptide components",
       },
     },
     commonVialSizes: { type: [String], default: [] },
     notes: { type: String, required: true },
+    combinationEvidence: { type: String, trim: true },
+    studies: [{ type: Schema.Types.ObjectId, ref: "Study" }],
     faqs: { type: [faqItemSubSchema], default: [] },
     author: { type: Schema.Types.ObjectId, ref: "Person", default: null },
     reviewer: { type: Schema.Types.ObjectId, ref: "Person", default: null },

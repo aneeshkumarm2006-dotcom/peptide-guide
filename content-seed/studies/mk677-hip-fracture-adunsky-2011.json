@@ -1,0 +1,15 @@
+{
+  "title": "MK-0677 (ibutamoren mesylate) for the treatment of patients recovering from hip fracture: a multicenter, randomized, placebo-controlled phase IIb study",
+  "slug": "mk677-hip-fracture-adunsky-2011",
+  "shortName": "Adunsky et al. (Arch Gerontol Geriatr)",
+  "authors": "Adunsky A, Chandler J, Heyden N, et al.",
+  "journal": "Arch Gerontol Geriatr",
+  "year": 2011,
+  "type": "RCT",
+  "sampleSize": "123",
+  "finding": "In 123 older adults recovering from hip fracture randomised to oral MK-677 25 mg/day (n=62) or placebo (n=61), serum IGF-1 rose by 51.4 ng/mL and gait speed improved modestly while stair-climbing power and most functional endpoints missed significance; the trial was terminated early over a congestive heart failure safety signal.",
+  "pmid": "21067829",
+  "doi": "10.1016/j.archger.2010.10.004",
+  "peptides": ["mk-677"],
+  "sample": false
+}

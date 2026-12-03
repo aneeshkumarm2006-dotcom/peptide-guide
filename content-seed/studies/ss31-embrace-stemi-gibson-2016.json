@@ -1,0 +1,17 @@
+{
+  "title": "EMBRACE STEMI study: a Phase 2a trial to evaluate the safety, tolerability, and efficacy of intravenous MTP-131 on reperfusion injury in patients undergoing primary percutaneous coronary intervention",
+  "slug": "ss31-embrace-stemi-gibson-2016",
+  "shortName": "EMBRACE STEMI (Gibson et al., 2016)",
+  "authors": "Gibson CM, Giugliano RP, Kloner RA, et al.",
+  "journal": "Eur Heart J",
+  "year": 2016,
+  "type": "RCT",
+  "sampleSize": "Anterior STEMI primary PCI phase 2a cohort",
+  "finding": "A 1-hour IV infusion of elamipretide (MTP-131, 0.05 mg/kg/h) before PCI was well tolerated but failed to reduce myocardial infarct size by 72-hour CK-MB AUC (5,570 vs 5,785 ng*h/mL, NS) or improve MRI or clinical outcomes.",
+  "pmid": "26586786",
+  "doi": "10.1093/eurheartj/ehv597",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

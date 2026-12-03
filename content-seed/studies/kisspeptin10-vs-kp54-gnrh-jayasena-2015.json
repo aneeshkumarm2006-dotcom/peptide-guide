@@ -1,0 +1,17 @@
+{
+  "title": "Direct comparison of the effects of intravenous kisspeptin-10, kisspeptin-54 and GnRH on gonadotrophin secretion in healthy men",
+  "slug": "kisspeptin10-vs-kp54-gnrh-jayasena-2015",
+  "shortName": "Jayasena et al. (KP-10 vs KP-54 vs GnRH)",
+  "authors": "Jayasena CN, Abbara A, Narayanaswamy S, et al.",
+  "journal": "Hum Reprod",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "5 healthy men per dosing group",
+  "finding": "3-hour IV infusions (0.1-1.0 nmol/kg/h) of kisspeptin-10 and kisspeptin-54 yielded comparable LH AUC (10.81 vs 14.43 h·IU/L at 1.0 nmol/kg/h), whereas direct pituitary GnRH produced 2- to 3-fold greater LH output (34.06 h·IU/L).",
+  "pmid": "26089302",
+  "doi": "10.1093/humrep/dev143",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

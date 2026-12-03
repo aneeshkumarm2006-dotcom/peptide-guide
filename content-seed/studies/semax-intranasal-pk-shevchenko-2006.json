@@ -1,0 +1,17 @@
+{
+  "title": "[Kinetics of Semax penetration into the brain and blood of rats after its intranasal administration]",
+  "slug": "semax-intranasal-pk-shevchenko-2006",
+  "shortName": "Shevchenko et al. (2006)",
+  "authors": "Shevchenko KV, Nagaev IIu, Alfeeva LIu, et al.",
+  "journal": "Bioorg Khim",
+  "year": 2006,
+  "type": "Animal",
+  "sampleSize": "White rats (50 mcg/kg intranasal [3H]-Semax)",
+  "finding": "Two minutes after 50 mcg/kg intranasal [3H]-Semax, 0.093% of administered radioactivity per gram entered rat brain (80% intact Semax), followed by rapid enzymatic proteolysis leaving Pro-Gly-Pro as the predominant metabolite in blood and brain.",
+  "pmid": "16523722",
+  "doi": "10.1134/s1068162006010055",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

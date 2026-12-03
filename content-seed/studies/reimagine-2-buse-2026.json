@@ -1,0 +1,15 @@
+{
+  "title": "Cagrilintide-semaglutide (CagriSema) versus semaglutide or cagrilintide in people with type 2 diabetes (REIMAGINE 2): a double-blind, randomised, controlled, phase 3 study",
+  "slug": "reimagine-2-buse-2026",
+  "shortName": "REIMAGINE 2 (Buse et al.)",
+  "authors": "Buse JB, Bajaj HS, Dalskov SM, et al.",
+  "journal": "Lancet Diabetes Endocrinol",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "2,713",
+  "finding": "Over 68 weeks in adults with type 2 diabetes and BMI >= 25 (including a cagrilintide 2.4 mg monotherapy arm, n=152), once-weekly cagrilintide-semaglutide 2.4/2.4 mg lowered HbA1c by -1.91 percentage points versus -1.75 with semaglutide 2.4 mg (P=0.0035); adverse events occurred in 82.2% on cagrilintide 2.4 mg alone versus 70.5% on placebo.",
+  "pmid": "42251859",
+  "doi": "10.1016/S2213-8587(26)00125-7",
+  "peptides": ["cagrilintide", "semaglutide"],
+  "sample": false
+}

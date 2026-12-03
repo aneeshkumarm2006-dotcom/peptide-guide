@@ -1,0 +1,17 @@
+{
+  "title": "Double-blind, placebo-controlled evaluation of the safety, pharmacokinetic properties and pharmacodynamic effects of intranasal PT-141, a melanocortin receptor agonist, in healthy males and patients with mild-to-moderate erectile dysfunction",
+  "slug": "pt141-ed-intranasal-diamond-2004",
+  "shortName": "Diamond et al. (Intranasal PT-141 ED)",
+  "authors": "Diamond LE, Earle DC, Rosen RC, et al.",
+  "journal": "Int J Impot Res",
+  "year": 2004,
+  "type": "RCT",
+  "sampleSize": "Healthy men + mild-moderate ED",
+  "finding": "Intranasal PT-141 showed median Tmax 0.50 h and half-life 1.85-2.09 h, triggering significant RigiScan erections above 7 mg (~30 min onset) in healthy men and ED patients, with flushing and nausea as the main adverse events.",
+  "pmid": "14963471",
+  "doi": "10.1038/sj.ijir.3901139",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

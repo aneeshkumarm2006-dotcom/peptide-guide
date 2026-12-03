@@ -1,0 +1,17 @@
+{
+  "title": "Thymosin alpha1 activates dendritic cell tryptophan catabolism and establishes a regulatory environment for balance of inflammation and tolerance",
+  "slug": "ta1-ido-tolerance-romani-2006",
+  "shortName": "Romani et al. (2006)",
+  "authors": "Romani L, Bistoni F, Perruccio K, et al.",
+  "journal": "Blood",
+  "year": 2006,
+  "type": "In vitro",
+  "sampleSize": "Human & murine dendritic cells + transfer assays",
+  "finding": "Showed thymosin alpha-1 activates indoleamine 2,3-dioxygenase (IDO) via TLR9 and type I interferon receptor signalling, inducing IL-10 and regulatory T cells to balance Th1 immune activation against excessive inflammation.",
+  "pmid": "16741252",
+  "doi": "10.1182/blood-2006-02-004762",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

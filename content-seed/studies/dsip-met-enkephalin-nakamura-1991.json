@@ -1,0 +1,17 @@
+{
+  "title": "Characterization of delta-sleep-inducing peptide-evoked release of Met-enkephalin from brain synaptosomes in rats",
+  "slug": "dsip-met-enkephalin-nakamura-1991",
+  "shortName": "Nakamura et al. (1991)",
+  "authors": "Nakamura A, Sakai K, Takahashi Y, et al.",
+  "journal": "J Neurochem",
+  "year": 1991,
+  "type": "In vitro",
+  "sampleSize": "Rat brain synaptosomes (medulla, cortex, hypothalamus, hippocampus)",
+  "finding": "DSIP at 10^-10 to 10^-9 M released Met-enkephalin from rat medullary synaptosomes in a calcium-dependent, tetrodotoxin-insensitive way and increased 45Ca2+ uptake; release also occurred in cortex, hypothalamus, midbrain, hippocampus and thalamus but not striatum, indicating a direct action on enkephalin-containing nerve endings.",
+  "pmid": "1861139",
+  "doi": "10.1111/j.1471-4159.1991.tb08251.x",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

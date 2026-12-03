@@ -1,0 +1,17 @@
+{
+  "title": "Intranasal Oxytocin in Children and Adolescents with Autism Spectrum Disorder",
+  "slug": "oxytocin-soarsb-autism-sikich-2021",
+  "shortName": "SOARS-B (Sikich et al., 2021)",
+  "authors": "Sikich L, Kolevzon A, King BH, et al.",
+  "journal": "N Engl J Med",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "290 children and adolescents (277 MITT)",
+  "finding": "In a 24-week placebo-controlled trial in autism spectrum disorder (target 48 IU/day intranasal), oxytocin produced no difference on ABC-mSW social withdrawal (-3.7 vs -3.5; difference -0.2, P = 0.61) or secondary social and cognitive outcomes.",
+  "pmid": "34644471",
+  "doi": "10.1056/NEJMoa2103583",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

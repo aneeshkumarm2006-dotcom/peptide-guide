@@ -1,0 +1,15 @@
+{
+  "title": "A diet low in FODMAPs reduces symptoms of irritable bowel syndrome",
+  "slug": "ibs-low-fodmap-halmos-2014",
+  "shortName": "Halmos et al. (2014)",
+  "authors": "Halmos EP, Power VA, Shepherd SJ, et al.",
+  "journal": "Gastroenterology",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "30 adults with IBS and 8 healthy controls (crossover)",
+  "finding": "In a controlled 21-day crossover feeding trial, a low-FODMAP diet cut overall gastrointestinal symptom scores by half compared with a typical control diet (22.8 vs 44.9 mm on a 100-mm scale, P < 0.001), reducing bloating, pain, and excess gas across IBS subtypes.",
+  "pmid": "24076059",
+  "doi": "10.1053/j.gastro.2013.09.046",
+  "peptides": [],
+  "sample": false
+}

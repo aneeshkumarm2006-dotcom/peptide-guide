@@ -1,0 +1,17 @@
+{
+  "title": "A comparison of HPLC and bioassay methods for plasma melanotan-II (MT-II) determination: application to a pharmacokinetic study in rats",
+  "slug": "mt2-rat-pk-ugwu-1994",
+  "shortName": "Ugwu et al. (Rat IV pharmacokinetics)",
+  "authors": "Ugwu SO, Blanchard J, Nguyen LD, et al.",
+  "journal": "Biopharm Drug Dispos",
+  "year": 1994,
+  "type": "Animal",
+  "sampleSize": "Rats (0.3 mg/kg IV)",
+  "finding": "HPLC and bioassay measurements after 0.3 mg/kg IV Melanotan II in rats correlated closely (r = 0.90, P < 0.001) and demonstrated biphasic plasma elimination.",
+  "pmid": "7981427",
+  "doi": "10.1002/bdd.2510150505",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

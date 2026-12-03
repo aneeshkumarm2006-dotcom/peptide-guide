@@ -1,0 +1,15 @@
+{
+  "title": "A Randomized, Controlled Trial of Liraglutide for Adolescents with Obesity",
+  "slug": "scale-teens-kelly-2020",
+  "shortName": "SCALE Teens (Kelly et al.)",
+  "authors": "Kelly AS, Auerbach P, Barrientos-Perez M, et al.",
+  "journal": "N Engl J Med",
+  "year": 2020,
+  "type": "RCT",
+  "sampleSize": "251",
+  "finding": "Over 56 weeks in adolescents aged 12 to under 18 with obesity, once-daily liraglutide 3.0 mg plus lifestyle therapy lowered BMI standard-deviation score versus placebo (difference -0.22; P=0.002) and relative body weight by 5.01 percentage points; 10.4% vs 0% stopped for adverse events.",
+  "pmid": "32233338",
+  "doi": "10.1056/NEJMoa1916038",
+  "peptides": ["liraglutide"],
+  "sample": false
+}

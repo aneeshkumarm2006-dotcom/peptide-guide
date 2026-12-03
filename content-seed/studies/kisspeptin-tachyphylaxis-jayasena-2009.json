@@ -1,0 +1,17 @@
+{
+  "title": "Subcutaneous injection of kisspeptin-54 acutely stimulates gonadotropin secretion in women with hypothalamic amenorrhea, but chronic administration causes tachyphylaxis",
+  "slug": "kisspeptin-tachyphylaxis-jayasena-2009",
+  "shortName": "Jayasena et al. (Twice-daily tachyphylaxis)",
+  "authors": "Jayasena CN, Nijher GM, Chaudhri OB, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2009,
+  "type": "RCT",
+  "sampleSize": "10 women with hypothalamic amenorrhoea",
+  "finding": "Twice-daily SC kisspeptin-54 (6.4 nmol/kg) acutely surged LH (+24.0 IU/L) and FSH (+9.1 IU/L) on day 1, but desensitised sharply by day 14 (LH +2.5 IU/L, FSH +0.5 IU/L, P < 0.05) while pituitary GnRH responsiveness remained intact.",
+  "pmid": "19820030",
+  "doi": "10.1210/jc.2009-0406",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

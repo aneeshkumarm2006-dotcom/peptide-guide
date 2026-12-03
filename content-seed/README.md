@@ -18,6 +18,7 @@ Use **one file per document**. File names should match the document's `slug` (fo
 | `comparisons/*.md` | `comparisons` | Markdown + YAML front matter | Markdown body → `body` |
 | `glossary/*.md` | `glossaryTerms` | Markdown + YAML front matter | Markdown body → `body` |
 | `posts/*.md` | `posts` | Markdown + YAML front matter | Markdown body → `body` |
+| `pages/*.md` | `pages` | Markdown + YAML front matter | Markdown body → `body` |
 | `studies/*.json` | `studies` | JSON | — |
 | `regulatory/*.json` | `regulatoryEntries` | JSON | — |
 | `people/*.json` | `people` | JSON | — |
@@ -86,8 +87,13 @@ Four operational collections live in MongoDB and have Zod schemas + Mongoose mod
 | `interactions` | array | No (`[]`) | `{ substance, severity: "avoid"\|"caution"\|"monitor", mechanism, citation? }` |
 | `legalStatus` | LegalStatus | Yes | `"approved"\|"compoundable"\|"research-only"\|"restricted"` |
 | `regulatoryEntry` | slug \| null | No (`null`) | Slug in `regulatory/` |
-| `priceRanges` | array | No (`[]`) | `{ channel, lowUsd, highUsd, unit, notes? }` (no sellers!) |
+| `priceRanges` | array | No (`[]`) | `{ channel, lowUsd, highUsd, unit, notes?, sourceLabel?, sourceUrl? }` (no sellers!). A cost page needs `sourceLabel` or `sourceUrl` on every range |
 | `priceCheckedDate` | ISO date \| null | Conditional | **Required** whenever `priceRanges` is non-empty |
+| `costNotes` | Markdown string | No | Cost explainer copy. `/peptides/{slug}/cost` exists only when this, `priceRanges` and `priceCheckedDate` are all set (see "Stage 12 pages" below) |
+| `costMetaDescription` | string (≤320) | No | Meta description for the cost page |
+| `halfLifeData` | object \| null | No (`null`) | `{ hours, citation, sourceUrl?, pmid?, doi?, notes? }`. Feeds the half-life tool; no object means the peptide is not offered there |
+| `mixedShelfLife` | array | No (`[]`) | `{ condition, days, citation, sourceUrl?, pmid?, doi?, notes? }` per cited storage limit. Feeds the shelf-life tool |
+| `perVialNotes` | array | No (`[]`) | One entry per vial size: `{ vialMg, waterMl?, targetDoseMcg?, syringeType?, metaDescription, notes (Markdown), status }`. See "Stage 12 pages" below |
 | `legalAccessSummary` | string | No | General legal access info only (no named providers) |
 | `goals` | slug[] | No (`[]`) | Slugs in `goals/` |
 | `relatedPeptides` | slug[] | No (`[]`) | Slugs in `peptides/` |
@@ -151,8 +157,10 @@ Body copy here, with `:::takeaways`, `:::callout`, and `{{calculator peptide="se
 | `slug` | slug | Yes | Unique slug |
 | `summary` | string | Yes | Short description |
 | `metaDescription` | string (≤320) | No | Plain meta description |
-| `components` | `{ peptide: slug, mg: number }[]` | Yes | 2–6 peptide refs with positive `mg` |
+| `components` | `{ peptide: slug, mg: number }[]` | Yes | 2–4 peptide refs with positive `mg` (4 is the most the blend maths accepts). Every component's peptide must be published or the page returns 404 |
 | `commonVialSizes` | string[] | No (`[]`) | e.g. `["5 mg + 5 mg (10 mg total)"]` |
+| `combinationEvidence` | string | No | Plain text on what is known about the mix itself. Leave empty when no study tested it: the page then says so |
+| `studies` | slug[] | No (`[]`) | Studies of the combination itself (not of its single ingredients). Slugs in `studies/` |
 | `faqs` | FaqItem[] | No (`[]`) | |
 | `author`, `reviewer` | slug \| null | No (`null`) | |
 | `lastReviewed` | ISO date \| null | No (`null`) | |
@@ -185,6 +193,30 @@ sample: true
 
 Explain how adding diluent affects both peptides in the same vial.
 ```
+
+---
+
+### 2b. Stage 12 pages: cost explainers, per-vial pages, tool data
+
+These pages have no files of their own. They are fields on the peptide (and blend) files above, and each page exists only when its data is complete.
+
+| Page | Where the content lives | Appears when |
+| --- | --- | --- |
+| `/peptides/{slug}/cost` | `costNotes`, `costMetaDescription`, `priceRanges`, `priceCheckedDate` on the peptide | peptide published **and** `costNotes` non-empty **and** at least one price range **and** a checked date |
+| `/tools/reconstitution-calculator/{slug}-{mg}` | one `perVialNotes` entry (decimal sizes use a hyphen: 2.5 mg is `…-2-5`) | peptide published **and** entry `status: published` **and** `notes` has at least 200 words |
+| `/peptides/blends/{slug}` | `blends/<slug>.md` | blend published and every component peptide published |
+| `/tools/half-life-calculator` | `halfLifeData` on each peptide | a peptide appears in the tool only if it has `halfLifeData` |
+| `/tools/shelf-life-calculator` | `mixedShelfLife` on each peptide | a peptide appears in the tool only if it has at least one entry |
+| `/tools/reconstitution-chart` | none (pure maths) | always |
+
+Rules the seed loader and `pnpm content:check` enforce on **published** peptides:
+
+- **Cost page:** `costNotes` starts at `##` (no `#` heading), `costMetaDescription` is set, every price range has `sourceLabel` or `sourceUrl` (a public, non-seller source; a `sourceUrl` must be on an allowed domain, which now includes `medicaid.gov` and `cms.gov` for price data), and the checked date is set. A missing link is only a warning. Prices older than the admin age limit warn. Show prices as ranges, never an offer. No sellers, clinics or pharmacies.
+- **Per-vial entry (status `published`):** `notes` at least 200 words of text specific to that vial size, no `#` heading, `metaDescription` set (≤320 characters). `vialMg` must be unique within the peptide, and two peptides cannot produce the same page slug. An entry with status `draft` or fewer than 200 words publishes nothing and is not an error.
+- **`waterMl`, `targetDoseMcg`, `syringeType`** on a per-vial entry fill in the calculator; otherwise the page uses the peptide's `reconstitutionPreset`, then 2 mL, 250 mcg and U-100.
+- **`halfLifeData` and `mixedShelfLife`** need a `citation` and, where one exists, a `sourceUrl` or PMID or DOI. Add a figure only when a label or study states it. Check it against the source first.
+- **Blend `combinationEvidence` and `studies`:** leave both empty if nothing tested the combination. The page then states that no study was found, so confirm that is true before publishing a blend.
+- Per-vial notes and cost notes support the same Markdown as other bodies. Use plain links to allowed domains for sources; the inline `[^pmid-…]` footnote syntax is only checked in file bodies.
 
 ---
 
@@ -497,6 +529,26 @@ sample: true
 
 Body content here.
 ```
+
+---
+
+### 9b. `pages` (`content-seed/pages/<slug>.md`)
+
+Editorial copy for trust, legal, and utility pages (`/about`, `/methodology`, `/editorial-policy`, `/medical-disclaimer`, `/privacy`, `/terms`, `/faq`), editable via `/admin/pages`.
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| `title` | string | Yes | Page H1 |
+| `slug` | slug | Yes | Route slug (e.g. `about`, `methodology`, `privacy`) |
+| `eyebrow` | string (≤80) | No | Mono eyebrow label |
+| `subtitle` | string | Yes | Lead paragraph below H1 |
+| `metaDescription` | string (≤320) | No | Plain meta description |
+| `category` | `"trust"\|"legal"\|"utility"` | No (`"trust"`) | Page grouping in admin |
+| `faqs` | FaqItem[] | No (`[]`) | Structured FAQ entries (used on `/faq`) |
+| `legalReviewStatus` | string \| null | No (`null`) | Internal flag (e.g. `"Draft pending legal review"`); never rendered on public pages |
+| `status` | `"draft"\|"published"` | No (`"published"`) | |
+| `sample` | boolean | No (`false`) | |
+| *(Markdown body)* | string | Yes | Mapped to `body` |
 
 ---
 

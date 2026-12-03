@@ -2,17 +2,17 @@
   "peptide": "mk-677",
   "slug": "mk-677",
   "legalStatus": "restricted",
-  "fdaStatus": "Unapproved small-molecule drug substance (ibutamoren mesylate); listed in Category 2 for both 503A and 503B compounding due to significant safety risks, including a congestive heart failure signal in an earlier hip-fracture trial.",
+  "fdaStatus": "Unapproved small-molecule drug substance (ibutamoren mesylate); placed in active Category 2 for both 503A and 503B compounding due to significant safety risks, citing early termination of a randomised hip-fracture trial over a potential congestive heart failure signal.",
   "approvedBrands": [],
-  "compounding503A": "Category 2 (significant safety risks identified; added 29 September 2023). Not eligible for 503A compounding.",
-  "compounding503B": "Category 2 (significant safety risks identified; added 29 December 2022). Not eligible for 503B compounding.",
-  "compoundingSummary": "Restricted (Category 2 for 503A and 503B; congestive heart failure safety signal cited)",
+  "compounding503A": "Active Category 2 (significant safety risks identified; added 29 September 2023 and retained on the 14 May 2026 503A nominated categories PDF and 22 April 2026 safety-risks page). Not eligible for 503A compounding and excluded from the October 2026 draft HHS policy.",
+  "compounding503B": "Active Category 2 (significant safety risks identified; added 29 December 2022 and retained on the 21 March 2025 503B nominated categories PDF). Not eligible for 503B compounding.",
+  "compoundingSummary": "Restricted (active Category 2 for both 503A and 503B; congestive heart failure safety signal cited)",
   "rxRequired": false,
-  "wadaStatus": "Prohibited (S2, Growth Hormone Secretagogues)",
+  "wadaStatus": "Prohibited at all times (S2.2.4, Growth Hormone Secretagogues and Mimetics)",
   "countryNotes": [
     {
       "region": "United States",
-      "note": "Listed as Ibutamoren mesylate under active Category 2 for 503A (29 Sep 2023) and 503B (29 Dec 2022) on the FDA compounding safety-risks page due to potential congestive heart failure risk.",
+      "note": "FDA lists Ibutamoren mesylate in active Category 2 for 503A (29 Sep 2023; retained on 14 May 2026 503A categories PDF) and 503B (29 Dec 2022; retained on 21 Mar 2025 503B categories PDF) on the compounding safety-risks page (current as of 22 Apr 2026), citing early termination of a hip-fracture RCT due to a potential congestive heart failure safety signal.",
       "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
     }
   ],
@@ -21,22 +21,30 @@
   "checkedDate": "2026-12-03",
   "changeLog": [
     {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Sample baseline check",
+      "to": "Verified active Category 2 status across 503A (May 2026 PDF), 503B (Mar 2025 PDF), safety-risks page (Apr 2026), and WADA S2.2.4",
+      "sourceUrl": "https://www.fda.gov/media/94155/download?attachment",
+      "summary": "Confirmed Ibutamoren mesylate remains in active Category 2 for both 503A and 503B compounding and is excluded from the October 2026 draft HHS policy."
+    },
+    {
       "date": "2026-04-22",
       "field": "checkedDate",
       "from": "Category 2 active listing",
       "to": "Confirmed active Category 2 (503A and 503B) on updated safety-risks page",
       "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
-      "summary": "Ibutamoren mesylate remains listed under active Category 2 for both 503A and 503B compounding."
+      "summary": "Ibutamoren mesylate remains listed under active Category 2 for both 503A and 503B compounding citing congestive heart failure risk."
     },
     {
       "date": "2023-09-29",
       "field": "compounding503A",
       "from": "Nominated under 503A",
       "to": "Placed in Category 2 for 503A compounding over congestive heart failure safety risks",
-      "sourceUrl": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
-      "summary": "Added to Category 2 for 503A alongside existing 503B Category 2 placement (29 Dec 2022)."
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Added to active Category 2 for 503A alongside existing 503B Category 2 placement (29 Dec 2022)."
     }
   ],
   "status": "published",
-  "sample": true
+  "sample": false
 }

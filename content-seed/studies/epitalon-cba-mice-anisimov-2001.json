@@ -1,0 +1,17 @@
+{
+  "title": "Effect of synthetic thymic and pineal peptides on biomarkers of ageing, survival and spontaneous tumour incidence in female CBA mice",
+  "slug": "epitalon-cba-mice-anisimov-2001",
+  "shortName": "Anisimov et al. (2001, CBA mice)",
+  "authors": "Anisimov VN, Khavinson VK, Mikhalski AI, et al.",
+  "journal": "Mech Ageing Dev",
+  "year": 2001,
+  "type": "Animal",
+  "sampleSize": "50 female CBA mice per group",
+  "finding": "Monthly 5-day subcutaneous epitalon (0.1 mcg/mouse from age 6 months) increased mean survival by 5.3% (P < 0.05) and maximum lifespan by 10 months in female CBA mice while slowing oestrus aging and reducing spontaneous lung adenomas.",
+  "pmid": "11163623",
+  "doi": "10.1016/s0047-6374(00)00184-6",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

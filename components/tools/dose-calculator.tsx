@@ -204,6 +204,7 @@ export function DoseCalculator() {
 
   return (
     <section
+      data-calculator-root="true"
       aria-label="Dose-to-units calculator instrument"
       className="print-card card-surface overflow-hidden p-4 sm:p-6"
     >

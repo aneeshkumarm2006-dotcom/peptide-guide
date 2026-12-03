@@ -1,0 +1,17 @@
+{
+  "title": "Impact of exogenous nicotinamide adenine dinucleotide and its precursors supplementation in adults with heart failure: a systematic review and meta-analysis of randomized controlled trials",
+  "slug": "nad-hf-meta-hamzah-2026",
+  "shortName": "Hamzah et al. (2026)",
+  "authors": "Hamzah KA, Kurmasha YH, Elshabrawi MN, et al.",
+  "journal": "Eur J Clin Pharmacol",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "4 heart-failure RCTs (387 patients)",
+  "finding": "Across four randomised trials of IV NAD+ or oral nicotinamide riboside in symptomatic heart failure, pooled analyses showed no significant reduction in HF hospitalisation (RR 0.63, P = 0.10), all-cause mortality (RR 0.51, P = 0.45), LVEF, or NT-proBNP, while serum creatinine rose significantly (+7.46 mcmol/L, P = 0.005).",
+  "pmid": "43040090",
+  "doi": "10.1007/s00228-026-04202-8",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

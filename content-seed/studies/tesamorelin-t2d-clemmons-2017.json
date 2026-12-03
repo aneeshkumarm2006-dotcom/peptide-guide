@@ -1,0 +1,15 @@
+{
+  "title": "Safety and metabolic effects of tesamorelin, a growth hormone-releasing factor analogue, in patients with type 2 diabetes: A randomized, placebo-controlled trial",
+  "slug": "tesamorelin-t2d-clemmons-2017",
+  "shortName": "Clemmons et al. (PLoS One)",
+  "authors": "Clemmons DR, Miller S, Mamputu JC",
+  "journal": "PLoS One",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "53",
+  "finding": "In a 12-week placebo-controlled trial of 53 adults with type 2 diabetes receiving 1 mg or 2 mg daily tesamorelin, relative insulin response to oral glucose, fasting glucose, and HbA1c did not differ significantly from placebo, while total and non-HDL cholesterol fell modestly on 2 mg.",
+  "pmid": "28617838",
+  "doi": "10.1371/journal.pone.0179538",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

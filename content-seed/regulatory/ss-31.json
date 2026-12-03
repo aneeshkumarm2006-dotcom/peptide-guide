@@ -1,0 +1,44 @@
+{
+  "peptide": "ss-31",
+  "slug": "ss-31",
+  "legalStatus": "approved",
+  "fdaStatus": "Granted Accelerated Approval as Forzinity (elamipretide hydrochloride injection, NDA 215244, approved 19 Sep 2025; 280 mg/3.5 mL [80 mg/mL] single-patient-use subcutaneous vial) to improve muscle strength in adult and paediatric patients with Barth syndrome weighing at least 30 kg, based on knee extensor muscle strength as an intermediate clinical endpoint. Continued approval is contingent on confirmatory trial verification. Not approved for primary mitochondrial myopathy, heart failure, dry age-related macular degeneration, or general aging.",
+  "approvedBrands": [
+    "Forzinity"
+  ],
+  "compounding503A": "Not on the 503A bulks list. Because elamipretide is the active ingredient of a commercially available approved drug (Forzinity, NDA 215244), routine compounding of essentially a copy of the commercial product is not permitted outside narrow patient-specific statutory exceptions.",
+  "compounding503B": "Not on the 503B bulks list and not eligible for routine outsourcing-facility compounding while the approved commercial product is not in official shortage.",
+  "compoundingSummary": "Approved prescription medicine under Accelerated Approval for Barth syndrome (Forzinity, NDA 215244); routine compounding of copies is not permitted",
+  "rxRequired": true,
+  "wadaStatus": "Not prohibited on the 2026 WADA Prohibited List (not listed in S1-S9; approved prescription medicine as Forzinity, though athletes should avoid unregulated SS-31 research vials due to contamination and strict liability)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA granted Accelerated Approval to Forzinity (elamipretide hydrochloride subcutaneous injection, NDA 215244, Stealth BioTherapeutics Inc.) on 19 Sep 2025 for Barth syndrome in patients >=30 kg (DailyMed SPL updated 11 Nov 2026).",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215244"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215244",
+  "sourceTitle": "Drugs@FDA: Forzinity (Elamipretide Hydrochloride, NDA 215244)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified NDA 215244 active Accelerated Approval, Nov 2026 DailyMed SPL, and 2026 WADA non-prohibited status",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=146bf34c-76f2-48db-ac07-fb29cce2cd75",
+      "summary": "Confirmed current Forzinity 280 mg/3.5 mL (80 mg/mL) prescribing information, neonatal benzyl alcohol warning, and severe renal impairment 20 mg dose cap."
+    },
+    {
+      "date": "2025-09-19",
+      "field": "legalStatus",
+      "from": "Investigational peptide (SS-31 / elamipretide / MTP-131)",
+      "to": "Approved prescription medicine under Accelerated Approval (Forzinity, NDA 215244)",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215244s000lbl.pdf",
+      "summary": "Initial Accelerated Approval as the first therapy for Barth syndrome (patients >=30 kg) based on knee extensor muscle strength improvements in the TAZPOWER open-label extension, pending confirmatory trial verification."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

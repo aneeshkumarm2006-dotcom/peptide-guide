@@ -1,0 +1,17 @@
+{
+  "title": "Augmentation of influenza antibody response in elderly men by thymosin alpha one. A double-blind placebo-controlled clinical study",
+  "slug": "ta1-flu-vaccine-gravenstein-1989",
+  "shortName": "Gravenstein et al. (1989)",
+  "authors": "Gravenstein S, Duthie EH, Miller BA, et al.",
+  "journal": "J Am Geriatr Soc",
+  "year": 1989,
+  "type": "RCT",
+  "sampleSize": "90 older men (85 analysed; ages 65-99)",
+  "finding": "Double-blind placebo-controlled trial administering 900 mcg/m2 SC thymosin alpha-1 twice weekly for eight doses alongside trivalent influenza vaccine evaluated four-fold ELISA antibody seroconversion in older men with zero observed drug toxicity.",
+  "pmid": "2642497",
+  "doi": "10.1111/j.1532-5415.1989.tb01561.x",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

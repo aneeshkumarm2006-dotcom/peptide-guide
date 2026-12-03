@@ -8,6 +8,8 @@ import { RegulatoryEntryModel } from "@/lib/models/regulatory-entry";
 import { PersonModel } from "@/lib/models/person";
 import { GlossaryTermModel } from "@/lib/models/glossary-term";
 import { PostModel } from "@/lib/models/post";
+import { SitePageModel } from "@/lib/models/page";
+import { AlternativeModel } from "@/lib/models/alternative";
 import {
   AdminModel,
   CorrectionModel,
@@ -26,6 +28,8 @@ export * from "@/lib/models/regulatory-entry";
 export * from "@/lib/models/person";
 export * from "@/lib/models/glossary-term";
 export * from "@/lib/models/post";
+export * from "@/lib/models/page";
+export * from "@/lib/models/alternative";
 export * from "@/lib/models/operations";
 
 /** All 14 primary collections + TTL rate-limit collection, used to ensure indexes. */
@@ -40,6 +44,8 @@ export const ALL_MODELS: readonly Model<any>[] = [
   PersonModel,
   GlossaryTermModel,
   PostModel,
+  SitePageModel,
+  AlternativeModel,
   CorrectionModel,
   MessageModel,
   SubscriberModel,

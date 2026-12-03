@@ -1,0 +1,17 @@
+{
+  "title": "Synthetic melanotropic peptide initiates erections in men with psychogenic erectile dysfunction: double-blind, placebo controlled crossover study",
+  "slug": "mt2-psychogenic-ed-wessells-1998",
+  "shortName": "Wessells et al. (Psychogenic ED RCT)",
+  "authors": "Wessells H, Fuciarelli K, Hansen J, et al.",
+  "journal": "J Urol",
+  "year": 1998,
+  "type": "RCT",
+  "sampleSize": "10 men",
+  "finding": "In a double-blind crossover trial at 0.025 mg/kg SC, Melanotan II triggered clinically apparent erections in 8 of 10 men with psychogenic ED (38.0 vs 3.0 min tip rigidity >80%, P = 0.0045) alongside transient nausea, yawning/stretching, and appetite loss.",
+  "pmid": "9679884",
+  "doi": null,
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

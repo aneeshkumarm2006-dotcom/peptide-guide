@@ -1,0 +1,17 @@
+{
+  "title": "Antimicrobial peptide LL-37 and its truncated forms, GI-20 and GF-17, exert spermicidal effects and microbicidal activity against Neisseria gonorrhoeae",
+  "slug": "ll37-spermicidal-kiattiburut-2018",
+  "shortName": "Kiattiburut et al. (Spermicidal fragments)",
+  "authors": "Kiattiburut W, Zhi R, Lee SG, et al.",
+  "journal": "Hum Reprod",
+  "year": 2018,
+  "type": "Animal",
+  "sampleSize": "Mouse & human sperm (>=3 donors)",
+  "finding": "Confirmed LL-37 and its truncated fragments GI-20 and GF-17 permeabilised mouse and human sperm membranes, blocked mouse in-vitro and in-vivo fertilisation, and killed Neisseria gonorrhoeae in vitro.",
+  "pmid": "30357408",
+  "doi": "10.1093/humrep/dey315",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

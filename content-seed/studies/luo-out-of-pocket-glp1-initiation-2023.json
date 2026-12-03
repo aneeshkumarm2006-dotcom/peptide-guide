@@ -1,0 +1,15 @@
+{
+  "title": "Evaluation of Out-of-Pocket Costs and Treatment Intensification With an SGLT2 Inhibitor or GLP-1 RA in Patients With Type 2 Diabetes and Cardiovascular Disease",
+  "slug": "luo-out-of-pocket-glp1-initiation-2023",
+  "shortName": "Luo et al. (JAMA Netw Open)",
+  "authors": "Luo J, Feldman R, Callaway Kim K, et al.",
+  "journal": "JAMA Netw Open",
+  "year": 2023,
+  "type": "Observational",
+  "sampleSize": "80,807 adults",
+  "finding": "In 80,807 older adults with type 2 diabetes and established cardiovascular disease who were taking metformin, those in plans with the highest quartile of out-of-pocket cost were 13% less likely to start a GLP-1 receptor agonist (adjusted hazard ratio 0.87) and 20% less likely to start an SGLT2 inhibitor than those in the lowest quartile.",
+  "pmid": "37307000",
+  "doi": "10.1001/jamanetworkopen.2023.17886",
+  "peptides": [],
+  "sample": false
+}

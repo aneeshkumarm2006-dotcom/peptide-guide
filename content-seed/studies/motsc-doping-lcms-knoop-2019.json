@@ -1,0 +1,17 @@
+{
+  "title": "Development of a mass spectrometry based detection method for the mitochondrion-derived peptide MOTS-c in plasma samples for doping control purposes",
+  "slug": "motsc-doping-lcms-knoop-2019",
+  "shortName": "Knoop et al. (2019)",
+  "authors": "Knoop A, Thomas A, Thevis M",
+  "journal": "Rapid Commun Mass Spectrom",
+  "year": 2019,
+  "type": "In vitro",
+  "sampleSize": "Human whole-blood incubation + 20 healthy plasma controls",
+  "finding": "Validated a WADA-ISL LC/MS plasma assay detecting MOTS-c down to 100 pg/mL alongside four rapid blood degradation metabolites and two oxidation products, and found commercial ELISA endogenous readings (45.9-218.5 ng/mL) could not be confirmed by LC/MS.",
+  "pmid": "30394592",
+  "doi": "10.1002/rcm.8337",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

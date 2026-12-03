@@ -1,0 +1,15 @@
+{
+  "title": "Dissection of the anti-inflammatory effect of the core and C-terminal (KPV) alpha-melanocyte-stimulating hormone peptides",
+  "slug": "kpv-peritonitis-getting-2003",
+  "shortName": "Getting et al. (J Pharmacol Exp Ther)",
+  "authors": "Getting SJ, Schiöth HB, Perretti M",
+  "journal": "J Pharmacol Exp Ther",
+  "year": 2003,
+  "type": "Animal",
+  "sampleSize": "Wild-type & MC1R-mutant mice",
+  "finding": "Systemic KPV reduced neutrophil accumulation in murine crystal-induced and IL-1beta-induced peritonitis even in mice lacking functional MC1 receptors and in the presence of an MC3/MC4 antagonist (SHU9119), without raising macrophage cAMP, indicating action independent of classic melanocortin receptors.",
+  "pmid": "12750433",
+  "doi": "10.1124/jpet.103.051623",
+  "peptides": ["kpv"],
+  "sample": false
+}

@@ -5,9 +5,11 @@ import type {
   GlossaryTermInput,
   GoalInput,
   PeptideInput,
+  PerVialNote,
   PersonInput,
   PostInput,
   RegulatoryEntryInput,
+  SitePageInput,
 } from "@/lib/schemas/index";
 import type { PrePublishDocumentInput } from "@/lib/admin/pre-publish";
 
@@ -30,10 +32,17 @@ export function peptideToChecklistInput(
       data.mechanism,
       data.evidenceSummary,
       data.legalAccessSummary,
+      data.costNotes,
+      ...(data.perVialNotes ?? []).map((entry) => entry.notes),
       ...(data.keyTakeaways ?? []),
       ...(data.contraindications ?? []),
     ],
-    sourceUrls: (data.labelDoses ?? []).map((d) => d.sourceUrl),
+    sourceUrls: [
+      ...(data.labelDoses ?? []).map((d) => d.sourceUrl),
+      ...(data.priceRanges ?? []).map((range) => range.sourceUrl),
+      data.halfLifeData?.sourceUrl,
+      ...(data.mixedShelfLife ?? []).map((item) => item.sourceUrl),
+    ],
     faqs: data.faqs ?? [],
     reviewer: data.reviewer ?? null,
     lastReviewed: data.lastReviewed ?? null,
@@ -45,6 +54,43 @@ export function peptideToChecklistInput(
   };
 }
 
+/**
+ * The cost explainer for one peptide, checked on its own: it has its own copy,
+ * meta description and price sources, separate from the profile page.
+ */
+export function costToChecklistInput(
+  data: Partial<PeptideInput>,
+): PrePublishDocumentInput {
+  return {
+    entityType: "cost",
+    title: data.name ? `${data.name} cost` : "",
+    metaDescription: data.costMetaDescription ?? "",
+    markdown: data.costNotes ?? "",
+    sourceUrls: (data.priceRanges ?? []).map((range) => range.sourceUrl),
+    priceRanges: data.priceRanges ?? [],
+    priceCheckedDate: data.priceCheckedDate ?? null,
+    reviewer: data.reviewer ?? null,
+    lastReviewed: data.lastReviewed ?? null,
+  };
+}
+
+/** One per-vial page: the entry's notes must stand on their own at 200 words or more. */
+export function perVialToChecklistInput(
+  peptide: Partial<PeptideInput>,
+  entry: Partial<PerVialNote>,
+): PrePublishDocumentInput {
+  return {
+    entityType: "per-vial",
+    title: peptide.name
+      ? `${peptide.name} ${entry.vialMg ?? ""} mg vial`.trim()
+      : "",
+    metaDescription: entry.metaDescription ?? "",
+    markdown: entry.notes ?? "",
+    reviewer: peptide.reviewer ?? null,
+    lastReviewed: peptide.lastReviewed ?? null,
+  };
+}
+
 export function blendToChecklistInput(
   data: Partial<BlendInput>,
 ): PrePublishDocumentInput {
@@ -53,7 +99,7 @@ export function blendToChecklistInput(
     title: data.name ?? "",
     metaDescription: data.metaDescription ?? "",
     markdown: data.notes ?? "",
-    additionalProse: [data.summary],
+    additionalProse: [data.summary, data.combinationEvidence],
     faqs: data.faqs ?? [],
     reviewer: data.reviewer ?? null,
     lastReviewed: data.lastReviewed ?? null,
@@ -124,6 +170,20 @@ export function postToChecklistInput(
     reviewer: data.reviewer ?? null,
     lastReviewed: data.lastReviewed ?? null,
     requiredSections: [{ label: "Dek", value: data.dek }],
+  };
+}
+
+export function pageToChecklistInput(
+  data: Partial<SitePageInput>,
+): PrePublishDocumentInput {
+  return {
+    entityType: "pages",
+    title: data.title ?? "",
+    metaDescription: data.metaDescription ?? "",
+    markdown: data.body ?? "",
+    additionalProse: [data.subtitle, data.eyebrow],
+    faqs: data.faqs ?? [],
+    requiredSections: [{ label: "Subtitle", value: data.subtitle }],
   };
 }
 

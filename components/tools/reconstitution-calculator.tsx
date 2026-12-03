@@ -90,9 +90,35 @@ const QUERY_OPTIONS = {
   clearOnDefault: true,
 };
 
+/**
+ * Starting figures for a page that opens the calculator already filled in
+ * (per-vial pages, blend profiles). A link's own parameters still win, and
+ * Reset returns to these figures.
+ */
+export interface ReconstitutionCalculatorInitial {
+  /** Single-vial figures. */
+  single?: {
+    /** Name shown on the printed card. */
+    label?: string;
+    vialMg: number;
+    waterMl: number;
+    targetDoseMcg: number;
+    syringeType: SyringeType;
+  };
+  /** Opens in blend mode with these components. */
+  blend?: {
+    rows: readonly { label: string; vialMg: number }[];
+    waterMl: number;
+    /** The anchor (first) component's dose, in mcg. */
+    anchorDoseMcg: number;
+    syringeType: SyringeType;
+  };
+}
+
 export interface ReconstitutionCalculatorProps {
   presets: readonly PeptideCalculatorPresetDTO[];
   blendPresets?: readonly BlendSummaryDTO[];
+  initial?: ReconstitutionCalculatorInitial;
 }
 
 interface DraftEdit {
@@ -126,6 +152,7 @@ function serializeBlendNamesParam(
 export function ReconstitutionCalculator({
   presets,
   blendPresets = [],
+  initial,
 }: ReconstitutionCalculatorProps) {
   const [query, setQuery] = useQueryStates(
     reconstitutionQueryParsers,
@@ -133,11 +160,12 @@ export function ReconstitutionCalculator({
   );
   const [draft, setDraft] = useState<DraftEdit | null>(null);
 
-  // Determine active mode: explicit `mode=blend` or presence of `pep` query param
+  // Determine active mode: explicit `mode`, else `pep` in the link, else the page's own default
+  const defaultMode: CalcMode = initial?.blend ? "blend" : "single";
   const activeMode: CalcMode =
-    query.mode === "blend" || (query.mode === null && query.pep !== null)
-      ? "blend"
-      : "single";
+    query.mode ?? (query.pep !== null ? "blend" : defaultMode);
+  const initialSingle = initial?.single ?? null;
+  const initialBlend = initial?.blend ?? null;
 
   // Match optional DB peptide preset from `?peptide=slug`
   const matchedPreset = query.peptide
@@ -162,42 +190,64 @@ export function ReconstitutionCalculator({
   const parsedSingle = parseReconstitutionState(rawParams);
   const parsedBlend = parseBlendState(rawParams);
 
-  // Derive active single-mode values (URL > DB peptide preset > starter example)
+  // A single-vial page's label stays only while its own figures are untouched
+  const initialLabel =
+    initialSingle?.label && query.vial === null ? initialSingle.label : undefined;
+
+  // Figures to use when the link says nothing: a blend page's own mix, then a
+  // matched DB preset, then a single-vial page's figures, then the starter example.
+  const fallback =
+    activeMode === "blend" && initialBlend
+      ? {
+          vial: STARTER_SINGLE.vial,
+          water: String(initialBlend.waterMl),
+          dose: String(initialBlend.anchorDoseMcg),
+          syringe: initialBlend.syringeType,
+        }
+      : matchedPreset
+        ? {
+            vial: String(matchedPreset.vialMg),
+            water: String(matchedPreset.waterMl),
+            dose: String(matchedPreset.targetDoseMcg),
+            syringe: matchedPreset.syringeType,
+          }
+        : initialSingle
+          ? {
+              vial: String(initialSingle.vialMg),
+              water: String(initialSingle.waterMl),
+              dose: String(initialSingle.targetDoseMcg),
+              syringe: initialSingle.syringeType,
+            }
+          : STARTER_SINGLE;
+
+  // Derive active single-mode values (URL > fallback figures)
   const urlVialText =
     parsedSingle.state.vial !== undefined
       ? String(parsedSingle.state.vial)
-      : matchedPreset
-        ? String(matchedPreset.vialMg)
-        : STARTER_SINGLE.vial;
-  const vialUnit: VialUnit =
-    query.vu ?? (matchedPreset ? "mg" : STARTER_SINGLE.vialUnit);
+      : fallback.vial;
+  const vialUnit: VialUnit = query.vu ?? STARTER_SINGLE.vialUnit;
   const urlWaterText =
     parsedSingle.state.water !== undefined
       ? String(parsedSingle.state.water)
-      : matchedPreset
-        ? String(matchedPreset.waterMl)
-        : STARTER_SINGLE.water;
+      : fallback.water;
   const urlDoseText =
     parsedSingle.state.dose !== undefined
       ? String(parsedSingle.state.dose)
-      : matchedPreset
-        ? String(matchedPreset.targetDoseMcg)
-        : STARTER_SINGLE.dose;
-  const doseUnit: AmountUnit =
-    query.du ?? (matchedPreset ? "mcg" : STARTER_SINGLE.doseUnit);
-  const syringe: SyringeType =
-    query.syr ??
-    (matchedPreset ? matchedPreset.syringeType : STARTER_SINGLE.syringe);
+      : fallback.dose;
+  const doseUnit: AmountUnit = query.du ?? STARTER_SINGLE.doseUnit;
+  const syringe: SyringeType = query.syr ?? fallback.syringe;
   const urlFreqText =
     parsedSingle.state.dosesPerWeek !== undefined
       ? String(parsedSingle.state.dosesPerWeek)
       : "";
   const substance: IuSubstanceId | undefined = parsedSingle.state.substance;
 
-  // Derive active blend-mode rows (URL > starter 2-peptide example)
+  // Derive active blend-mode rows (URL > page's own blend > starter 2-peptide example)
   const hasBlendUrlPeptides = query.pep !== null || query.names !== null;
   const urlBlendRows = (
-    hasBlendUrlPeptides ? parsedBlend.state.peptides : STARTER_BLEND_PEPTIDES
+    hasBlendUrlPeptides
+      ? parsedBlend.state.peptides
+      : (initialBlend?.rows ?? STARTER_BLEND_PEPTIDES)
   ).map((item, idx) => ({
     label: item.label ?? (hasBlendUrlPeptides ? "" : `Peptide ${idx + 1}`),
     vialMg:
@@ -269,7 +319,7 @@ export function ReconstitutionCalculator({
     });
 
     void setQuery({
-      mode: null,
+      mode: defaultMode === "single" ? null : "single",
       peptide: nextPeptide,
       vial: serialized.vial ?? null,
       vu: (serialized.vu as VialUnit | undefined) ?? null,
@@ -522,7 +572,7 @@ export function ReconstitutionCalculator({
     const shareUrl = buildCurrentShareUrl();
     if (activeMode === "single" && singleResult) {
       return buildReconstitutionCopyText({
-        peptideName: matchedPreset?.name,
+        peptideName: matchedPreset?.name ?? initialLabel,
         vialValue: vialText,
         vialUnit,
         waterMl: waterText,
@@ -555,6 +605,7 @@ export function ReconstitutionCalculator({
 
   return (
     <section
+      data-calculator-root="true"
       aria-label="Reconstitution calculator instrument"
       className="print-card card-surface overflow-hidden p-4 sm:p-6"
     >
@@ -565,7 +616,9 @@ export function ReconstitutionCalculator({
             ? "Multi-peptide blend vial calculation"
             : matchedPreset
               ? `Preset reference: ${matchedPreset.name}`
-              : "Single-vial reconstitution calculation"
+              : initialLabel
+                ? `Reference: ${initialLabel}`
+                : "Single-vial reconstitution calculation"
         }
       />
 

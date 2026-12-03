@@ -1,0 +1,15 @@
+{
+  "title": "Once daily subcutaneous growth hormone-releasing hormone therapy accelerates growth in growth hormone-deficient children during the first year of therapy. Geref International Study Group",
+  "slug": "sermorelin-geref-thorner-1996",
+  "shortName": "Geref Study Group (Thorner et al.)",
+  "authors": "Thorner M, Rochiccioli P, Colle M, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 1996,
+  "type": "Observational",
+  "sampleSize": "110",
+  "finding": "In an open-label multicentre study of 110 prepubertal children with idiopathic growth hormone deficiency (86 analysed for efficacy), bedtime subcutaneous sermorelin 30 mcg/kg daily increased mean height velocity from 4.1 cm/yr to 8.0 cm/yr at 6 months and 7.2 cm/yr at 12 months without advancing bone age disproportionately or altering fasting glucose.",
+  "pmid": "8772599",
+  "doi": "10.1210/jcem.81.3.8772599",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

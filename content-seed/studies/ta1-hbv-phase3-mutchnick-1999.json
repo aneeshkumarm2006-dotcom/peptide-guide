@@ -1,0 +1,17 @@
+{
+  "title": "Thymosin alpha1 treatment of chronic hepatitis B: results of a phase III multicentre, randomized, double-blind and placebo-controlled study",
+  "slug": "ta1-hbv-phase3-mutchnick-1999",
+  "shortName": "Mutchnick et al. (1999)",
+  "authors": "Mutchnick MG, Lindsay KL, Schiff ER, et al.",
+  "journal": "J Viral Hepat",
+  "year": 1999,
+  "type": "RCT",
+  "sampleSize": "97 adults with HBeAg-positive chronic hepatitis B",
+  "finding": "Phase 3 multicentre double-blind placebo-controlled trial (1.6 mg SC twice weekly for 6 months) missed its primary 12-month complete virological response endpoint (14% vs 4%, P = 0.084; 25% vs 13% including delayed responders, P < 0.11).",
+  "pmid": "10607256",
+  "doi": "10.1046/j.1365-2893.1999.00181.x",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Continued Treatment With Tirzepatide for Maintenance of Weight Reduction in Adults With Obesity: The SURMOUNT-4 Randomized Clinical Trial",
+  "slug": "surmount-4-aronne-2024",
+  "shortName": "SURMOUNT-4 (Aronne et al.)",
+  "authors": "Aronne LJ, Sattar N, Horn DB, et al.",
+  "journal": "JAMA",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "670 (randomised from 783)",
+  "finding": "After losing a mean 20.9% over a 36-week tirzepatide lead-in, participants who continued tirzepatide for 52 weeks lost an additional 5.5% (-25.3% overall) while those switched to placebo regained 14.0% (-9.9% overall; difference -19.4 percentage points; P<0.001).",
+  "pmid": "38078870",
+  "doi": "10.1001/jama.2023.24945",
+  "peptides": ["tirzepatide"],
+  "sample": false
+}

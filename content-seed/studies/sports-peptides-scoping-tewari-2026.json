@@ -1,0 +1,15 @@
+{
+  "title": "Peptide Supplements and Their Therapeutic Applications in Sports Medicine",
+  "slug": "sports-peptides-scoping-tewari-2026",
+  "shortName": "Tewari et al. (Am J Sports Med)",
+  "authors": "Tewari K, Liu TP, Im C, et al.",
+  "journal": "Am J Sports Med",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Scoping review",
+  "finding": "Found that 67% of published musculoskeletal studies across unapproved sports peptides including CJC-1295 and ipamorelin were preclinical animal models, concluding that claimed human recovery and performance benefits remain unsubstantiated while cardiovascular and metabolic risks exist.",
+  "pmid": "42578445",
+  "doi": "10.1177/03635465261464420",
+  "peptides": ["ipamorelin", "cjc-1295-no-dac", "cjc-1295-dac", "bpc-157", "tb-500"],
+  "sample": false
+}

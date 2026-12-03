@@ -1,0 +1,17 @@
+{
+  "title": "Mechanistic insights into the more potent effect of KP-54 compared to KP-10 in vivo",
+  "slug": "kisspeptin-kp54-vs-kp10-bbb-tassigny-2017",
+  "shortName": "d'Anglemont de Tassigny et al. (KP-54 vs KP-10 PK)",
+  "authors": "d'Anglemont de Tassigny X, Jayasena CN, Murphy KG, et al.",
+  "journal": "PLoS One",
+  "year": 2017,
+  "type": "Animal",
+  "sampleSize": "Male mice",
+  "finding": "Measured in-vivo plasma half-lives of ~32 minutes for kisspeptin-54 versus ~4 minutes for kisspeptin-10 in mice, and showed only peripheral kisspeptin-54 activated c-FOS in GnRH neurons behind the blood-brain barrier.",
+  "pmid": "28464043",
+  "doi": "10.1371/journal.pone.0176821",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

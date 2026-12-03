@@ -1,0 +1,17 @@
+{
+  "title": "DSIP in the treatment of withdrawal syndromes from alcohol and opiates",
+  "slug": "dsip-withdrawal-dick-1984",
+  "shortName": "Dick et al. (1984)",
+  "authors": "Dick P, Costa C, Fayolle K, et al.",
+  "journal": "Eur Neurol",
+  "year": 1984,
+  "type": "Observational",
+  "sampleSize": "107 inpatients (47 alcohol, 60 opiate withdrawal)",
+  "finding": "Uncontrolled series of 107 inpatients (47 alcohol, 60 opiate withdrawal) given IV DSIP: clinician-rated symptoms disappeared or improved markedly in 97% of evaluable opiate and 87% of evaluable alcohol patients, anxiety eased more slowly, and tolerance was judged good apart from headaches in a few patients.",
+  "pmid": "6548969",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

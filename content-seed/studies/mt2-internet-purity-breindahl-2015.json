@@ -1,0 +1,17 @@
+{
+  "title": "Identification and characterization by LC-UV-MS/MS of melanotan II skin-tanning products sold illegally on the Internet",
+  "slug": "mt2-internet-purity-breindahl-2015",
+  "shortName": "Breindahl et al. (Online vial assay)",
+  "authors": "Breindahl T, Evans-Brown M, Hindersson P, et al.",
+  "journal": "Drug Test Anal",
+  "year": 2015,
+  "type": "In vitro",
+  "sampleSize": "Vials from 3 online sources",
+  "finding": "LC-UV-MS/MS testing of illicitly sold vials labelled as 10 mg Melanotan II found actual peptide content ranging from only 4.32 to 8.84 mg alongside 4.1% to 5.9% unidentified impurities in two of three sources.",
+  "pmid": "24771717",
+  "doi": "10.1002/dta.1655",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

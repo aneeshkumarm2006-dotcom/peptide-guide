@@ -1,0 +1,17 @@
+{
+  "title": "A review of safety, side-effects and subjective reactions to intranasal oxytocin in human research",
+  "slug": "oxytocin-intranasal-safety-macdonald-2011",
+  "shortName": "MacDonald et al. (2011)",
+  "authors": "MacDonald E, Dadds MR, Brennan JL, et al.",
+  "journal": "Psychoneuroendocrinology",
+  "year": 2011,
+  "type": "Observational",
+  "sampleSize": "38 RCTs (1,529 participants; 79% male)",
+  "finding": "Across 38 intranasal oxytocin research RCTs (18-40 IU), short-term side effects did not differ from placebo and participants could not distinguish active spray from placebo, though three case reports documented adverse reactions with misuse or longer-term use.",
+  "pmid": "21429671",
+  "doi": "10.1016/j.psyneuen.2011.02.015",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

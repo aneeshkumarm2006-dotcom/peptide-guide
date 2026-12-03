@@ -1,0 +1,15 @@
+{
+  "title": "Efficacy of Liraglutide for Weight Loss Among Patients With Type 2 Diabetes: The SCALE Diabetes Randomized Clinical Trial",
+  "slug": "scale-diabetes-davies-2015",
+  "shortName": "SCALE Diabetes (Davies et al.)",
+  "authors": "Davies MJ, Bergenstal R, Bode B, et al.",
+  "journal": "JAMA",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "846",
+  "finding": "Over 56 weeks in adults with overweight or obesity and type 2 diabetes, once-daily liraglutide produced mean weight loss of 6.0% (6.4 kg) at 3.0 mg and 4.7% (5.0 kg) at 1.8 mg versus 2.0% (2.2 kg) with placebo (P<0.001 for both), with 54.3% (3.0 mg) and 40.4% (1.8 mg) losing at least 5% versus 21.4% on placebo.",
+  "pmid": "26284720",
+  "doi": "10.1001/jama.2015.9676",
+  "peptides": ["liraglutide"],
+  "sample": false
+}

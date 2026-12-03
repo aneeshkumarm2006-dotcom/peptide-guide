@@ -1,0 +1,15 @@
+{
+  "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials",
+  "slug": "exercise-depression-noetel-2024",
+  "shortName": "Noetel et al. (2024)",
+  "authors": "Noetel M, Sanders T, Gallardo-Gómez D, et al.",
+  "journal": "BMJ",
+  "year": 2024,
+  "type": "RCT",
+  "sampleSize": "218 RCTs (14,170 participants)",
+  "finding": "Compared with active controls, moderate reductions in depressive symptoms occurred with walking or jogging (Hedges g -0.62), yoga (g -0.55), strength training (g -0.49), and mixed aerobic exercise (g -0.43), with larger effects at higher prescribed intensity and strongest acceptability for yoga and strength training.",
+  "pmid": "38355154",
+  "doi": "10.1136/bmj-2023-075847",
+  "peptides": [],
+  "sample": false
+}

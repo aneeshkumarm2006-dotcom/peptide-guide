@@ -1,0 +1,17 @@
+{
+  "title": "A Pilot Study Investigating Changes in the Human Plasma and Urine NAD+ Metabolome During a 6 Hour Intravenous Infusion of NAD",
+  "slug": "nad-iv-pk-grant-2019",
+  "shortName": "Grant et al. (2019)",
+  "authors": "Grant R, Berg J, Mestayer R, et al.",
+  "journal": "Front Aging Neurosci",
+  "year": 2019,
+  "type": "Observational",
+  "sampleSize": "Pilot human IV infusion cohort",
+  "finding": "During a 6-hour 3 mcmol/min IV NAD+ infusion, plasma NAD+ and breakdown metabolites (NAM, NMN, ADPR, MeNAM) showed no measurable rise during the first 2 hours, indicating rapid plasma clearance and enzymatic cleavage, with increased urinary NAD+ and methylnicotinamide excretion detected at 6 hours.",
+  "pmid": "31572171",
+  "doi": "10.3389/fnagi.2019.00257",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

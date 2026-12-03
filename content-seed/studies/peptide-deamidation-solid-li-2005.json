@@ -1,0 +1,15 @@
+{
+  "title": "Effects of sucrose and mannitol on asparagine deamidation rates of model peptides in solution and in the solid state",
+  "slug": "peptide-deamidation-solid-li-2005",
+  "shortName": "Li et al. (J Pharm Sci)",
+  "authors": "Li B, O'Meara MH, Lubach JW, et al.",
+  "journal": "J Pharm Sci",
+  "year": 2005,
+  "type": "In vitro",
+  "sampleSize": "2 model peptides (GQNGG, VYPNGA) tested at 50 C in solution vs lyophilized solids",
+  "finding": "At 50 C, two model peptides lost asparagine (deamidated) 2- to 80-fold more slowly in freeze-dried sucrose or mannitol solids than in 5% solutions of the same sugars; sucrose protected better than mannitol.",
+  "pmid": "15986465",
+  "doi": "10.1002/jps.20372",
+  "peptides": [],
+  "sample": false
+}

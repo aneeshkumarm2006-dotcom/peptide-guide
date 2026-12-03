@@ -1,0 +1,17 @@
+{
+  "title": "Intravenous infusion of nicotinamide adenine dinucleotide (NAD+) versus nicotinamide riboside (NR): a retrospective tolerability pilot study in a real-world setting",
+  "slug": "nad-iv-vs-nr-reyna-2026",
+  "shortName": "Reyna et al. (2026)",
+  "authors": "Reyna K, Heinzen G, Patel N, et al.",
+  "journal": "Front Aging",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Retrospective real-world IV cohort (500 mg/day x 4 days)",
+  "finding": "Direct 500 mg IV NAD+ over four consecutive days caused moderate-to-severe gastrointestinal symptoms, increased heart rate, and chest pressure requiring much longer infusions (mean 97 min vs 37 min for IV nicotinamide riboside) and lowered HDL-C at 30 days, with no significant changes in ALT, AST, hsCRP, BUN/creatinine, or TSH.",
+  "pmid": "41704678",
+  "doi": "10.3389/fragi.2026.1652582",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

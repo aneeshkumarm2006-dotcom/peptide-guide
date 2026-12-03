@@ -1,0 +1,15 @@
+{
+  "title": "Orally Targeted Delivery of Tripeptide KPV via Hyaluronic Acid-Functionalized Nanoparticles Efficiently Alleviates Ulcerative Colitis",
+  "slug": "kpv-nanoparticles-colitis-xiao-2017",
+  "shortName": "Xiao et al. (Mol Ther)",
+  "authors": "Xiao B, Xu Z, Viennois E, et al.",
+  "journal": "Mol Ther",
+  "year": 2017,
+  "type": "Animal",
+  "sampleSize": "Mouse ulcerative colitis model",
+  "finding": "Encapsulating KPV inside hyaluronic acid-functionalised polymeric nanoparticles (~272 nm) within a chitosan/alginate oral hydrogel delivered KPV selectively to inflamed colonic epithelial cells and macrophages in mice, downregulating TNF-alpha and protecting colonic mucosa.",
+  "pmid": "28143741",
+  "doi": "10.1016/j.ymthe.2016.11.020",
+  "peptides": ["kpv"],
+  "sample": false
+}

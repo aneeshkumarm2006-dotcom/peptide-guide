@@ -1,5 +1,6 @@
 import type { Types } from "mongoose";
 import {
+  AlternativeModel,
   BlendModel,
   ComparisonModel,
   CorrectionModel,
@@ -10,6 +11,7 @@ import {
   PostModel,
   RedirectModel,
   RegulatoryEntryModel,
+  SitePageModel,
   StudyModel,
   ensureAllModelIndexes,
 } from "@/lib/models/index";
@@ -28,6 +30,8 @@ export interface SeedSummary {
   comparisons: number;
   glossary: number;
   posts: number;
+  pages: number;
+  alternatives: number;
   corrections: number;
   redirects: number;
 }
@@ -205,6 +209,14 @@ export async function upsertSeedDataset(
     );
   }
 
+  for (const { data } of dataset.pages) {
+    await SitePageModel.findOneAndUpdate(
+      { slug: data.slug },
+      { $set: data },
+      { upsert: true, returnDocument: "after", runValidators: true },
+    );
+  }
+
   for (const { data } of dataset.corrections) {
     await CorrectionModel.findOneAndUpdate(
       { slug: data.slug },
@@ -266,6 +278,9 @@ export async function upsertSeedDataset(
         $set: {
           ...data,
           components,
+          studies: data.studies.map((studySlug) =>
+            resolveRequiredRef(studySlug, studyMap, "study", filePath, "studies"),
+          ),
           author: resolveRef(data.author, personMap, "person", filePath, "author"),
           reviewer: resolveRef(
             data.reviewer,
@@ -312,6 +327,21 @@ export async function upsertSeedDataset(
           ),
         },
       },
+      { upsert: true, returnDocument: "after", runValidators: true },
+    );
+  }
+
+  for (const { filePath, data } of dataset.alternatives) {
+    const peptideId = resolveRequiredRef(
+      data.peptide,
+      peptideMap,
+      "peptide",
+      filePath,
+      "peptide",
+    );
+    await AlternativeModel.findOneAndUpdate(
+      { peptide: peptideId },
+      { $set: { ...data, peptide: peptideId } },
       { upsert: true, returnDocument: "after", runValidators: true },
     );
   }
@@ -502,6 +532,8 @@ export async function upsertSeedDataset(
     comparisons: dataset.comparisons.length,
     glossary: dataset.glossary.length,
     posts: dataset.posts.length,
+    pages: dataset.pages.length,
+    alternatives: dataset.alternatives.length,
     corrections: dataset.corrections.length,
     redirects: dataset.redirects.length,
   };

@@ -1,0 +1,17 @@
+{
+  "title": "Safety Profile of Bremelanotide Across the Clinical Development Program",
+  "slug": "pt141-safety-program-clayton-2022",
+  "shortName": "Clayton et al. (Program safety review)",
+  "authors": "Clayton AH, Kingsberg SA, Portman D, et al.",
+  "journal": "J Womens Health (Larchmt)",
+  "year": 2022,
+  "type": "Observational",
+  "sampleSize": "3,500 subjects across 43 studies",
+  "finding": "Integrated safety across 43 studies (up to 18 months in phase 3) confirmed no deaths, 40.0% nausea vs 1.3% placebo, rare focal hyperpigmentation at <=8 doses/month vs >1/3 with up to 16 daily doses, and clinically relevant absorption drops only for oral naltrexone and indomethacin.",
+  "pmid": "35147466",
+  "doi": "10.1089/jwh.2021.0191",
+  "peptides": [
+    "pt-141"
+  ],
+  "sample": false
+}

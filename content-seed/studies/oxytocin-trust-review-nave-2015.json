@@ -1,0 +1,17 @@
+{
+  "title": "Does Oxytocin Increase Trust in Humans? A Critical Review of Research",
+  "slug": "oxytocin-trust-review-nave-2015",
+  "shortName": "Nave et al. (2015)",
+  "authors": "Nave G, Camerer C, McCullough M",
+  "journal": "Perspect Psychol Sci",
+  "year": 2015,
+  "type": "Observational",
+  "sampleSize": "Critical review of trust & genetic studies",
+  "finding": "Concluded that early headline findings linking intranasal oxytocin to higher interpersonal trust failed to replicate consistently, peripheral plasma assays were methodologically flawed, and large genetic studies showed no reliable trust link.",
+  "pmid": "26581735",
+  "doi": "10.1177/1745691615600138",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Naloxone-blocked depriming effect of anxiolytic selank on apomorphine-induced behavioral manifestations of hyperfunction of dopamine system",
+  "slug": "selank-opioid-apomorphine-meshavkin-2006",
+  "shortName": "Meshavkin et al. (2006)",
+  "authors": "Meshavkin VK, Kost NV, Sokolov OY, et al.",
+  "journal": "Bull Exp Biol Med",
+  "year": 2006,
+  "type": "Animal",
+  "sampleSize": "Mice (0.01-10 mg/kg IP) and rat brain membrane binding",
+  "finding": "Selank reduced apomorphine-induced verticalisation in mice via a naloxone-reversible mechanism without directly displacing D2 dopamine (EC50 > 100 mcM) or opioid ligands (EC50 > 40 mcM), pointing to indirect endogenous opioid modulation.",
+  "pmid": "17415472",
+  "doi": "10.1007/s10517-006-0428-1",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

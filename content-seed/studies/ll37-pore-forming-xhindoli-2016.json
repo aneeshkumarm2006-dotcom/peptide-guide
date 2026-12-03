@@ -1,0 +1,17 @@
+{
+  "title": "The human cathelicidin LL-37--A pore-forming antibacterial peptide and host-cell modulator",
+  "slug": "ll37-pore-forming-xhindoli-2016",
+  "shortName": "Xhindoli et al. (Pore-forming biology)",
+  "authors": "Xhindoli D, Pacor S, Benincasa M, et al.",
+  "journal": "Biochim Biophys Acta",
+  "year": 2016,
+  "type": "In vitro",
+  "sampleSize": "Mechanistic review",
+  "finding": "Detailed how amphipathic alpha-helical LL-37 oligomerises under physiological salt conditions to permeabilise bacterial membranes while also causing host-cell cytotoxicity and immunomodulatory alarmin signalling.",
+  "pmid": "26556394",
+  "doi": "10.1016/j.bbamem.2015.11.003",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

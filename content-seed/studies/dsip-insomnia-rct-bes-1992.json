@@ -1,0 +1,17 @@
+{
+  "title": "Effects of delta sleep-inducing peptide on sleep of chronic insomniac patients. A double-blind study",
+  "slug": "dsip-insomnia-rct-bes-1992",
+  "shortName": "Bes et al. (1992)",
+  "authors": "Bes F, Hofman W, Schuur J, et al.",
+  "journal": "Neuropsychobiology",
+  "year": 1992,
+  "type": "RCT",
+  "sampleSize": "16 adults with chronic insomnia (DB matched-pairs RCT)",
+  "finding": "Three afternoon IV infusions of 25 nmol/kg DSIP produced weak objective shifts partly explained by incidental placebo-night variance and zero improvement in subjective sleep quality, concluding DSIP is unlikely to offer major therapeutic benefit for chronic insomnia.",
+  "pmid": "1299794",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

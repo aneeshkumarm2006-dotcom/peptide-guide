@@ -1,0 +1,15 @@
+{
+  "title": "Accuracy and precision of low-dose insulin administration using syringes, pen injectors, and a pump",
+  "slug": "low-dose-syringe-pump-keith-2004",
+  "shortName": "Keith et al. (Clin Pediatr)",
+  "authors": "Keith K, Nicholson D, Rogers D",
+  "journal": "Clin Pediatr (Phila)",
+  "year": 2004,
+  "type": "Observational",
+  "sampleSize": "15 weighed deliveries each at 1, 2, and 5 units across syringes, pens, and pump",
+  "finding": "Syringes were less accurate than pens and an insulin pump at 1-unit and 2-unit doses and dangerously inaccurate at 1 unit; syringes with half-unit markings did not improve accuracy or precision.",
+  "pmid": "14968895",
+  "doi": "10.1177/000992280404300109",
+  "peptides": [],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Simultaneous quantification of TB-500 and its metabolites in in-vitro experiments and rats by UHPLC-Q-Exactive orbitrap MS/MS and their screening by wound healing activities in-vitro",
+  "slug": "tb500-metabolite-wound-rahaman-2024",
+  "shortName": "Rahaman et al. (J Chromatogr B)",
+  "authors": "Rahaman KA, Muresan AR, Min H, et al.",
+  "journal": "J Chromatogr B Analyt Technol Biomed Life Sci",
+  "year": 2024,
+  "type": "Animal",
+  "sampleSize": "Rats & cultured fibroblasts",
+  "finding": "In rats and human in vitro assays, TB-500 (Ac-LKKTETQ) rapidly hydrolysed to Ac-LK (0-6 h primary metabolite) and Ac-LKK (detected in urine up to 72 h); critically, parent TB-500 showed no significant wound closure in a fibroblast scratch assay, whereas only its metabolite Ac-LKKTE increased scratch closure.",
+  "pmid": "38382158",
+  "doi": "10.1016/j.jchromb.2024.124033",
+  "peptides": ["tb-500"],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Microneedle-Mediated Delivery of Copper Peptide Through Skin",
+  "slug": "ghkcu-microneedle-skin-li-2015",
+  "shortName": "Li et al. (Microneedle skin permeation)",
+  "authors": "Li H, Low YS, Chong HP, et al.",
+  "journal": "Pharm Res",
+  "year": 2015,
+  "type": "In vitro",
+  "sampleSize": "Ex vivo human & porcine skin",
+  "finding": "Almost no GHK-Cu peptide or copper permeated intact human skin over 9 hours, whereas polymeric microneedle pretreatment delivered 134 +/- 12 nmol of peptide and 705 +/- 84 nmol of copper without evident skin irritation.",
+  "pmid": "25690343",
+  "doi": "10.1007/s11095-015-1652-z",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

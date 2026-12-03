@@ -1,0 +1,17 @@
+{
+  "title": "Evaluation of melanotan-II, a superpotent cyclic melanotropic peptide in a pilot phase-I clinical study",
+  "slug": "mt2-phase1-tanning-dorr-1996",
+  "shortName": "Dorr et al. (Phase I tanning pilot)",
+  "authors": "Dorr RT, Lines R, Levine N, et al.",
+  "journal": "Life Sci",
+  "year": 1996,
+  "type": "RCT",
+  "sampleSize": "3 healthy men",
+  "finding": "Five alternate-day SC injections of Melanotan II (escalated 0.01 to 0.025-0.03 mg/kg) darkened skin in 2 of 3 men but provoked nausea, stretching/yawning, intermittent spontaneous erections (1-5 h), and WHO Grade II somnolence/fatigue at 0.03 mg/kg.",
+  "pmid": "8637402",
+  "doi": "10.1016/0024-3205(96)00160-9",
+  "peptides": [
+    "melanotan-ii"
+  ],
+  "sample": false
+}

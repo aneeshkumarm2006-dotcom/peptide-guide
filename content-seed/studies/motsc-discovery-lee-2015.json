@@ -1,0 +1,17 @@
+{
+  "title": "The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance",
+  "slug": "motsc-discovery-lee-2015",
+  "shortName": "Lee et al. (2015, Cell Metab)",
+  "authors": "Lee C, Zeng J, Drew BG, et al.",
+  "journal": "Cell Metab",
+  "year": 2015,
+  "type": "Animal",
+  "sampleSize": "Cultured cells and high-fat-diet/aged mice",
+  "finding": "Discovered the 16-amino-acid mitochondrial 12S rRNA-encoded peptide MOTS-c, showing it targets skeletal muscle via folate-cycle inhibition and AMPK activation to prevent high-fat-diet obesity and age-related insulin resistance in mice.",
+  "pmid": "25738459",
+  "doi": "10.1016/j.cmet.2015.02.009",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

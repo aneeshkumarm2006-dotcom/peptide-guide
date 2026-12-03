@@ -1,0 +1,17 @@
+{
+  "title": "Inhibitory effect of the peptide epitalon on the development of spontaneous mammary tumors in HER-2/neu transgenic mice",
+  "slug": "epitalon-her2-mice-anisimov-2002",
+  "shortName": "Anisimov et al. (2002, HER-2/neu)",
+  "authors": "Anisimov VN, Khavinson VK, Provinciali M, et al.",
+  "journal": "Int J Cancer",
+  "year": 2002,
+  "type": "Animal",
+  "sampleSize": "Female FVB/N HER-2/neu transgenic mice",
+  "finding": "Monthly 5-day subcutaneous epitalon (1 mcg/mouse) reduced cumulative mammary tumour count, maximum tumour size, lung-metastasis size, and HER-2/neu mRNA expression (3.7-fold) compared with saline in female transgenic mice (P < 0.05).",
+  "pmid": "12209581",
+  "doi": "10.1002/ijc.10570",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

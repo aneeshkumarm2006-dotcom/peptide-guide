@@ -1,0 +1,17 @@
+{
+  "title": "Stimulation of collagen synthesis in fibroblast cultures by the tripeptide-copper complex glycyl-L-histidyl-L-lysine-Cu2+",
+  "slug": "ghkcu-collagen-maquart-1988",
+  "shortName": "Maquart et al. (Fibroblast collagen)",
+  "authors": "Maquart FX, Pickart L, Laurent M, et al.",
+  "journal": "FEBS Lett",
+  "year": 1988,
+  "type": "In vitro",
+  "sampleSize": "Human dermal fibroblast cultures",
+  "finding": "GHK-Cu stimulated fibroblast collagen synthesis beginning at 10^-12 to 10^-11 M and peaking at 10^-9 M without changing cell number, matching a GHK sequence naturally embedded in type I collagen.",
+  "pmid": "3169264",
+  "doi": "10.1016/0014-5793(88)80509-x",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

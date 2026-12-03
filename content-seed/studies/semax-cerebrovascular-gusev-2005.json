@@ -1,0 +1,17 @@
+{
+  "title": "[Semax in prevention of disease progress and development of exacerbations in patients with cerebrovascular insufficiency]",
+  "slug": "semax-cerebrovascular-gusev-2005",
+  "shortName": "Gusev et al. (2005)",
+  "authors": "Gusev EI, Skvortsova VI, Chukanova EI",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 2005,
+  "type": "Observational",
+  "sampleSize": "187 patients with cerebrovascular insufficiency",
+  "finding": "In 187 patients at different stages of cerebrovascular insufficiency, Semax treatment was reported to bring significant clinical improvement, stabilise disease progress and reduce the risk of stroke and transient ischaemic attacks, with a low rate of side effects including in older patients.",
+  "pmid": "15792140",
+  "doi": null,
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

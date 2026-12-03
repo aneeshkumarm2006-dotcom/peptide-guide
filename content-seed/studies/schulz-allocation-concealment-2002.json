@@ -1,0 +1,15 @@
+{
+  "title": "Allocation concealment in randomised trials: defending against deciphering.",
+  "slug": "schulz-allocation-concealment-2002",
+  "shortName": "Schulz 2002 (allocation concealment)",
+  "authors": "Schulz KF, Grimes DA.",
+  "journal": "Lancet",
+  "year": 2002,
+  "type": "Observational",
+  "sampleSize": "Methods review",
+  "finding": "Explained that random allocation only works if upcoming assignments are hidden from clinicians and participants, and that inadequate allocation concealment leads on average to exaggerated estimates of treatment effect.",
+  "pmid": "11867132",
+  "doi": "10.1016/S0140-6736(02)07750-4",
+  "peptides": [],
+  "sample": false
+}

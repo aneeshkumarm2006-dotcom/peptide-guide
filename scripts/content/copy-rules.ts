@@ -486,6 +486,7 @@ const SKIP_FIELD_KEYS = new Set([
   "author",
   "reviewer",
   "field",
+  "legalReviewStatus",
 ]);
 
 const URL_FIELD_KEYS = new Set(["url", "sourceUrl", "licenceLookupUrl"]);
@@ -523,7 +524,18 @@ export function classifyFieldPath(
     leafKey === "citation" &&
     (stringKeys[0] === "labelDoses" ||
       stringKeys[0] === "studyDoseRanges" ||
-      stringKeys[0] === "interactions")
+      stringKeys[0] === "interactions" ||
+      stringKeys[0] === "halfLifeData" ||
+      stringKeys[0] === "mixedShelfLife")
+  ) {
+    return "citation-or-source";
+  }
+
+  // Names of the public sources behind a price range may carry a regulator's name.
+  if (
+    collection === "peptides" &&
+    leafKey === "sourceLabel" &&
+    stringKeys[0] === "priceRanges"
   ) {
     return "citation-or-source";
   }

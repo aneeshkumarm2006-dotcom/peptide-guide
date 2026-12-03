@@ -1,0 +1,15 @@
+{
+  "title": "A randomized controlled trial of online mindfulness and cognitive-behavioral interventions for sexual interest/arousal disorder in women: eSense",
+  "slug": "siad-mindfulness-cbt-mahar-2025",
+  "shortName": "eSense (Mahar et al., 2025)",
+  "authors": "Mahar EA, Stephenson KR, Brotto LA",
+  "journal": "Behav Res Ther",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "129 women with sexual interest/arousal disorder",
+  "finding": "Both 8-module online cognitive-behavioural therapy and mindfulness-based therapy produced large post-treatment gains versus waitlist in sexual desire and arousal (Cohen d > 0.90), sexual distress (d < -0.62), and overall sexual function (d = 1.20 to 1.23), sustained through 6-month follow-up.",
+  "pmid": "40147247",
+  "doi": "10.1016/j.brat.2025.104732",
+  "peptides": [],
+  "sample": false
+}

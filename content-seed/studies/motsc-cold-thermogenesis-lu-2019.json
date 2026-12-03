@@ -1,0 +1,17 @@
+{
+  "title": "Mitochondrial-Derived Peptide MOTS-c Increases Adipose Thermogenic Activation to Promote Cold Adaptation",
+  "slug": "motsc-cold-thermogenesis-lu-2019",
+  "shortName": "Lu et al. (2019, IJMS)",
+  "authors": "Lu H, Tang S, Xue C, et al.",
+  "journal": "Int J Mol Sci",
+  "year": 2019,
+  "type": "Animal",
+  "sampleSize": "Cold-exposed mouse model",
+  "finding": "Cold stress lowered endogenous serum MOTS-c in mice, while exogenous MOTS-c improved cold tolerance, upregulated brown-fat thermogenic genes, and promoted white-fat browning via ERK signalling.",
+  "pmid": "31109005",
+  "doi": "10.3390/ijms20102456",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

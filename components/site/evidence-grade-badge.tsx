@@ -15,9 +15,9 @@ export const EVIDENCE_GRADES: Readonly<Record<EvidenceGrade, EvidenceGradeMeta>>
   A: {
     grade: "A",
     shortLabel: "Strong",
-    rungTitle: "Approved drug or multiple large human trials",
+    rungTitle: "Approved drug or >=2 published phase 3 RCTs",
     description:
-      "Approved for a defined medical indication, or supported by multiple large randomised controlled trials in people.",
+      "Approved for a defined medical indication, or an unapproved compound backed by at least two published phase 3 randomised controlled trials with consistent endpoints.",
     badgeClass: "bg-grade-a-bg border-grade-a-border text-grade-a-fg",
   },
   B: {
@@ -25,7 +25,7 @@ export const EVIDENCE_GRADES: Readonly<Record<EvidenceGrade, EvidenceGradeMeta>>
     shortLabel: "Moderate",
     rungTitle: "Human clinical trials, consistent results",
     description:
-      "Tested in human clinical trials with consistent findings, though smaller or narrower than Grade A evidence.",
+      "Tested in human clinical trials with consistent findings, including unapproved compounds with fewer than two published phase 3 randomised trials.",
     badgeClass: "bg-grade-b-bg border-grade-b-border text-grade-b-fg",
   },
   C: {

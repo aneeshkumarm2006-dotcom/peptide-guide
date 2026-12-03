@@ -1,0 +1,15 @@
+{
+  "title": "Detection and in vitro metabolism of the confiscated peptides BPC 157 and MGF R23H",
+  "slug": "bpc157-confiscated-cox-2017",
+  "shortName": "Cox et al. (Drug Test Anal)",
+  "authors": "Cox HD, Miller GD, Eichner D",
+  "journal": "Drug Test Anal",
+  "year": 2017,
+  "type": "In vitro",
+  "sampleSize": "Confiscated vials & urine assay",
+  "finding": "Identified BPC-157 (sequence GEPPPGKPADDAGLV) in confiscated vials and validated a weak cation-exchange solid-phase extraction urine detection method with a 0.1 ng/mL limit of detection, showing intact stability in urine for at least 4 days alongside a stable plasma metabolite.",
+  "pmid": "28035768",
+  "doi": "10.1002/dta.2152",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

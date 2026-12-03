@@ -1,0 +1,15 @@
+{
+  "title": "Endotoxin limits in formulations for preclinical research.",
+  "slug": "malyala-endotoxin-limits-2008",
+  "shortName": "Malyala 2008 (endotoxin limits)",
+  "authors": "Malyala P, Singh M.",
+  "journal": "J Pharm Sci",
+  "year": 2008,
+  "type": "Observational",
+  "sampleSize": "Commentary",
+  "finding": "Commentary explaining that endotoxin limits for injected formulations are derived from a threshold pyrogenic human dose of 5 endotoxin units per kilogram of body weight, and showing how that threshold is scaled to preclinical animal models.",
+  "pmid": "17847072",
+  "doi": "10.1002/jps.21152",
+  "peptides": [],
+  "sample": false
+}

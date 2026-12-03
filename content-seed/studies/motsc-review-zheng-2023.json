@@ -1,0 +1,17 @@
+{
+  "title": "MOTS-c: A promising mitochondrial-derived peptide for therapeutic exploitation",
+  "slug": "motsc-review-zheng-2023",
+  "shortName": "Zheng et al. (2023)",
+  "authors": "Zheng Y, Wei Z, Wang T",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": 2023,
+  "type": "Observational",
+  "sampleSize": "Preclinical and translational review",
+  "finding": "Summarised endogenous MOTS-c biology and age-related plasma decline while explicitly noting that no effective clinical method for applying MOTS-c in human disease treatment has been developed.",
+  "pmid": "36761202",
+  "doi": "10.3389/fendo.2023.1120533",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

@@ -1,6 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Calculator, Lock, Scale, ShieldCheck, Syringe } from "lucide-react";
+import {
+  ArrowLeftRight,
+  ArrowRight,
+  Calculator,
+  CalendarClock,
+  Clock,
+  Lock,
+  Scale,
+  ShieldCheck,
+  Syringe,
+  Table,
+} from "lucide-react";
 import { LegalStatusBadge } from "@/components/site/legal-status-badge";
 import { PageShell } from "@/components/site/page-shell";
 import { formatCalcNumber } from "@/components/tools/calc-format";
@@ -12,19 +23,24 @@ import {
 import {
   formatCheckedLabel,
   getPeptideCalculatorPresets,
+  getPerVialPages,
+  getPublishedBlends,
   getPublishedRegulatoryEntries,
 } from "@/lib/data/index";
+import { perVialHref } from "@/lib/peptides/per-vial";
 
 export const metadata: Metadata = {
   title: "Peptide Calculators and Tools",
   description:
-    "Browser-only peptide reconstitution calculator, dose-to-units calculator, mcg/mg/IU unit converter, and live legal-status tracker. Maths, not prescriptions.",
+    "Browser-only peptide reconstitution calculator and chart, dose-to-units calculator, half-life and shelf-life calculators, mcg/mg/IU unit converter, and live legal-status tracker. Maths, not prescriptions.",
 };
 
 export default async function ToolsHubPage() {
-  const [presets, regulatoryEntries] = await Promise.all([
+  const [presets, regulatoryEntries, vialPages, blends] = await Promise.all([
     getPeptideCalculatorPresets(),
     getPublishedRegulatoryEntries(),
+    getPerVialPages(),
+    getPublishedBlends(),
   ]);
 
   const trackedCount = regulatoryEntries.length;
@@ -85,6 +101,46 @@ export default async function ToolsHubPage() {
       href: "/tools/legal-status",
       cta: "Open legal-status tracker",
       Icon: ShieldCheck,
+    },
+    {
+      eyebrow: "Printable table",
+      title: "Reconstitution chart",
+      description:
+        "Syringe units for a grid of doses across common vial sizes and water volumes, built from the same maths as the calculator and ready to print.",
+      meta: "Plain table · prints on one page",
+      href: "/tools/reconstitution-chart",
+      cta: "Open reconstitution chart",
+      Icon: Table,
+    },
+    {
+      eyebrow: "Time and clearance",
+      title: "Half-life calculator",
+      description:
+        "See how much of a dose is left after a set time, from a half-life with a named source or a figure you enter yourself.",
+      meta: "Cited half-lives · free entry",
+      href: "/tools/half-life-calculator",
+      cta: "Open half-life calculator",
+      Icon: Clock,
+    },
+    {
+      eyebrow: "After mixing",
+      title: "Shelf-life calculator",
+      description:
+        "Count the days left inside a cited storage limit once a vial is mixed, with the last usable date when you give the mixing date.",
+      meta: "Cited storage limits · free entry",
+      href: "/tools/shelf-life-calculator",
+      cta: "Open shelf-life calculator",
+      Icon: CalendarClock,
+    },
+    {
+      eyebrow: "Draft · needs reviewer check",
+      title: "Interaction checker",
+      description:
+        "Pick two to five peptides and see which pairs have a documented, cited interaction. It says plainly when nothing is documented.",
+      meta: "Cited notes only · not reviewed yet",
+      href: "/tools/interaction-checker",
+      cta: "Open interaction checker",
+      Icon: ArrowLeftRight,
     },
   ] as const;
 
@@ -166,6 +222,71 @@ export default async function ToolsHubPage() {
           </div>
         </div>
       </section>
+
+      {/* Published per-vial pages (only listed when at least one exists) */}
+      {vialPages.length > 0 ? (
+        <section aria-labelledby="vial-pages-heading" className="space-y-4">
+          <div>
+            <p className="eyebrow">By vial size</p>
+            <h2 id="vial-pages-heading" className="heading-section mt-1.5">
+              Reconstitution maths by vial size
+            </h2>
+            <p className="sub mt-2 prose-measure">
+              Each page opens the calculator filled in for one peptide and one
+              vial size, with notes written for that size.
+            </p>
+          </div>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {vialPages.map((page) => (
+              <li key={page.slug}>
+                <Link
+                  href={perVialHref(page.peptideSlug, page.vialMg)}
+                  prefetch={false}
+                  className="card-interactive flex h-full items-start justify-between gap-2 p-4"
+                >
+                  <span className="font-serif text-[18px] text-ink">
+                    {page.peptideName}
+                    <span className="mt-1 block font-mono text-[12.5px] text-eyebrow tabular-nums">
+                      {formatCalcNumber(page.vialMg, 3)} mg vial
+                    </span>
+                  </span>
+                  <LegalStatusBadge status={page.legalStatus} size="sm" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      {/* Published blend profiles (only listed when at least one exists) */}
+      {blends.length > 0 ? (
+        <section aria-labelledby="blend-pages-heading" className="space-y-4">
+          <div>
+            <p className="eyebrow">Mixed vials</p>
+            <h2 id="blend-pages-heading" className="heading-section mt-1.5">
+              Blend profiles with the maths
+            </h2>
+          </div>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {blends.map((blend) => (
+              <li key={blend.slug}>
+                <Link
+                  href={`/peptides/blends/${blend.slug}`}
+                  prefetch={false}
+                  className="card-interactive flex h-full flex-col gap-1.5 p-4"
+                >
+                  <span className="font-serif text-[18px] text-ink">
+                    {blend.name}
+                  </span>
+                  <span className="text-[14px] leading-[1.5] text-body">
+                    {blend.summary}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       {/* DB-driven per-peptide reconstitution preset links */}
       {presets.length > 0 ? (

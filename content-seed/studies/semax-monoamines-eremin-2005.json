@@ -1,0 +1,17 @@
+{
+  "title": "Semax, an ACTH(4-10) analogue with nootropic properties, activates dopaminergic and serotoninergic brain systems in rodents",
+  "slug": "semax-monoamines-eremin-2005",
+  "shortName": "Eremin et al. (2005)",
+  "authors": "Eremin KO, Kudrin VS, Saransaari P, et al.",
+  "journal": "Neurochem Res",
+  "year": 2005,
+  "type": "Animal",
+  "sampleSize": "Rodents (0.15 mg/kg IP microdialysis & locomotion)",
+  "finding": "Semax (0.15 mg/kg IP) raised extracellular striatal 5-HIAA up to 180% over 1 to 4 hours without altering dopamine on its own, yet given 20 minutes before D-amphetamine it dramatically enhanced amphetamine-evoked dopamine release and locomotor activity in rodents.",
+  "pmid": "16362768",
+  "doi": "10.1007/s11064-005-8826-8",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

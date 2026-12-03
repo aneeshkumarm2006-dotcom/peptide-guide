@@ -41,8 +41,26 @@ function extractPlainText(nodes: readonly { type: string; value?: string; childr
  */
 export const remarkCustomBlocks: Plugin<[], MdastRoot> = () => {
   return (tree) => {
-    visit(tree, (rawNode) => {
+    visit(tree, (rawNode, index, parent) => {
       const node = rawNode as unknown as DirectiveNode;
+
+      // Preserve inline colon tokens (such as clinical ratios like "2:1" or
+      // timestamps like "10:30") as plain text rather than letting
+      // remark-rehype turn unrecognised textDirective nodes into <div> inside <p>.
+      if (node.type === "textDirective") {
+        if (!parent || typeof index !== "number") return;
+        const label =
+          node.children.length > 0
+            ? `[${extractPlainText(node.children)}]`
+            : "";
+        const literal: MdastText = {
+          type: "text",
+          value: `:${node.name}${label}`,
+        };
+        (parent.children as unknown[]).splice(index, 1, literal);
+        return index + 1;
+      }
+
       if (node.type !== "containerDirective") return;
 
       if (node.name !== "takeaways" && node.name !== "callout") {

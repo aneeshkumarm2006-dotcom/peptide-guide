@@ -1,0 +1,17 @@
+{
+  "title": "[Effectiveness of semax in acute period of hemispheric ischemic stroke (a clinical and electrophysiological study)]",
+  "slug": "semax-acute-stroke-gusev-1997",
+  "shortName": "Gusev et al. (1997)",
+  "authors": "Gusev EI, Skvortsova VI, Miasoedov NF, et al.",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 1997,
+  "type": "Observational",
+  "sampleSize": "110 acute ischaemic stroke patients (30 Semax, 80 controls)",
+  "finding": "Adding Semax to intensive therapy in 30 patients with acute hemispheric ischaemic stroke, compared with 80 conventionally treated controls of similar severity, increased regression of general cerebral and focal, especially motor, deficits; the most effective daily doses were reported as 12 mg (moderate stroke) and 18 mg (severe stroke) for 5 to 10 days.",
+  "pmid": "11517472",
+  "doi": null,
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

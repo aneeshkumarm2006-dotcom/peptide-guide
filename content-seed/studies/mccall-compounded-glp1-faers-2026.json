@@ -1,0 +1,15 @@
+{
+  "title": "Safety analysis of compounded GLP-1 receptor agonists: a pharmacovigilance study using the FDA adverse event reporting system",
+  "slug": "mccall-compounded-glp1-faers-2026",
+  "shortName": "McCall et al. (Expert Opin Drug Saf)",
+  "authors": "McCall KL, Mastro Dwyer KA, Casey RT, et al.",
+  "journal": "Expert Opin Drug Saf",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "81,078 GLP-1 adverse-event reports (707 involved compounded products)",
+  "finding": "Among adverse-event reports from 2018 to 2024, compounded semaglutide, tirzepatide and liraglutide products had higher reporting odds than non-compounded ones for abdominal pain (2.84), diarrhoea (1.59), nausea (1.27), cholecystitis (3.39), suicidality (6.34), hospitalisation (2.35), preparation errors (48.92), prescribing errors (4.46) and contamination (19.00), but lower odds of dosing errors (0.24) and administration errors (0.29). The authors say the design cannot show cause and effect.",
+  "pmid": "40285721",
+  "doi": "10.1080/14740338.2025.2499670",
+  "peptides": ["semaglutide", "tirzepatide", "liraglutide"],
+  "sample": false
+}

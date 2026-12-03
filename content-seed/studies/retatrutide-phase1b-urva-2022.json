@@ -1,0 +1,15 @@
+{
+  "title": "LY3437943, a novel triple GIP, GLP-1, and glucagon receptor agonist in people with type 2 diabetes: a phase 1b, multicentre, double-blind, placebo-controlled, randomised, multiple-ascending dose trial",
+  "slug": "retatrutide-phase1b-urva-2022",
+  "shortName": "Phase 1b PK/PD (Urva et al.)",
+  "authors": "Urva S, Coskun T, Loh MT, et al.",
+  "journal": "Lancet",
+  "year": 2022,
+  "type": "RCT",
+  "sampleSize": "72",
+  "finding": "In a 12-week multiple-ascending-dose study in type 2 diabetes, retatrutide (LY3437943) showed dose-proportional pharmacokinetics with a half-life of approximately 6 days, supporting once-weekly subcutaneous dosing, and reduced placebo-adjusted HbA1c by 1.2% to 1.6% across the top three cohorts.",
+  "pmid": "36354040",
+  "doi": "10.1016/S0140-6736(22)02033-5",
+  "peptides": ["retatrutide"],
+  "sample": false
+}

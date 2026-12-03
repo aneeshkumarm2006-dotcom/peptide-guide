@@ -1,0 +1,17 @@
+{
+  "title": "[Normalizing effect of the pineal gland peptides on the daily melatonin rhythm in old monkeys and elderly people]",
+  "slug": "epitalon-melatonin-korkushko-2007",
+  "shortName": "Korkushko et al. (2007)",
+  "authors": "Korkushko OV, Lapin BA, Goncharova ND, et al.",
+  "journal": "Adv Gerontol",
+  "year": 2007,
+  "type": "Observational",
+  "sampleSize": "Aged monkeys and elderly adults (n unreported in abstract)",
+  "finding": "Summary abstract claimed pineal preparations (crude extract epithalamin and synthetic epitalon) raised nocturnal melatonin in elderly subjects with pineal insufficiency without side effects, but omitted dosing, route, duration, sample size, and safety methods.",
+  "pmid": "17969590",
+  "doi": null,
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

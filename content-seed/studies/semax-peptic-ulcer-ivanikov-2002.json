@@ -1,0 +1,17 @@
+{
+  "title": "Therapy of peptic ulcer with semax peptide",
+  "slug": "semax-peptic-ulcer-ivanikov-2002",
+  "shortName": "Ivanikov et al. (2002)",
+  "authors": "Ivanikov IO, Brekhova ME, Samonina GE, et al.",
+  "journal": "Bull Exp Biol Med",
+  "year": 2002,
+  "type": "Observational",
+  "sampleSize": "32 adults with refractory peptic ulcer",
+  "finding": "Adding intranasal 1% Semax (2 to 4 drops three times daily for 10 days) to omeprazole, De-Nol and Solcoseryl gave 89.5% ulcer healing by day 14 in patients with refractory peptic ulcer versus 30.8% in the control group.",
+  "pmid": "12459874",
+  "doi": "10.1023/a:1020621124776",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

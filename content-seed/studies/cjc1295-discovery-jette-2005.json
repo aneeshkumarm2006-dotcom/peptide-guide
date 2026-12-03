@@ -1,0 +1,15 @@
+{
+  "title": "Human growth hormone-releasing factor (hGRF)1-29-albumin bioconjugates activate the GRF receptor on the anterior pituitary in rats: identification of CJC-1295 as a long-lasting GRF analog",
+  "slug": "cjc1295-discovery-jette-2005",
+  "shortName": "Jetté et al. (Endocrinology)",
+  "authors": "Jetté L, Léger R, Thibaudeau K, et al.",
+  "journal": "Endocrinology",
+  "year": 2005,
+  "type": "Animal",
+  "sampleSize": "Rats & pituitary cells",
+  "finding": "Showed that adding a C-terminal maleimidopropionamide lysine linker (DAC) onto a DPP-IV-resistant tetrasubstituted hGRF(1-29) core enables covalent binding to serum albumin Cys34, producing a 4-fold higher 2-hour GH AUC than hGRF(1-29) in rats and plasma persistence beyond 72 hours.",
+  "pmid": "15817669",
+  "doi": "10.1210/en.2004-1286",
+  "peptides": ["cjc-1295-no-dac", "cjc-1295-dac"],
+  "sample": false
+}

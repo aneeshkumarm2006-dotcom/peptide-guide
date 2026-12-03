@@ -1,0 +1,15 @@
+{
+  "title": "Detection and in vitro metabolism of AOD9604",
+  "slug": "aod9604-metabolism-cox-2015",
+  "shortName": "Cox et al. (Drug Test Anal)",
+  "authors": "Cox HD, Smeal SJ, Hughes CM, Cox JE, Eichner D",
+  "journal": "Drug Test Anal",
+  "year": 2015,
+  "type": "In vitro",
+  "sampleSize": "Serum & urine assays",
+  "finding": "Validated an anti-doping urine assay for AOD9604 down to 50 pg/mL and identified six serum and urine degradation products, showing that the fragment CRSVEGSCG persists far longer than the rapidly degraded parent peptide.",
+  "pmid": "25208511",
+  "doi": "10.1002/dta.1715",
+  "peptides": ["aod-9604"],
+  "sample": false
+}

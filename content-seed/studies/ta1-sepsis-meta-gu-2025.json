@@ -1,0 +1,17 @@
+{
+  "title": "Efficacy of thymosin α1 for sepsis: a systematic review and meta-analysis of randomized controlled trials",
+  "slug": "ta1-sepsis-meta-gu-2025",
+  "shortName": "Gu et al. (2025)",
+  "authors": "Gu B, Zhou Y, Nie Y, et al.",
+  "journal": "Front Cell Infect Microbiol",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "11 sepsis RCTs (1,927 patients)",
+  "finding": "Although overall pooled sepsis mortality favoured thymosin alpha-1 (OR 0.73, P = 0.003), analyses restricted to high-quality RCTs (OR 0.82, 95% CI 0.65-1.03, P = 0.09) and multicentre RCTs (OR 0.86, P = 0.20) showed no statistically significant survival benefit.",
+  "pmid": "40969554",
+  "doi": "10.3389/fcimb.2025.1673959",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

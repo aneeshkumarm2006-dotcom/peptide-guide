@@ -186,4 +186,13 @@ describe("Markdown renderer and custom blocks", () => {
     expect(demoted).toContain("<h4");
     expect(demoted).not.toContain("<h2");
   });
+
+  it("preserves inline ratios like 2:1 and 1:2:1 as plain text without nesting a div inside p", () => {
+    const md =
+      "Participants were randomised 2:1 (and 1:2:1 in dose-ranging arms) before 10:30 baseline labs.";
+    const html = renderToStaticMarkup(renderMarkdownToReact(md));
+
+    expect(html).toContain("randomised 2:1 (and 1:2:1 in dose-ranging arms) before 10:30 baseline labs.");
+    expect(html).not.toContain("<div>");
+  });
 });

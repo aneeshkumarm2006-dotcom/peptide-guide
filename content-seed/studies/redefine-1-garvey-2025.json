@@ -1,0 +1,15 @@
+{
+  "title": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity",
+  "slug": "redefine-1-garvey-2025",
+  "shortName": "REDEFINE 1 (Garvey et al.)",
+  "authors": "Garvey WT, Bluher M, Osorto Contreras CK, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "3,417",
+  "finding": "Over 68 weeks in adults with overweight or obesity without diabetes randomised to cagrilintide-semaglutide 2.4/2.4 mg (n=2,108), semaglutide 2.4 mg (n=302), cagrilintide 2.4 mg (n=302), or placebo (n=705), the combination achieved -20.4% mean body-weight change versus -3.0% with placebo (P<0.001); gastrointestinal adverse events occurred in 79.6% vs 39.9%.",
+  "pmid": "40544433",
+  "doi": "10.1056/NEJMoa2502081",
+  "peptides": ["cagrilintide", "semaglutide"],
+  "sample": false
+}

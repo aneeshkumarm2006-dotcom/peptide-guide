@@ -1,0 +1,17 @@
+{
+  "title": "Kisspeptin-10 is a potent stimulator of LH and increases pulse frequency in men",
+  "slug": "kisspeptin10-men-lh-george-2011",
+  "shortName": "George et al. (Kisspeptin-10 men)",
+  "authors": "George JT, Veldhuis JD, Roseweir AK, et al.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": 2011,
+  "type": "RCT",
+  "sampleSize": "Healthy men (n = 6 bolus; n = 4 infusion)",
+  "finding": "IV bolus kisspeptin-10 peaked LH at 1 mcg/kg (4.1 to 12.4 IU/L, P < 0.001) with a blunted response at 3 mcg/kg; 22.5-h infusion at 4 mcg/kg/h raised LH (5.4 to 20.8 IU/L) and testosterone (16.6 to 24.0 nmol/L, P < 0.001), while 1.5 mcg/kg/h increased LH pulse frequency.",
+  "pmid": "21632807",
+  "doi": "10.1210/jc.2011-0089",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

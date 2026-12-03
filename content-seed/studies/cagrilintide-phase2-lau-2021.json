@@ -1,0 +1,15 @@
+{
+  "title": "Once-weekly cagrilintide for weight management in people with overweight and obesity: a multicentre, randomised, double-blind, placebo-controlled and active-controlled, dose-finding phase 2 trial",
+  "slug": "cagrilintide-phase2-lau-2021",
+  "shortName": "Phase 2 Monotherapy (Lau et al.)",
+  "authors": "Lau DCW, Erichsen L, Francisco AM, et al.",
+  "journal": "Lancet",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "706",
+  "finding": "Over 26 weeks in adults with overweight or obesity without diabetes, once-weekly cagrilintide (0.3 to 4.5 mg) achieved mean weight reductions of 6.0% to 10.8% (6.4 to 11.5 kg) versus 3.0% on placebo (P<0.001) and 9.0% with daily liraglutide 3.0 mg (P=0.03 for 4.5 mg vs liraglutide); nausea occurred in 20% to 47% versus 18%.",
+  "pmid": "34798060",
+  "doi": "10.1016/S0140-6736(21)01751-7",
+  "peptides": ["cagrilintide", "liraglutide"],
+  "sample": false
+}

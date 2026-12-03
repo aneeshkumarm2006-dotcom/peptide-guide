@@ -1,0 +1,17 @@
+{
+  "title": "Epitalon increases telomere length in human cell lines through telomerase upregulation or ALT activity",
+  "slug": "epitalon-telomeres-alt-aldulaimi-2025",
+  "shortName": "Al-Dulaimi et al. (2025)",
+  "authors": "Al-Dulaimi S, Thomas R, Matta S, et al.",
+  "journal": "Biogerontology",
+  "year": 2025,
+  "type": "In vitro",
+  "sampleSize": "Normal human epithelial/fibroblast & breast cancer lines (21NT, BT474)",
+  "finding": "Demonstrated dose-dependent telomere lengthening in normal human cells via hTERT and telomerase upregulation, while also lengthening telomeres in breast cancer cell lines (21NT, BT474) via Alternative Lengthening of Telomeres (ALT) activation.",
+  "pmid": "40908429",
+  "doi": "10.1007/s10522-025-10315-x",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

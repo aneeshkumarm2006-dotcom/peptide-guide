@@ -1,0 +1,17 @@
+{
+  "title": "Intranasal kisspeptin administration rapidly stimulates gonadotropin release in humans",
+  "slug": "kisspeptin-intranasal-mills-2025",
+  "shortName": "Mills et al. (Intranasal KP-54 RCT)",
+  "authors": "Mills EG, Silva MSB, Delli V, et al.",
+  "journal": "EBioMedicine",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "Healthy men, women & HA patients",
+  "finding": "Intranasal kisspeptin-54 spray (12.8 nmol/kg; stable 60 days at 4 C) rapidly raised serum LH above baseline by 4.4 IU/L in healthy men (P = 0.002), 1.4 IU/L in healthy women (P = 0.004), and 4.4 IU/L in hypothalamic amenorrhoea (P < 0.001) with zero adverse events.",
+  "pmid": "40215751",
+  "doi": "10.1016/j.ebiom.2025.105689",
+  "peptides": [
+    "kisspeptin"
+  ],
+  "sample": false
+}

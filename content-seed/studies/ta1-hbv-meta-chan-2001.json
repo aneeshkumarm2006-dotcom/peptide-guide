@@ -1,0 +1,17 @@
+{
+  "title": "The efficacy of thymosin in the treatment of chronic hepatitis B virus infection: a meta-analysis",
+  "slug": "ta1-hbv-meta-chan-2001",
+  "shortName": "Chan et al. (2001)",
+  "authors": "Chan HL, Tang JL, Tam W, et al.",
+  "journal": "Aliment Pharmacol Ther",
+  "year": 2001,
+  "type": "Observational",
+  "sampleSize": "5 chronic hepatitis B RCTs (353 patients)",
+  "finding": "Meta-analysis found no virological response gain at end of therapy (OR 0.56) or 6 months post-treatment (OR 1.67), but a statistically significant delayed virological response 12 months after stopping thymosin alpha-1 (OR 2.67, 95% CI 1.25-5.68) with no difference in biochemical ALT normalisation.",
+  "pmid": "11736720",
+  "doi": "10.1046/j.1365-2036.2001.01135.x",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Sedative-Hypnotic Agents That Impact Gamma-Aminobutyric Acid Receptors: Focus on Flunitrazepam, Gamma-Hydroxybutyric Acid, Phenibut, and Selank",
+  "slug": "selank-gaba-safety-review-doyno-2021",
+  "shortName": "Doyno & White (2021)",
+  "authors": "Doyno CR, White CM",
+  "journal": "J Clin Pharmacol",
+  "year": 2021,
+  "type": "Observational",
+  "sampleSize": "Clinical pharmacology safety review of GABAergic agents",
+  "finding": "Clinical pharmacology review flagged Selank as a poorly studied foreign GABA-modulating drug sold outside regulated channels, stressing that formal abuse-potential, dependence, and withdrawal studies are required before consumer access.",
+  "pmid": "34396551",
+  "doi": "10.1002/jcph.1922",
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

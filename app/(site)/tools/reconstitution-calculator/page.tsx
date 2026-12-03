@@ -9,6 +9,7 @@ import { PageShell } from "@/components/site/page-shell";
 import { formatCalcNumber } from "@/components/tools/calc-format";
 import { CalculatorSkeleton } from "@/components/tools/calculator-skeleton";
 import { ReconstitutionCalculator } from "@/components/tools/reconstitution-calculator";
+import { NuqsProvider } from "@/components/tools/nuqs-provider";
 import { ToolCrossLinks } from "@/components/tools/tool-cross-links";
 import {
   LIMITS,
@@ -21,8 +22,10 @@ import {
 } from "@/lib/calc";
 import {
   getPeptideCalculatorPresets,
+  getPerVialPages,
   getPublishedBlends,
 } from "@/lib/data/index";
+import { perVialHref } from "@/lib/peptides/per-vial";
 
 export const metadata: Metadata = {
   title: "Peptide Reconstitution Calculator",
@@ -59,9 +62,10 @@ const FAQ_ITEMS: readonly FaqItem[] = [
 ];
 
 export default async function ReconstitutionCalculatorPage() {
-  const [presets, blends] = await Promise.all([
+  const [presets, blends, vialPages] = await Promise.all([
     getPeptideCalculatorPresets(),
     getPublishedBlends(),
+    getPerVialPages(),
   ]);
 
   // Worked examples computed live through lib/calc (never hard-coded)
@@ -113,7 +117,9 @@ export default async function ReconstitutionCalculatorPage() {
     >
       {/* Above-the-fold instrument */}
       <Suspense fallback={<CalculatorSkeleton label="reconstitution calculator" />}>
-        <ReconstitutionCalculator presets={presets} blendPresets={blends} />
+        <NuqsProvider>
+          <ReconstitutionCalculator presets={presets} blendPresets={blends} />
+        </NuqsProvider>
       </Suspense>
 
       {/* Maths, not advice note (D8) */}
@@ -462,6 +468,76 @@ export default async function ReconstitutionCalculatorPage() {
               );
             })}
           </div>
+        </section>
+      ) : null}
+
+      {/* Per-vial pages and blend profiles (only listed when published) */}
+      {vialPages.length > 0 ? (
+        <section
+          aria-labelledby="vial-pages-heading"
+          className="print-hide space-y-4"
+        >
+          <div>
+            <p className="eyebrow">By vial size</p>
+            <h2 id="vial-pages-heading" className="heading-section mt-1.5">
+              Maths for a specific vial
+            </h2>
+            <p className="sub mt-2 prose-measure">
+              Each page opens this calculator filled in for one peptide and one
+              vial size, with notes written for that size.
+            </p>
+          </div>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {vialPages.map((page) => (
+              <li key={page.slug}>
+                <Link
+                  href={perVialHref(page.peptideSlug, page.vialMg)}
+                  prefetch={false}
+                  className="card-interactive flex h-full items-start justify-between gap-2 p-4"
+                >
+                  <span className="font-serif text-[18px] text-ink">
+                    {page.peptideName}
+                    <span className="mt-1 block font-mono text-[12.5px] text-eyebrow tabular-nums">
+                      {formatCalcNumber(page.vialMg, 3)} mg vial
+                    </span>
+                  </span>
+                  <LegalStatusBadge status={page.legalStatus} size="sm" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      {blends.length > 0 ? (
+        <section
+          aria-labelledby="blend-pages-heading"
+          className="print-hide space-y-4"
+        >
+          <div>
+            <p className="eyebrow">Mixed vials</p>
+            <h2 id="blend-pages-heading" className="heading-section mt-1.5">
+              Blend profiles
+            </h2>
+          </div>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {blends.map((blend) => (
+              <li key={blend.slug}>
+                <Link
+                  href={`/peptides/blends/${blend.slug}`}
+                  prefetch={false}
+                  className="card-interactive flex h-full flex-col gap-1.5 p-4"
+                >
+                  <span className="font-serif text-[18px] text-ink">
+                    {blend.name}
+                  </span>
+                  <span className="text-[14px] leading-[1.5] text-body">
+                    {blend.summary}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       ) : null}
 

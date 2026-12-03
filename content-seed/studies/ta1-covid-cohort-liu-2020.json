@@ -1,0 +1,17 @@
+{
+  "title": "Thymosin Alpha 1 Reduces the Mortality of Severe Coronavirus Disease 2019 by Restoration of Lymphocytopenia and Reversion of Exhausted T Cells",
+  "slug": "ta1-covid-cohort-liu-2020",
+  "shortName": "Liu et al. (2020)",
+  "authors": "Liu Y, Pan Y, Hu Z, et al.",
+  "journal": "Clin Infect Dis",
+  "year": 2020,
+  "type": "Observational",
+  "sampleSize": "76 hospitalised patients with severe COVID-19",
+  "finding": "Early retrospective two-hospital cohort associated thymosin alpha-1 with lower mortality (11.11% vs 30.00%, P = 0.044), restored CD4+ and CD8+ T-cell counts, higher thymic output (TRECs), and lower PD-1/Tim-3 exhaustion markers.",
+  "pmid": "32442287",
+  "doi": "10.1093/cid/ciaa630",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

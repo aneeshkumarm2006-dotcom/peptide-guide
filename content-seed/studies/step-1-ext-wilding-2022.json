@@ -1,0 +1,15 @@
+{
+  "title": "Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension",
+  "slug": "step-1-ext-wilding-2022",
+  "shortName": "STEP 1 Extension (Wilding et al.)",
+  "authors": "Wilding JPH, Batterham RL, Davies M, et al.",
+  "journal": "Diabetes Obes Metab",
+  "year": 2022,
+  "type": "Observational",
+  "sampleSize": "327",
+  "finding": "One year after stopping once-weekly semaglutide 2.4 mg and lifestyle intervention at week 68 (mean prior loss 17.3%), participants regained 11.6 percentage points of lost body weight by week 120 (about two-thirds of prior weight loss, leaving a 5.6% net loss), and most cardiometabolic improvements reverted toward baseline.",
+  "pmid": "35441470",
+  "doi": "10.1111/dom.14725",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

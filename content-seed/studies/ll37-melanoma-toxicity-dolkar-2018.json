@@ -1,0 +1,17 @@
+{
+  "title": "Dermatologic toxicity from novel therapy using antimicrobial peptide LL-37 in melanoma: A detailed examination of the clinicopathologic features",
+  "slug": "ll37-melanoma-toxicity-dolkar-2018",
+  "shortName": "Dolkar et al. (Intratumoral LL-37 toxicity)",
+  "authors": "Dolkar T, Trinidad CM, Nelson KC, et al.",
+  "journal": "J Cutan Pathol",
+  "year": 2018,
+  "type": "Observational",
+  "sampleSize": "1 patient (12 biopsies)",
+  "finding": "After 8 weekly intratumoral LL-37 injections in a phase 1 cutaneous melanoma trial, a 63-year-old patient developed widespread verrucous papules and keratoacanthoma-like squamous proliferations with keratinocytic atypia that resolved within 2 months of stopping LL-37.",
+  "pmid": "29665030",
+  "doi": "10.1111/cup.13262",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

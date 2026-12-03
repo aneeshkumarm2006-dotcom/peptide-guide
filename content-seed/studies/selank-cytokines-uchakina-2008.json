@@ -1,0 +1,17 @@
+{
+  "title": "[Immunomodulatory effects of selank in patients with anxiety-asthenic disorders]",
+  "slug": "selank-cytokines-uchakina-2008",
+  "shortName": "Uchakina et al. (2008)",
+  "authors": "Uchakina ON, Uchakin PN, Miasoedov NF, et al.",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 2008,
+  "type": "Observational",
+  "sampleSize": "Patients with GAD, neurasthenia, and depression (in vitro & 14-day in vivo)",
+  "finding": "Selank (10^-7 M) suppressed peripheral blood IL-6 gene expression in cells from depressed patients (not healthy controls) while altering serum Th1/Th2 cytokine balance over 14 days of treatment in patients with GAD and neurasthenia.",
+  "pmid": "18577961",
+  "doi": null,
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

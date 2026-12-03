@@ -1,0 +1,17 @@
+{
+  "title": "Rosacea as a disease of cathelicidins and skin innate immunity",
+  "slug": "ll37-rosacea-yamasaki-2011",
+  "shortName": "Yamasaki & Gallo (Rosacea innate immunity)",
+  "authors": "Yamasaki K, Gallo RL",
+  "journal": "J Investig Dermatol Symp Proc",
+  "year": 2011,
+  "type": "Observational",
+  "sampleSize": "Pathophysiology review",
+  "finding": "Linked dysregulated cutaneous cathelicidin processing and excess bioactive cathelicidin (LL-37) to the chronic facial inflammation and vascular hyper-reactivity characteristic of rosacea.",
+  "pmid": "22076322",
+  "doi": "10.1038/jidsymp.2011.4",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Evaluation of LL-37 in healing of hard-to-heal venous leg ulcers: A multicentric prospective randomized placebo-controlled clinical trial",
+  "slug": "ll37-heal-phase2b-mahlapuu-2021",
+  "shortName": "HEAL LL-37 (Mahlapuu et al., Phase IIb)",
+  "authors": "Mahlapuu M, Sidorowicz A, Mikosinski J, et al.",
+  "journal": "Wound Repair Regen",
+  "year": 2021,
+  "type": "RCT",
+  "sampleSize": "148 patients",
+  "finding": "Topical LL-37 (0.5 or 1.6 mg/mL) with compression therapy showed no significant overall healing benefit versus placebo across the full cohort of 148 venous leg ulcer patients; improvement appeared only in a post hoc subgroup with wounds >=10 cm2.",
+  "pmid": "34687253",
+  "doi": "10.1111/wrr.12977",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Pineal peptides restore the age-related disturbances in hormonal functions of the pineal gland and the pancreas",
+  "slug": "epitalon-monkeys-goncharova-2005",
+  "shortName": "Goncharova et al. (2005)",
+  "authors": "Goncharova ND, Vengerin AA, Khavinson VKh, et al.",
+  "journal": "Exp Gerontol",
+  "year": 2005,
+  "type": "Animal",
+  "sampleSize": "Young (6-8 yr) and old (20-27 yr) rhesus monkeys",
+  "finding": "Epitalon administration in aged rhesus monkeys raised nocturnal melatonin, lowered basal plasma glucose and insulin, and improved glucose disappearance curves, while causing no hormonal or metabolic change in young monkeys.",
+  "pmid": "15664732",
+  "doi": "10.1016/j.exger.2004.10.004",
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

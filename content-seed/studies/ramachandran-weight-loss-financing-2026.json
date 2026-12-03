@@ -1,0 +1,18 @@
+{
+  "title": "ICER report demonstrates both the value and challenges in financing of weight loss medications",
+  "slug": "ramachandran-weight-loss-financing-2026",
+  "shortName": "Ramachandran et al. (JMCP)",
+  "authors": "Ramachandran S, Urick B, Thomas T",
+  "journal": "J Manag Care Spec Pharm",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Commentary",
+  "finding": "Commentary reporting that an independent health-economics review found semaglutide and tirzepatide cost-effective compared with lifestyle modification alone, yet even limited uptake exceeds its annual budget-impact threshold. It states that real-world persistence is lower than in trials with frequent weight regain after discontinuation, and that evidence on medical spending is mixed, with cost-offset signals only in people with both obesity and diabetes on high-potency injectables.",
+  "pmid": "42166309",
+  "doi": "10.18553/jmcp.2026.32.6.753",
+  "peptides": [
+    "semaglutide",
+    "tirzepatide"
+  ],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Novel Mitochondria-Targeting Peptide in Heart Failure Treatment: A Randomized, Placebo-Controlled Trial of Elamipretide",
+  "slug": "ss31-hfref-infusion-daubert-2017",
+  "shortName": "Daubert et al. (2017)",
+  "authors": "Daubert MA, Yow E, Dunn G, et al.",
+  "journal": "Circ Heart Fail",
+  "year": 2017,
+  "type": "RCT",
+  "sampleSize": "36 HFrEF patients (24 active across 3 doses, 12 placebo)",
+  "finding": "A single 4-hour IV infusion of elamipretide at the highest dose (0.25 mg/kg/h) was well tolerated with undetectable plasma levels by 24 h and transiently lowered LV end-diastolic (-18 mL, P = 0.009) and end-systolic (-14 mL, P = 0.005) volumes at end of infusion.",
+  "pmid": "29217757",
+  "doi": "10.1161/CIRCHEARTFAILURE.117.004389",
+  "peptides": [
+    "ss-31"
+  ],
+  "sample": false
+}

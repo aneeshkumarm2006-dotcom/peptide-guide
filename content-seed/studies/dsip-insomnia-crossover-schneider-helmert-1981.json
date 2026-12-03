@@ -1,0 +1,17 @@
+{
+  "title": "The influence of synthetic DSIP (delta-sleep-inducing-peptide) on disturbed human sleep",
+  "slug": "dsip-insomnia-crossover-schneider-helmert-1981",
+  "shortName": "Schneider-Helmert & Schoenenberger (1981)",
+  "authors": "Schneider-Helmert D, Schoenenberger GA",
+  "journal": "Experientia",
+  "year": 1981,
+  "type": "RCT",
+  "sampleSize": "6 middle-aged adults with chronic insomnia (crossover)",
+  "finding": "A single IV dose of 25 nmol/kg DSIP in 6 middle-aged chronic insomniacs gave longer sleep with fewer interruptions and slightly more REM sleep, with no daytime sedation or other side effects; sleep benefit appeared from the second hour and lasted up to 6 hours, with a slight arousing effect in the first hour.",
+  "pmid": "7028502",
+  "doi": "10.1007/BF01971753",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

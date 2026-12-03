@@ -1,0 +1,15 @@
+{
+  "title": "The promoting effect of pentadecapeptide BPC 157 on tendon healing involves tendon outgrowth, cell survival, and cell migration",
+  "slug": "bpc157-tendon-migration-chang-2011",
+  "shortName": "Chang et al. (J Appl Physiol)",
+  "authors": "Chang CH, Tsai WC, Lin MS, et al.",
+  "journal": "J Appl Physiol (1985)",
+  "year": 2011,
+  "type": "In vitro",
+  "sampleSize": "Rat tendon explants & fibroblasts",
+  "finding": "In rat Achilles tendon explants and cultured tendon fibroblasts, BPC-157 accelerated outgrowth, improved cell survival under hydrogen peroxide stress, and dose-dependently increased migration, spreading, F-actin formation, and FAK-paxillin phosphorylation without directly accelerating baseline proliferation.",
+  "pmid": "21030672",
+  "doi": "10.1152/japplphysiol.00945.2010",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

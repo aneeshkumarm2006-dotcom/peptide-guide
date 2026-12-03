@@ -1,0 +1,17 @@
+{
+  "title": "[Efficacy and possible mechanisms of action of a new peptide anxiolytic selank in the therapy of generalized anxiety disorders and neurasthenia]",
+  "slug": "selank-gad-zozulia-2008",
+  "shortName": "Zozulia et al. (2008)",
+  "authors": "Zozulia AA, Neznamov GG, Siuniakov TS, et al.",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": 2008,
+  "type": "RCT",
+  "sampleSize": "62 patients with GAD and neurasthenia (30 Selank, 32 medazepam)",
+  "finding": "In 62 patients with generalised anxiety disorder and neurasthenia, Selank (30 patients) and medazepam (32 patients) had similar anxiolytic effects on Hamilton, Zung and CGI scales, Selank also had antiasthenic and psychostimulant effects, and Selank treatment raised the depressed serum leu-enkephalin half-life, mostly in GAD; no placebo group was described.",
+  "pmid": "18454096",
+  "doi": null,
+  "peptides": [
+    "selank"
+  ],
+  "sample": false
+}

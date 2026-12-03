@@ -1,0 +1,17 @@
+{
+  "title": "Elevated cerebrospinal fluid and blood concentrations of oxytocin following its intranasal administration in humans",
+  "slug": "oxytocin-csf-intranasal-striepens-2013",
+  "shortName": "Striepens et al. (2013)",
+  "authors": "Striepens N, Kendrick KM, Hanking V, et al.",
+  "journal": "Sci Rep",
+  "year": 2013,
+  "type": "RCT",
+  "sampleSize": "15 healthy adults (11 oxytocin, 4 placebo)",
+  "finding": "Intranasal oxytocin (24 IU) raised plasma levels peaking at 15 minutes and significantly increased cerebrospinal fluid levels by 75 minutes, with no correlation between blood and CSF concentrations (r < 0.10).",
+  "pmid": "24310737",
+  "doi": "10.1038/srep03440",
+  "peptides": [
+    "oxytocin"
+  ],
+  "sample": false
+}

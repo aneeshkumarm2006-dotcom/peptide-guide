@@ -1,0 +1,17 @@
+{
+  "title": "Treatment with LL-37 is safe and effective in enhancing healing of hard-to-heal venous leg ulcers: a randomized, placebo-controlled clinical trial",
+  "slug": "ll37-vlu-phase1-gronberg-2014",
+  "shortName": "Grönberg et al. (Phase I/II VLU RCT)",
+  "authors": "Grönberg A, Mahlapuu M, Ståhle M, et al.",
+  "journal": "Wound Repair Regen",
+  "year": 2014,
+  "type": "RCT",
+  "sampleSize": "34 patients",
+  "finding": "Twice-weekly topical LL-37 (0.5 or 1.6 mg/mL) for 4 weeks lowered mean venous leg ulcer area by 68% and 50% (healing rate constant 6-fold higher at 0.5 mg/mL vs placebo, P = 0.003), while 3.2 mg/mL showed no benefit over placebo.",
+  "pmid": "25041740",
+  "doi": "10.1111/wrr.12211",
+  "peptides": [
+    "ll-37"
+  ],
+  "sample": false
+}

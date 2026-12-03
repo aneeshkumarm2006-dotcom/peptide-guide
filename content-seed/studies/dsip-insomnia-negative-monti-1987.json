@@ -1,0 +1,17 @@
+{
+  "title": "Study of delta sleep-inducing peptide efficacy in improving sleep on short-term administration to chronic insomniacs",
+  "slug": "dsip-insomnia-negative-monti-1987",
+  "shortName": "Monti et al. (1987)",
+  "authors": "Monti JM, Debellis J, Alterwain P, et al.",
+  "journal": "Int J Clin Pharmacol Res",
+  "year": 1987,
+  "type": "RCT",
+  "sampleSize": "6 adults with severe chronic insomnia (DB crossover)",
+  "finding": "In a double-blind crossover of 25 nmol/kg IV DSIP versus placebo over four nights, awakenings, sleep latency and waking time fell and total sleep time rose, but no difference was significant against baseline or placebo nights; slow-wave and REM sleep were unchanged, and the authors judged the improvement of little clinical significance.",
+  "pmid": "3583493",
+  "doi": null,
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

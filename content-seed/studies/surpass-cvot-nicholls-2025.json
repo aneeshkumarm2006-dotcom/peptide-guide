@@ -1,0 +1,15 @@
+{
+  "title": "Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes",
+  "slug": "surpass-cvot-nicholls-2025",
+  "shortName": "SURPASS-CVOT (Nicholls et al.)",
+  "authors": "Nicholls SJ, Pavo I, Bhatt DL, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "13,165 (mITT)",
+  "finding": "In adults with type 2 diabetes and atherosclerotic cardiovascular disease, once-weekly tirzepatide up to 15 mg was noninferior to dulaglutide 1.5 mg for major adverse cardiovascular events (12.2% vs 13.1%; HR 0.92, 95.3% CI 0.83 to 1.01; P=0.003 for noninferiority; P=0.09 for superiority).",
+  "pmid": "41406444",
+  "doi": "10.1056/NEJMoa2505928",
+  "peptides": ["tirzepatide"],
+  "sample": false
+}

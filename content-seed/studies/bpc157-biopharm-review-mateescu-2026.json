@@ -1,0 +1,15 @@
+{
+  "title": "BPC-157 as an Investigational Peptide Therapeutic: Biopharmaceutical Challenges, Formulation Strategies, and Translational Development Barriers",
+  "slug": "bpc157-biopharm-review-mateescu-2026",
+  "shortName": "Mateescu et al. (Pharmaceutics)",
+  "authors": "Mateescu DM, Gavrilescu DM, Constantinescu FE, et al.",
+  "journal": "Pharmaceutics",
+  "year": 2026,
+  "type": "Observational",
+  "sampleSize": "Biopharmaceutical review",
+  "finding": "Evaluated three decades of BPC-157 literature through April 2026, noting a stark pharmacokinetic-pharmacodynamic disconnect (sub-30-minute plasma half-life vs prolonged animal effects), absence of pharmaceutical-grade formulations or BCS permeability data, and fewer than 30 human subjects across uncontrolled pilots.",
+  "pmid": "42198317",
+  "doi": "10.3390/pharmaceutics18050625",
+  "peptides": ["bpc-157"],
+  "sample": false
+}

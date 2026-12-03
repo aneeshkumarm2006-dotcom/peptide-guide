@@ -1,0 +1,15 @@
+{
+  "title": "A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management",
+  "slug": "scale-obesity-pi-sunyer-2015",
+  "shortName": "SCALE Obesity (Pi-Sunyer et al.)",
+  "authors": "Pi-Sunyer X, Astrup A, Fujioka K, et al.",
+  "journal": "N Engl J Med",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "3,731",
+  "finding": "Over 56 weeks in adults with obesity or overweight without type 2 diabetes, once-daily liraglutide 3.0 mg plus lifestyle counselling produced a mean weight loss of 8.4 kg versus 2.8 kg on placebo (difference -5.6 kg; P<0.001), with 63.2% vs 27.1% losing at least 5% and 33.1% vs 10.6% losing over 10%.",
+  "pmid": "26132939",
+  "doi": "10.1056/NEJMoa1411892",
+  "peptides": ["liraglutide"],
+  "sample": false
+}

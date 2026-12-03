@@ -1,0 +1,15 @@
+{
+  "title": "Thymosin beta 4 and a synthetic peptide containing its actin-binding domain promote dermal wound repair in db/db diabetic mice and in aged mice",
+  "slug": "tb4-lkktetq-mice-philp-2003",
+  "shortName": "Philp et al. (Wound Repair Regen)",
+  "authors": "Philp D, Badamchian M, Scheremeta B, et al.",
+  "journal": "Wound Repair Regen",
+  "year": 2003,
+  "type": "Animal",
+  "sampleSize": "Diabetic & aged mice",
+  "finding": "Topical full-length thymosin beta-4 and the non-acetylated 7-amino-acid actin-binding peptide LKKTETQ accelerated dermal punch-wound closure, wound contracture, and collagen deposition in 26-month-old aged mice; N-acetylated TB-500 was not tested in this study.",
+  "pmid": "12581423",
+  "doi": "10.1046/j.1524-475x.2003.11105.x",
+  "peptides": ["tb-500"],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Semax, an analog of ACTH(4-10) with cognitive effects, regulates BDNF and trkB expression in the rat hippocampus",
+  "slug": "semax-bdnf-trkb-dolotov-2006",
+  "shortName": "Dolotov et al. (2006)",
+  "authors": "Dolotov OV, Karpenko EA, Inozemtseva LS, et al.",
+  "journal": "Brain Res",
+  "year": 2006,
+  "type": "Animal",
+  "sampleSize": "Rats (single 50 mcg/kg intranasal dose)",
+  "finding": "A single 50 mcg/kg intranasal dose of Semax increased rat hippocampal BDNF protein 1.4-fold, trkB tyrosine phosphorylation 1.6-fold, exon III BDNF mRNA 3-fold, and trkB mRNA 2-fold alongside improved conditioned avoidance learning.",
+  "pmid": "16996037",
+  "doi": "10.1016/j.brainres.2006.07.108",
+  "peptides": [
+    "semax"
+  ],
+  "sample": false
+}

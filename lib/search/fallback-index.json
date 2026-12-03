@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-02T20:16:01.499Z",
+  "generatedAt": "2026-12-03T11:36:05.066Z",
   "source": "mongodb",
   "documents": [
+    {
+      "type": "peptide",
+      "slug": "aod-9604",
+      "title": "AOD-9604",
+      "aliases": [
+        "Tyr-hGH (177-191)",
+        "hGH fragment 177-191",
+        "Anti-Obesity Drug 9604",
+        "sh-Oligopeptide-74"
+      ],
+      "subtitle": "Unapproved synthetic 16-amino-acid fragment of human growth hormone that showed fat-loss signals in rodents but failed a 24-week human phase 2b obesity trial; listed on official compounding safety-risk notices and banned under WADA S2.2.3.",
+      "href": "/peptides/aod-9604",
+      "category": "GLP-1 & metabolic",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
     {
       "type": "peptide",
       "slug": "bpc-157",
@@ -9,13 +25,133 @@
       "aliases": [
         "Body Protection Compound-157",
         "Pentadecapeptide BPC 157",
-        "Bepecin"
+        "Bepecin",
+        "PL-14736",
+        "PLD-116"
       ],
-      "subtitle": "Unapproved synthetic 15-amino-acid peptide studied mainly in animal models; lacks large human safety trials and is flagged for compounding safety concerns.",
+      "subtitle": "Unapproved 15-amino-acid synthetic gastric peptide widely studied in rodents for tendon, ligament, and gut repair yet backed only by Grade D evidence (three tiny uncontrolled human series totaling 30 people, zero completed phase 2/3 RCTs); subject to a draft, non-binding October 2026 HHS 503A notice and banned under WADA S0.",
       "href": "/peptides/bpc-157",
       "category": "Healing & recovery",
       "evidenceGrade": "D",
       "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "cjc-1295-dac",
+      "title": "CJC-1295 (DAC)",
+      "aliases": [
+        "CJC-1295",
+        "DAC:GRF",
+        "GHRH(1-29)-Lys30-MPA",
+        "Albumin-binding GHRH analogue"
+      ],
+      "subtitle": "Unapproved long-acting GHRH analogue carrying a Drug Affinity Complex (DAC) that binds serum albumin for a 5.8- to 8.1-day half-life; carries Grade C early human PK/PD evidence after phase 2 development halted, is restricted on compounding safety-risk notices, and is prohibited under WADA S2.2.4.",
+      "href": "/peptides/cjc-1295-dac",
+      "category": "Growth hormone",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "cjc-1295-no-dac",
+      "title": "CJC-1295 (no DAC)",
+      "aliases": [
+        "Modified GRF (1-29)",
+        "Mod GRF 1-29",
+        "Tetrasubstituted GRF (1-29)",
+        "[D-Ala2, Gln8, Ala15, Leu27]-GRF(1-29)-NH2"
+      ],
+      "subtitle": "Unapproved 29-amino-acid DPP-IV-resistant GHRH analogue (Mod GRF 1-29) lacking the albumin-binding DAC linker; carries Grade D preclinical-only evidence because published human CJC-1295 trials tested the chemically distinct DAC form, is restricted on compounding safety-risk lists, and is banned under WADA S2.2.4.",
+      "href": "/peptides/cjc-1295-no-dac",
+      "category": "Growth hormone",
+      "evidenceGrade": "D",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "cagrilintide",
+      "title": "Cagrilintide",
+      "aliases": [
+        "AM833",
+        "NN9838",
+        "Long-acting amylin analogue"
+      ],
+      "subtitle": "Unapproved investigational once-weekly amylin analogue targeting brain satiety receptors independently of GLP-1; studied both alone (up to 10.8% weight loss in phase 2) and combined with semaglutide as CagriSema (20.4% in phase 3 REDEFINE 1).",
+      "href": "/peptides/cagrilintide",
+      "category": "GLP-1 & metabolic",
+      "evidenceGrade": "B",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "dsip",
+      "title": "DSIP",
+      "aliases": [
+        "Delta sleep-inducing peptide",
+        "Emideltide",
+        "Emideltide acetate",
+        "Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu",
+        "H-Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu-OH"
+      ],
+      "subtitle": "Nine-amino-acid peptide (emideltide) isolated from rabbit blood in 1977. Human evidence is Grade C: small intravenous studies that contradict each other, and no trials of the injections sold online. FDA's 2026 briefing recommended against compounding it.",
+      "href": "/peptides/dsip",
+      "category": "Cognitive & sleep",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "epitalon",
+      "title": "Epitalon",
+      "aliases": [
+        "Epithalon",
+        "Epithalone",
+        "AEDG peptide",
+        "Ala-Glu-Asp-Gly",
+        "H-Ala-Glu-Asp-Gly-OH"
+      ],
+      "subtitle": "Unapproved synthetic tetrapeptide (Ala-Glu-Asp-Gly) modelled on bovine pineal extract epithalamin; carries Grade D evidence dominated by single-group cell and female-only rodent studies, raises theoretical telomerase and cancer-cell ALT concerns with zero human subcutaneous trials or 2-year carcinogenicity data, falls under a draft October 2026 HHS 503A notice, and is prohibited under WADA S0.",
+      "href": "/peptides/epitalon",
+      "category": "Longevity & mitochondrial",
+      "evidenceGrade": "D",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "ghk-cu",
+      "title": "GHK-Cu",
+      "aliases": [
+        "Copper tripeptide-1",
+        "Glycyl-L-histidyl-L-lysine copper",
+        "GHK-Cu2+",
+        "Iamin",
+        "Prezatide copper acetate"
+      ],
+      "subtitle": "Endogenous copper-binding tripeptide widely used in cosmetic skincare with early topical ulcer and dermatology studies (Grade C) but zero published human trials of injectable GHK-Cu; regulatory status splits sharply by route, with injectable GHK-Cu restricted on official safety-risk notices while non-injectable GHK-Cu returned to 503A Category 1 in May 2026.",
+      "href": "/peptides/ghk-cu",
+      "category": "Skin & hair",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "gonadorelin",
+      "title": "Gonadorelin",
+      "aliases": [
+        "Gonadorelin acetate",
+        "Gonadorelin hydrochloride",
+        "GnRH",
+        "Gonadotropin-releasing hormone",
+        "LH-RH",
+        "LHRH",
+        "Factrel (discontinued)",
+        "Lutrepulse (discontinued)"
+      ],
+      "subtitle": "Synthetic copy of endogenous hypothalamic GnRH (formerly approved as Factrel and Lutrepulse, both commercially discontinued for non-safety reasons) backed by Grade B human evidence for portable-pump pulsatile ovulation and spermatogenesis induction, yet lacking controlled trial proof for twice-weekly bolus injections alongside testosterone therapy; eligible for prescription compounding and prohibited for male athletes under WADA S2.2.1.",
+      "href": "/peptides/gonadorelin",
+      "category": "Hormonal",
+      "evidenceGrade": "B",
+      "legalStatus": "compoundable"
     },
     {
       "type": "peptide",
@@ -25,11 +161,77 @@
         "Ipamorelin acetate",
         "NNC 26-0161"
       ],
-      "subtitle": "Unapproved synthetic pentapeptide growth hormone secretagogue placed in compounding Category 2 over immunogenicity, impurity, and serious adverse event concerns.",
+      "subtitle": "Unapproved selective pentapeptide ghrelin-receptor agonist that triggers short GH pulses (2-hour half-life) but failed phase 2 IV postoperative-ileus trials; placed in active 503B Category 2 compounding restrictions and banned under WADA S2.2.4.",
       "href": "/peptides/ipamorelin",
       "category": "Growth hormone",
       "evidenceGrade": "C",
       "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "kpv",
+      "title": "KPV",
+      "aliases": [
+        "Lys-Pro-Val",
+        "Lysine-Proline-Valine",
+        "alpha-MSH (11-13)",
+        "H-Lys-Pro-Val-OH"
+      ],
+      "subtitle": "Unapproved 3-amino-acid C-terminal fragment of alpha-MSH studied in animal colitis, eye-wound, and skin-permeation models without tanning activity; carries Grade D evidence with zero human clinical trials or formal animal toxicology, subject to a draft October 2026 HHS 503A notice and banned under WADA S0.",
+      "href": "/peptides/kpv",
+      "category": "Healing & recovery",
+      "evidenceGrade": "D",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "kisspeptin",
+      "title": "Kisspeptin",
+      "aliases": [
+        "Kisspeptin-54",
+        "Kisspeptin-10",
+        "KP-54",
+        "KP-10",
+        "Metastin",
+        "KISS1 peptide"
+      ],
+      "subtitle": "Endogenous master activator of the hypothalamic-pituitary-gonadal axis backed by Grade B human RCTs in IVF oocyte maturation (zero moderate/severe OHSS), sexual brain processing in men and women with HSDD, intranasal LH stimulation, and intermittent 12-day SC kisspeptin-10; unapproved, restricted in active 503A Category 2 (Kisspeptin-10), and prohibited under WADA S2.2.1 and S0.",
+      "href": "/peptides/kisspeptin",
+      "category": "Sexual health",
+      "evidenceGrade": "B",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "ll-37",
+      "title": "LL-37",
+      "aliases": [
+        "Cathelicidin LL-37",
+        "hCAP18 (C-terminal 37-AA fragment)",
+        "Ropocamptide",
+        "CAMP peptide"
+      ],
+      "subtitle": "Unapproved 37-amino-acid human host-defence peptide tested topically in chronic venous leg ulcers (missed overall primary endpoint in the 148-patient phase IIb HEAL trial, earning Grade C) with zero systemic injection human trials; restricted on official compounding safety-risk notices over male reproductive and protumorigenic nonclinical risks, and banned under WADA S0.",
+      "href": "/peptides/ll-37",
+      "category": "Healing & recovery",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "liraglutide",
+      "title": "Liraglutide",
+      "aliases": [
+        "GLP-1 receptor agonist",
+        "NN2211",
+        "Victoza",
+        "Saxenda"
+      ],
+      "subtitle": "First-generation once-daily prescription GLP-1 receptor agonist with Grade A cardiovascular and weight-management trial evidence, now available in lower-cost approved generic pens.",
+      "href": "/peptides/liraglutide",
+      "category": "GLP-1 & metabolic",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
     },
     {
       "type": "peptide",
@@ -38,12 +240,142 @@
       "aliases": [
         "Ibutamoren",
         "Ibutamoren mesylate",
-        "L-163,191"
+        "L-163,191",
+        "LUM-201"
       ],
-      "subtitle": "Oral small-molecule ghrelin mimetic (not a peptide) that stimulates growth hormone release; unapproved and placed in compounding Category 2 over congestive heart failure safety risks.",
+      "subtitle": "Oral small-molecule ghrelin mimetic (not a peptide) with Grade B human RCT evidence showing reliable GH, IGF-1, and fat-free mass increases without strength, fat-loss, or Alzheimer disease benefits; unapproved and restricted in active 503A and 503B Category 2 over congestive heart failure risk.",
       "href": "/peptides/mk-677",
       "category": "Growth hormone",
       "evidenceGrade": "B",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "mots-c",
+      "title": "MOTS-c",
+      "aliases": [
+        "MOTs-C",
+        "Mitochondrial ORF of the 12S rRNA-c",
+        "Mitochondrial open reading frame of the 12S rRNA type-c"
+      ],
+      "subtitle": "Endogenous 16-amino-acid mitochondrial peptide discovered in 2015 that activates AMPK and improves glucose handling, exercise capacity, and late-life mouse healthspan in rodent studies—yet has zero published human administration trials (Grade D), degrades rapidly in human blood in vitro, is subject to a draft October 2026 HHS 503A notice, and is explicitly prohibited by WADA under section S4.4.1 (AMPK activators).",
+      "href": "/peptides/mots-c",
+      "category": "Longevity & mitochondrial",
+      "evidenceGrade": "D",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "melanotan-ii",
+      "title": "Melanotan II",
+      "aliases": [
+        "MT-II",
+        "MT-2",
+        "Ac-Nle-cyclo[Asp-His-D-Phe-Arg-Trp-Lys]-NH2"
+      ],
+      "subtitle": "Unapproved, non-selective cyclic melanocortin agonist abandoned after small 1996–2000 human tanning and erectile pilot trials (Grade C) in favour of bremelanotide and afamelanotide; restricted on official compounding safety-risk notices citing melanoma, PRES, sympathomimetic toxidrome, and priapism, and banned under WADA S0.",
+      "href": "/peptides/melanotan-ii",
+      "category": "Sexual health",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "nad-plus",
+      "title": "NAD+",
+      "aliases": [
+        "Nicotinamide adenine dinucleotide",
+        "Beta-NAD",
+        "Nadide",
+        "Coenzyme I",
+        "Diphosphopyridine nucleotide"
+      ],
+      "subtitle": "Essential cellular coenzyme (not a peptide), sold as IV drips, injections and oral precursor supplements. Evidence is Grade C: no outcome trials of IV or injected NAD+ for anti-aging, and oral precursor trials raise blood NAD+ but mostly show no clinical benefit, including a negative 2026 Parkinson phase 3 trial. Compounded NAD+ sits in FDA's 503A and 503B Category 1 (under evaluation).",
+      "href": "/peptides/nad-plus",
+      "category": "Longevity & mitochondrial",
+      "evidenceGrade": "C",
+      "legalStatus": "compoundable"
+    },
+    {
+      "type": "peptide",
+      "slug": "oxytocin",
+      "title": "Oxytocin",
+      "aliases": [
+        "Pitocin",
+        "Oxytocin Injection USP",
+        "Synthetic oxytocin",
+        "OT",
+        "Syntocinon (discontinued)"
+      ],
+      "subtitle": "Approved hospital obstetric prescription medicine (Pitocin, NDA 018261, and generic injections) with Grade A clinical evidence for labour induction and postpartum haemorrhage control; by contrast, large modern intranasal RCTs failed to show meaningful benefit for autism social functioning (n = 290) or human obesity weight loss (n = 61). Not prohibited by WADA.",
+      "href": "/peptides/oxytocin",
+      "category": "Hormonal",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
+    },
+    {
+      "type": "peptide",
+      "slug": "pt-141",
+      "title": "PT-141 (Bremelanotide)",
+      "aliases": [
+        "Bremelanotide",
+        "Bremelanotide acetate",
+        "Vyleesi",
+        "PT-141"
+      ],
+      "subtitle": "Approved prescription melanocortin receptor agonist (Vyleesi, NDA 210557) backed by Grade A phase 3 trials (n = 1,267) for premenopausal women with acquired, generalised hypoactive sexual desire disorder (HSDD); delivers modest desire gains alongside 40% nausea and transient blood-pressure increases.",
+      "href": "/peptides/pt-141",
+      "category": "Sexual health",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
+    },
+    {
+      "type": "peptide",
+      "slug": "retatrutide",
+      "title": "Retatrutide",
+      "aliases": [
+        "LY3437943",
+        "GIP/GLP-1/glucagon triple receptor agonist",
+        "Triple incretin agonist"
+      ],
+      "subtitle": "Unapproved investigational once-weekly triple agonist of GIP, GLP-1, and glucagon receptors showing up to 25.0% average weight loss in 80-week phase 3 trials; explicitly prohibited from compounding and banned under WADA S0.",
+      "href": "/peptides/retatrutide",
+      "category": "GLP-1 & metabolic",
+      "evidenceGrade": "A",
+      "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "ss-31",
+      "title": "SS-31 (Elamipretide)",
+      "aliases": [
+        "Elamipretide",
+        "Elamipretide hydrochloride",
+        "Forzinity",
+        "MTP-131",
+        "Bendavia",
+        "Szeto-Schiller peptide 31"
+      ],
+      "subtitle": "First-in-class mitochondrial cardiolipin binder granted Accelerated Approval in September 2025 as Forzinity (NDA 215244) for Barth syndrome muscle strength (patients >=30 kg), yet phase 2 and phase 3 RCTs in primary mitochondrial myopathy (n = 218), heart failure (n = 71), acute STEMI, and dry AMD (n = 176) all missed their primary endpoints. Not prohibited by WADA.",
+      "href": "/peptides/ss-31",
+      "category": "Longevity & mitochondrial",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
+    },
+    {
+      "type": "peptide",
+      "slug": "selank",
+      "title": "Selank",
+      "aliases": [
+        "TP-7",
+        "Thr-Lys-Pro-Arg-Pro-Gly-Pro",
+        "H-Thr-Lys-Pro-Arg-Pro-Gly-Pro-OH",
+        "Selank acetate"
+      ],
+      "subtitle": "Seven-amino-acid peptide built from the immune peptide tuftsin plus a stabilising tail. Human evidence is Grade C: a few small anxiety studies against benzodiazepines, one brain-imaging scan, and rodent work, with no placebo-controlled trials. It sits on FDA's compounding safety-risk list.",
+      "href": "/peptides/selank",
+      "category": "Cognitive & sleep",
+      "evidenceGrade": "C",
       "legalStatus": "restricted"
     },
     {
@@ -56,11 +388,27 @@
         "Wegovy",
         "Rybelsus"
       ],
-      "subtitle": "Prescription GLP-1 receptor agonist with Grade A human trial evidence for type 2 diabetes, chronic weight management, and cardiovascular risk reduction.",
+      "subtitle": "Approved prescription GLP-1 receptor agonist backed by Grade A phase 3 trials across type 2 diabetes, chronic weight management, cardiovascular risk reduction, chronic kidney disease, and liver fibrosis.",
       "href": "/peptides/semaglutide",
       "category": "GLP-1 & metabolic",
       "evidenceGrade": "A",
       "legalStatus": "approved"
+    },
+    {
+      "type": "peptide",
+      "slug": "semax",
+      "title": "Semax",
+      "aliases": [
+        "ACTH(4-7)PGP",
+        "Met-Glu-His-Phe-Pro-Gly-Pro",
+        "H-Met-Glu-His-Phe-Pro-Gly-Pro-OH",
+        "Semax acetate"
+      ],
+      "subtitle": "Seven-amino-acid peptide derived from an ACTH fragment and registered as a nasal-drop medicine in one foreign market. Human evidence is Grade C: small imaging studies and open-label stroke and ulcer series, with no human trials of injections. FDA's 2026 briefing recommended against compounding it.",
+      "href": "/peptides/semax",
+      "category": "Cognitive & sleep",
+      "evidenceGrade": "C",
+      "legalStatus": "research-only"
     },
     {
       "type": "peptide",
@@ -69,9 +417,10 @@
       "aliases": [
         "Sermorelin acetate",
         "GHRH (1-29)",
-        "Geref"
+        "GRF (1-29)-NH2",
+        "Geref (discontinued)"
       ],
-      "subtitle": "Growth hormone-releasing hormone analogue formerly approved under the discontinued brand Geref and eligible for patient-specific prescription compounding.",
+      "subtitle": "Formerly approved 29-amino-acid GHRH analogue (discontinued brand Geref, not withdrawn for safety) eligible for patient-specific prescription compounding; backed by Grade B human evidence in paediatric growth deficiency and small adult endocrine studies.",
       "href": "/peptides/sermorelin",
       "category": "Growth hormone",
       "evidenceGrade": "B",
@@ -82,14 +431,395 @@
       "slug": "tb-500",
       "title": "TB-500",
       "aliases": [
-        "Thymosin beta-4 fragment (LKKTETQ)",
-        "Tbeta4 active fragment"
+        "Thymosin beta-4 fragment (17-23)",
+        "Ac-LKKTETQ",
+        "Thymosin beta-4, fragment (LKKTETQ)",
+        "N-acetyl-Leu-Lys-Lys-Thr-Glu-Thr-Gln"
       ],
-      "subtitle": "Unapproved synthetic fragment of thymosin beta-4 sold for research; lacks controlled human exposure data for the LKKTETQ fragment and is flagged for compounding safety risks.",
+      "subtitle": "Unapproved synthetic 7-amino-acid N-acetylated fragment (Ac-LKKTETQ) of the 43-amino-acid protein thymosin beta-4; carries Grade D evidence because zero human exposure studies test TB-500 itself (clinical trials tested full-length thymosin beta-4), subject to a draft October 2026 HHS 503A notice and banned under WADA S2.3.",
       "href": "/peptides/tb-500",
       "category": "Healing & recovery",
       "evidenceGrade": "D",
       "legalStatus": "research-only"
+    },
+    {
+      "type": "peptide",
+      "slug": "tesamorelin",
+      "title": "Tesamorelin",
+      "aliases": [
+        "Egrifta",
+        "Egrifta SV",
+        "Egrifta WR",
+        "TH9507",
+        "GHRH (1-44) analogue"
+      ],
+      "subtitle": "Approved prescription GHRH analogue (Egrifta WR and Egrifta SV) backed by Grade A phase 3 trials for reducing excess abdominal visceral fat in HIV-associated lipodystrophy; regulated as a biologic, excluded from compounding, and banned under WADA S2.",
+      "href": "/peptides/tesamorelin",
+      "category": "Growth hormone",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
+    },
+    {
+      "type": "peptide",
+      "slug": "thymosin-alpha-1",
+      "title": "Thymosin Alpha-1",
+      "aliases": [
+        "Thymalfasin",
+        "Ta1",
+        "Talpha1",
+        "Thymosin alpha 1",
+        "Thymosin alpha-1 acetate"
+      ],
+      "subtitle": "Synthetic 28-amino-acid thymic peptide (thymalfasin) tested in randomised trials for sepsis, pancreatitis, hepatitis B and C, and melanoma. Evidence is Grade C: results are mixed, and its two largest recent double-blind trials missed their primary endpoints. FDA's advisory committee voted 17 to 4 against compounding it in December 2024.",
+      "href": "/peptides/thymosin-alpha-1",
+      "category": "Immune",
+      "evidenceGrade": "C",
+      "legalStatus": "restricted"
+    },
+    {
+      "type": "peptide",
+      "slug": "tirzepatide",
+      "title": "Tirzepatide",
+      "aliases": [
+        "GIP/GLP-1 receptor agonist",
+        "LY3298176",
+        "Mounjaro",
+        "Zepbound"
+      ],
+      "subtitle": "Approved once-weekly dual GIP and GLP-1 receptor agonist backed by Grade A phase 3 trials across type 2 diabetes, chronic weight management, obstructive sleep apnoea, heart failure with preserved ejection fraction, and cardiovascular outcomes.",
+      "href": "/peptides/tirzepatide",
+      "category": "GLP-1 & metabolic",
+      "evidenceGrade": "A",
+      "legalStatus": "approved"
+    },
+    {
+      "type": "glossary",
+      "slug": "503a-pharmacy",
+      "title": "503A pharmacy",
+      "aliases": [
+        "503A compounding pharmacy",
+        "503A compounder",
+        "section 503A"
+      ],
+      "subtitle": "A 503A pharmacy is a licensed pharmacy, or a licensed physician, that compounds a medicine for one identified patient on the strength of that patient's prescription, under section 503A of the law that governs drug compounding.",
+      "href": "/glossary/503a-pharmacy"
+    },
+    {
+      "type": "glossary",
+      "slug": "503b-outsourcing-facility",
+      "title": "503B outsourcing facility",
+      "aliases": [
+        "503B compounder",
+        "outsourcing facility",
+        "section 503B"
+      ],
+      "subtitle": "A 503B outsourcing facility is a compounding facility that registers with the regulator, follows current good manufacturing practice, is inspected on a risk basis, and may supply medicines without a prescription for each patient, for example as stock for a clinic.",
+      "href": "/glossary/503b-outsourcing-facility"
+    },
+    {
+      "type": "glossary",
+      "slug": "amino-acid",
+      "title": "Amino acid",
+      "aliases": [
+        "amino acids",
+        "amino acid residue",
+        "peptide monomer"
+      ],
+      "subtitle": "An amino acid is a small molecule with an amino group, a carboxyl group and a side chain, and it is the building block of peptides and proteins. The order in which the 20 standard amino acids (plus synthetic ones used in drug design) are joined decides how a peptide folds and which receptor it binds.",
+      "href": "/glossary/amino-acid"
+    },
+    {
+      "type": "glossary",
+      "slug": "bacteriostatic-water",
+      "title": "Bacteriostatic water",
+      "aliases": [
+        "BAC water",
+        "bacteriostatic water for injection",
+        "BWFI"
+      ],
+      "subtitle": "Bacteriostatic water is sterile water for injection containing 0.9% (9 mg/mL) benzyl alcohol as an antimicrobial preservative to inhibit bacterial growth after repeated needle punctures. It is formulated for diluting or dissolving medicines stored in multi-dose vials rather than single-use injections.",
+      "href": "/glossary/bacteriostatic-water"
+    },
+    {
+      "type": "glossary",
+      "slug": "blend",
+      "title": "Blend",
+      "aliases": [
+        "peptide blend",
+        "multi-peptide vial",
+        "pre-mixed blend"
+      ],
+      "subtitle": "A blend is a single vial that holds two or more peptides pre-mixed at fixed amounts, so every draw from it contains all of them in the same ratio.",
+      "href": "/glossary/blend"
+    },
+    {
+      "type": "glossary",
+      "slug": "certificate-of-analysis",
+      "title": "Certificate of analysis (COA)",
+      "aliases": [
+        "COA",
+        "CoA",
+        "certificate of analysis"
+      ],
+      "subtitle": "A certificate of analysis (COA) is a document from a manufacturer or testing laboratory that lists the test results for one specific batch of a product, such as its identity, purity and content.",
+      "href": "/glossary/certificate-of-analysis"
+    },
+    {
+      "type": "glossary",
+      "slug": "compounding",
+      "title": "Compounding",
+      "aliases": [
+        "compounded drug",
+        "compounded medicine",
+        "pharmacy compounding"
+      ],
+      "subtitle": "Compounding is the practice of mixing, adjusting or combining ingredients to prepare a medicine for a patient whose needs an approved product does not meet, and a compounded medicine is not itself approved by the regulator.",
+      "href": "/glossary/compounding"
+    },
+    {
+      "type": "glossary",
+      "slug": "concentration",
+      "title": "Concentration",
+      "aliases": [
+        "solution strength",
+        "mg/mL",
+        "mcg/mL"
+      ],
+      "subtitle": "Concentration is the mass or activity of an active peptide dissolved in each unit volume of liquid, usually expressed as milligrams per millilitre (mg/mL), micrograms per millilitre (mcg/mL), or International Units per millilitre (IU/mL). It determines how much liquid volume corresponds to a specific dose.",
+      "href": "/glossary/concentration"
+    },
+    {
+      "type": "glossary",
+      "slug": "cycle",
+      "title": "Cycle",
+      "aliases": [
+        "cycling",
+        "peptide cycling",
+        "intermittent dosing"
+      ],
+      "subtitle": "A cycle is a planned schedule alternating a period of taking a compound (\"on\") with a deliberate drug-free break (\"off\"). In peptide discussions, cycling is usually proposed to limit receptor desensitisation or unknown long-term risk, but the clinical evidence differs a lot from one hormone class to another.",
+      "href": "/glossary/cycle"
+    },
+    {
+      "type": "glossary",
+      "slug": "endotoxin",
+      "title": "Endotoxin",
+      "aliases": [
+        "endotoxins",
+        "bacterial endotoxin",
+        "lipopolysaccharide"
+      ],
+      "subtitle": "Endotoxin is a lipopolysaccharide from the outer wall of Gram-negative bacteria that can cause fever and dangerous inflammation if it reaches the bloodstream, and it is tested for separately from sterility.",
+      "href": "/glossary/endotoxin"
+    },
+    {
+      "type": "glossary",
+      "slug": "evidence-grade",
+      "title": "Evidence grade",
+      "aliases": [
+        "evidence grades",
+        "evidence ladder",
+        "evidence rating"
+      ],
+      "subtitle": "An evidence grade is our A to D label for how strong the human evidence is behind a compound's main studied use, from A for strong human evidence down to D for preclinical work only.",
+      "href": "/glossary/evidence-grade"
+    },
+    {
+      "type": "glossary",
+      "slug": "gip",
+      "title": "GIP",
+      "aliases": [
+        "glucose-dependent insulinotropic polypeptide",
+        "gastric inhibitory polypeptide"
+      ],
+      "subtitle": "GIP (glucose-dependent insulinotropic polypeptide) is a 42-amino-acid hormone released from the gut after a meal that boosts insulin release when blood sugar is high, and it is the second target of dual agonist medicines such as tirzepatide.",
+      "href": "/glossary/gip"
+    },
+    {
+      "type": "glossary",
+      "slug": "glp-1-agonist",
+      "title": "GLP-1 agonist",
+      "aliases": [
+        "GLP-1 RA",
+        "GLP-1 analogue",
+        "incretin mimetic"
+      ],
+      "subtitle": "A GLP-1 agonist (short for GLP-1 receptor agonist) is a medicine that switches on the receptor for glucagon-like peptide-1, a gut hormone that raises insulin release when blood sugar is high, slows stomach emptying and reduces appetite.",
+      "href": "/glossary/glp-1-agonist"
+    },
+    {
+      "type": "glossary",
+      "slug": "growth-hormone",
+      "title": "Growth hormone",
+      "aliases": [
+        "human growth hormone",
+        "somatotropin",
+        "somatropin",
+        "hGH"
+      ],
+      "subtitle": "Growth hormone (GH, also called somatotropin) is a protein hormone made by the pituitary gland that drives growth in children and helps regulate body composition and metabolism in adults, largely by prompting the liver to produce IGF-1.",
+      "href": "/glossary/growth-hormone"
+    },
+    {
+      "type": "glossary",
+      "slug": "hplc",
+      "title": "HPLC",
+      "aliases": [
+        "high-performance liquid chromatography",
+        "high performance liquid chromatography",
+        "high-pressure liquid chromatography",
+        "liquid chromatography"
+      ],
+      "subtitle": "HPLC (high-performance liquid chromatography) is a laboratory method that pushes a dissolved sample through a packed column so that different molecules emerge at different times, producing a chromatogram whose peaks show how much of each substance is present.",
+      "href": "/glossary/hplc"
+    },
+    {
+      "type": "glossary",
+      "slug": "half-life",
+      "title": "Half-life",
+      "aliases": [
+        "elimination half-life",
+        "plasma half-life",
+        "t1/2"
+      ],
+      "subtitle": "Elimination half-life (t1/2) is the time required for the concentration of a peptide or medicine in blood plasma to fall by 50% after absorption and distribution. It governs how often a drug is dosed, how quickly blood levels reach steady state, and how long it takes to clear after stopping.",
+      "href": "/glossary/half-life"
+    },
+    {
+      "type": "glossary",
+      "slug": "igf-1",
+      "title": "IGF-1",
+      "aliases": [
+        "insulin-like growth factor 1",
+        "insulin-like growth factor-1",
+        "IGF-I",
+        "somatomedin C"
+      ],
+      "subtitle": "IGF-1 (insulin-like growth factor 1) is a hormone made mainly by the liver when growth hormone reaches it, and it carries much of growth hormone's effect on tissues, which makes it the usual blood marker for the growth hormone axis.",
+      "href": "/glossary/igf-1"
+    },
+    {
+      "type": "glossary",
+      "slug": "iu",
+      "title": "IU",
+      "aliases": [
+        "International Unit",
+        "International Units",
+        "USP units"
+      ],
+      "subtitle": "An International Unit (IU) is a substance-specific measure of biological activity defined against an international reference standard, not a fixed unit of physical weight. Because each biological hormone has its own reference standard, 1 IU of one substance does not weigh the same as 1 IU of another.",
+      "href": "/glossary/iu"
+    },
+    {
+      "type": "glossary",
+      "slug": "insulin-units",
+      "title": "Insulin units",
+      "aliases": [
+        "syringe units",
+        "U-100 units"
+      ],
+      "subtitle": "Insulin units are the volume graduation marks printed along a U-100 insulin syringe barrel, where 100 units equal 1.0 mL and 1 unit equals 0.01 mL. When used with any peptide other than U-100 insulin, those marks measure liquid volume only and do not represent a fixed milligram or microgram dose.",
+      "href": "/glossary/insulin-units"
+    },
+    {
+      "type": "glossary",
+      "slug": "intramuscular",
+      "title": "Intramuscular",
+      "aliases": [
+        "IM injection",
+        "intramuscular injection"
+      ],
+      "subtitle": "Intramuscular means inside skeletal muscle tissue beneath the subcutaneous fat layer. An intramuscular injection uses a longer needle to deposit medicine deep into vascular muscle fibres, producing faster absorption and accommodating larger volumes than a subcutaneous injection.",
+      "href": "/glossary/intramuscular"
+    },
+    {
+      "type": "glossary",
+      "slug": "lyophilized",
+      "title": "Lyophilized",
+      "aliases": [
+        "lyophilised",
+        "freeze-dried",
+        "lyophilization"
+      ],
+      "subtitle": "Lyophilized means freeze-dried: a manufacturing process in which a liquid peptide solution is frozen solid and its water is removed under vacuum directly from ice to vapour. The result is a dry, porous cake or powder that stays chemically stable far longer than the same peptide dissolved in liquid.",
+      "href": "/glossary/lyophilized"
+    },
+    {
+      "type": "glossary",
+      "slug": "mass-spectrometry",
+      "title": "Mass spectrometry",
+      "aliases": [
+        "mass spec",
+        "LC-MS",
+        "LC-MS/MS",
+        "tandem mass spectrometry"
+      ],
+      "subtitle": "Mass spectrometry is a laboratory method that weighs molecules by turning them into charged ions and measuring their mass-to-charge ratio, which lets a lab confirm that a vial holds the peptide it claims to hold.",
+      "href": "/glossary/mass-spectrometry"
+    },
+    {
+      "type": "glossary",
+      "slug": "off-label",
+      "title": "Off-label",
+      "aliases": [
+        "off label",
+        "off-label use",
+        "off-label prescribing",
+        "unapproved use"
+      ],
+      "subtitle": "Off-label use is a prescriber using an approved medicine in a way its official label does not cover, such as for a different condition, at a different dose or by a different route.",
+      "href": "/glossary/off-label"
+    },
+    {
+      "type": "glossary",
+      "slug": "peptide",
+      "title": "Peptide",
+      "aliases": [
+        "oligopeptide",
+        "polypeptide",
+        "peptide chain"
+      ],
+      "subtitle": "A peptide is a short chain of amino acids joined by amide (peptide) bonds that acts as a chemical messenger or structural unit in the body. Most pharmacopoeial and regulatory definitions place peptides between two and roughly 40 to 50 amino acids, with longer chains classed as proteins.",
+      "href": "/glossary/peptide"
+    },
+    {
+      "type": "glossary",
+      "slug": "prescribing-information",
+      "title": "Prescribing information",
+      "aliases": [
+        "package insert",
+        "drug label",
+        "product label",
+        "prescribing label"
+      ],
+      "subtitle": "Prescribing information is the official, regulator-approved document that goes with a medicine and states what it is approved for, how it is dosed, who should not take it and what side effects to expect.",
+      "href": "/glossary/prescribing-information"
+    },
+    {
+      "type": "glossary",
+      "slug": "purity",
+      "title": "Purity",
+      "aliases": [
+        "peptide purity",
+        "HPLC purity",
+        "percent purity"
+      ],
+      "subtitle": "Purity is the share of a sample that is the intended compound rather than something else, and for peptides it is usually reported as a percentage taken from an HPLC chromatogram.",
+      "href": "/glossary/purity"
+    },
+    {
+      "type": "glossary",
+      "slug": "randomised-controlled-trial",
+      "title": "Randomised controlled trial (RCT)",
+      "aliases": [
+        "RCT",
+        "randomized controlled trial",
+        "randomised trial",
+        "randomized trial",
+        "randomised controlled trials"
+      ],
+      "subtitle": "A randomised controlled trial (RCT) is a study in which volunteers are assigned by chance to the treatment being tested or to a comparison, often a placebo, and are then followed to see how the groups differ.",
+      "href": "/glossary/randomised-controlled-trial"
     },
     {
       "type": "glossary",
@@ -97,18 +827,298 @@
       "title": "Reconstitution",
       "aliases": [
         "reconstituting",
-        "mixing lyophilized peptides"
+        "reconstituted",
+        "diluent mixing"
       ],
-      "subtitle": "Reconstitution is the process of dissolving a dry, freeze-dried (lyophilized) peptide powder in a measured volume of liquid diluent to produce a solution of known concentration.",
+      "subtitle": "Reconstitution is the process of dissolving a dry, freeze-dried (lyophilized) peptide cake or powder in a measured volume of sterile liquid diluent to produce a solution of known concentration.",
       "href": "/glossary/reconstitution"
+    },
+    {
+      "type": "glossary",
+      "slug": "research-use-only",
+      "title": "Research use only (RUO)",
+      "aliases": [
+        "RUO",
+        "research use only",
+        "research chemical",
+        "for research use only"
+      ],
+      "subtitle": "Research use only (RUO) is a label on chemicals sold for laboratory work, not for use in people or animals, and it means the product has not been made, tested or approved as a medicine.",
+      "href": "/glossary/research-use-only"
+    },
+    {
+      "type": "glossary",
+      "slug": "secretagogue",
+      "title": "Secretagogue",
+      "aliases": [
+        "growth hormone secretagogue",
+        "GH secretagogue",
+        "secretagogues"
+      ],
+      "subtitle": "A secretagogue is a substance that prompts a gland to release something it already makes; in peptide talk it usually means a growth hormone secretagogue, which makes the pituitary release more of its own growth hormone.",
+      "href": "/glossary/secretagogue"
+    },
+    {
+      "type": "glossary",
+      "slug": "stack",
+      "title": "Stack",
+      "aliases": [
+        "stacking",
+        "peptide stack",
+        "combination regimen"
+      ],
+      "subtitle": "A stack is an informal term for using two or more peptides (or peptides alongside other drugs) during the same timeframe to target overlapping or complementary pathways. Unlike tested clinical combinations, most online peptide stacks have never been evaluated together in human safety trials.",
+      "href": "/glossary/stack"
+    },
+    {
+      "type": "glossary",
+      "slug": "sterile-water",
+      "title": "Sterile water",
+      "aliases": [
+        "sterile water for injection",
+        "SWFI",
+        "preservative-free sterile water"
+      ],
+      "subtitle": "Sterile water for injection (SWFI) is highly purified, endotoxin-controlled water that has been sterilised without any added antimicrobial preservative, buffer, or electrolytes. Because it contains no preservative, any punctured vial is intended for single use and immediate disposal.",
+      "href": "/glossary/sterile-water"
+    },
+    {
+      "type": "glossary",
+      "slug": "subcutaneous",
+      "title": "Subcutaneous",
+      "aliases": [
+        "SubQ",
+        "subcutaneous injection",
+        "SC injection"
+      ],
+      "subtitle": "Subcutaneous refers to the fatty connective-tissue layer (subcutis) lying directly beneath the skin's dermis and above the underlying muscle fascia. A subcutaneous injection delivers a small liquid volume into that fat layer using a short, fine needle for steady systemic absorption.",
+      "href": "/glossary/subcutaneous"
+    },
+    {
+      "type": "glossary",
+      "slug": "titration",
+      "title": "Titration",
+      "aliases": [
+        "dose titration",
+        "dose escalation",
+        "step-up dosing"
+      ],
+      "subtitle": "Titration is the gradual adjustment of a medicine's dose in planned steps over days or weeks until it reaches an effective maintenance level or the highest strength a person tolerates comfortably. It reduces acute side effects while blood concentrations climb toward steady state.",
+      "href": "/glossary/titration"
+    },
+    {
+      "type": "glossary",
+      "slug": "u-100-syringe",
+      "title": "U-100 syringe",
+      "aliases": [
+        "U-100 insulin syringe",
+        "100-unit syringe",
+        "U-100"
+      ],
+      "subtitle": "A U-100 syringe is a small-volume insulin syringe calibrated at 100 units per 1.0 millilitre (0.01 mL per unit). It comes in 1.0 mL (100-unit), 0.5 mL (50-unit), and 0.3 mL (30-unit) barrel capacities that all share the exact same volume per single unit.",
+      "href": "/glossary/u-100-syringe"
+    },
+    {
+      "type": "glossary",
+      "slug": "vial",
+      "title": "Vial",
+      "aliases": [
+        "multi-dose vial",
+        "single-dose vial",
+        "lyophilized vial"
+      ],
+      "subtitle": "A vial is a small sealed glass container capped with a penetrable rubber stopper and crimped metal seal that holds a sterile liquid or freeze-dried medicine for needle withdrawal. Vials are designated as either single-dose (no preservative, discard immediately after one draw) or multi-dose (preserved for repeated draws within a set time limit).",
+      "href": "/glossary/vial"
+    },
+    {
+      "type": "glossary",
+      "slug": "wada",
+      "title": "WADA",
+      "aliases": [
+        "World Anti-Doping Agency",
+        "Prohibited List",
+        "WADA Prohibited List"
+      ],
+      "subtitle": "WADA is the World Anti-Doping Agency, the body that publishes the Prohibited List of substances and methods banned in sport, which anti-doping organisations use when they test athletes.",
+      "href": "/glossary/wada"
+    },
+    {
+      "type": "glossary",
+      "slug": "washout",
+      "title": "Washout",
+      "aliases": [
+        "washout period",
+        "drug washout",
+        "clearance interval"
+      ],
+      "subtitle": "A washout is a drug-free interval after stopping a peptide or medicine so circulating levels clear from the body and physiological effects return toward baseline. Clinicians use washout windows before switching therapies, planning pregnancy, or separating arms in crossover clinical trials.",
+      "href": "/glossary/washout"
+    },
+    {
+      "type": "glossary",
+      "slug": "mcg",
+      "title": "mcg",
+      "aliases": [
+        "microgram",
+        "micrograms",
+        "µg"
+      ],
+      "subtitle": "A microgram (mcg) is a metric unit of mass equal to one-thousandth of a milligram (0.001 mg) and one-millionth of a gram. Many potent peptides are measured in micrograms because active doses are far smaller than a single milligram.",
+      "href": "/glossary/mcg"
+    },
+    {
+      "type": "glossary",
+      "slug": "mg",
+      "title": "mg",
+      "aliases": [
+        "milligram",
+        "milligrams"
+      ],
+      "subtitle": "A milligram (mg) is a metric unit of mass equal to one-thousandth of a gram (0.001 g) and exactly 1,000 micrograms (1,000 mcg). It is the standard weight unit printed on most peptide vial labels, pre-filled pens, and oral tablets.",
+      "href": "/glossary/mg"
+    },
+    {
+      "type": "post",
+      "slug": "bacteriostatic-vs-sterile-water",
+      "title": "Bacteriostatic water vs sterile water",
+      "aliases": [],
+      "subtitle": "Bacteriostatic water is sterile water plus 0.9% benzyl alcohol, which slows bacterial growth in a multi-dose vial. Sterile water has no preservative and is for a single use.",
+      "href": "/guides/bacteriostatic-vs-sterile-water",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "compounded-glp-1s-explained",
+      "title": "Compounded GLP-1s explained",
+      "aliases": [],
+      "subtitle": "Compounded semaglutide and tirzepatide are pharmacy-made versions of approved drugs, and the trial results behind the brand products do not carry over to them.",
+      "href": "/guides/compounded-glp-1s-explained",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "hhs-draft-503a-peptide-policy-october-2026",
+      "title": "HHS draft 503A enforcement-discretion notice for select peptides: what 91 FR 68526 says",
+      "aliases": [],
+      "subtitle": "A primary-source check of the October 2026 Federal Register notice: a draft, conditional and non-binding policy on 503A compounding, with the peptide list only partly verified.",
+      "href": "/news/hhs-draft-503a-peptide-policy-october-2026",
+      "postType": "news"
+    },
+    {
+      "type": "post",
+      "slug": "how-to-read-a-certificate-of-analysis",
+      "title": "How to read a certificate of analysis (COA)",
+      "aliases": [],
+      "subtitle": "A certificate of analysis lists test results for one batch, and it means something only when the laboratory is named, the tests are listed and the lot number matches the vial in your hand.",
+      "href": "/guides/how-to-read-a-certificate-of-analysis",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "how-to-read-a-syringe",
+      "title": "How to read a syringe (U-100, U-50 and U-30)",
+      "aliases": [],
+      "subtitle": "On U-100, U-50 and U-30 insulin syringes, one unit is always 0.01 mL. Only the barrel size and the spacing of the lines change, and that spacing is where most reading mistakes start.",
+      "href": "/guides/how-to-read-a-syringe",
+      "postType": "guide"
     },
     {
       "type": "post",
       "slug": "how-to-reconstitute-peptides",
-      "title": "How peptide reconstitution maths works",
+      "title": "How to reconstitute peptides",
       "aliases": [],
-      "subtitle": "A clear, step-by-step walkthrough of concentration arithmetic — converting vial milligrams, diluent millilitres, and syringe units without guesswork.",
+      "subtitle": "Adding water to a dry vial never changes how much peptide is inside, only how concentrated it is. Convert to micrograms, divide by the millilitres, and the syringe reading follows.",
       "href": "/guides/how-to-reconstitute-peptides",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "how-to-store-peptides",
+      "title": "How to store peptides: dry powder and mixed vials",
+      "aliases": [],
+      "subtitle": "Most unopened liquid peptide medicines are refrigerated at 2 to 8 °C and never frozen, but the product label always wins. Mixed Egrifta WR, for one, must stay at room temperature.",
+      "href": "/guides/how-to-store-peptides",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "how-to-tell-good-peptide-research-from-hype",
+      "title": "How to tell good peptide research from hype",
+      "aliases": [],
+      "subtitle": "Good research asks a question a study can answer. Hype takes an animal result or a mechanism and presents it as a benefit in people, and a handful of checks will tell the two apart.",
+      "href": "/guides/how-to-tell-good-peptide-research-from-hype",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "injection-site-rotation",
+      "title": "Injection site rotation",
+      "aliases": [],
+      "subtitle": "Moving each injection to a new spot protects the skin and the fat beneath it, and the labels of semaglutide, tirzepatide and tesamorelin all ask for it.",
+      "href": "/guides/injection-site-rotation",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "peptide-cycling-explained",
+      "title": "Peptide cycling explained",
+      "aliases": [],
+      "subtitle": "Trials support gaps in dosing only where the biology calls for them, approved long-term medicines are not cycled, and for most research compounds no trial has tested the on/off blocks that circulate online.",
+      "href": "/guides/peptide-cycling-explained",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "peptide-side-effects-to-watch-for",
+      "title": "Peptide side effects to watch for",
+      "aliases": [],
+      "subtitle": "Approved GLP-1 medicines have well-measured side effects, mostly in the gut, while research compounds mostly have case reports and animal studies, which is a thinner kind of evidence.",
+      "href": "/guides/peptide-side-effects-to-watch-for",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "peptides-and-drug-testing",
+      "title": "Peptides and drug testing (WADA)",
+      "aliases": [],
+      "subtitle": "The World Anti-Doping Agency's Prohibited List covers many peptides, including an approved prescription medicine, athletes answer for whatever is in their sample, and laboratories have built tests for most of the compounds people discuss.",
+      "href": "/guides/peptides-and-drug-testing",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "research-use-only-explained",
+      "title": "Research-use-only explained",
+      "aliases": [],
+      "subtitle": "A research-use-only label is a seller's statement that a product is meant for laboratory work, not a quality grade, and no medicine safeguards stand behind it.",
+      "href": "/guides/research-use-only-explained",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "what-503a-vs-503b-means",
+      "title": "What 503A vs 503B means",
+      "aliases": [],
+      "subtitle": "Section 503A covers pharmacies that compound for a named patient, section 503B covers registered outsourcing facilities that make batches, and a research-use-only vial belongs to neither.",
+      "href": "/guides/what-503a-vs-503b-means",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "glp-1-costs-with-and-without-insurance",
+      "title": "What GLP-1 medicines cost, with and without insurance",
+      "aliases": [],
+      "subtitle": "A GLP-1 medicine has several prices at once, from the list price to what a plan pays to what the patient pays, and the gaps between them explain most of the confusion and a good share of who stays on treatment.",
+      "href": "/guides/glp-1-costs-with-and-without-insurance",
+      "postType": "guide"
+    },
+    {
+      "type": "post",
+      "slug": "what-are-peptides",
+      "title": "What are peptides?",
+      "aliases": [],
+      "subtitle": "A peptide is a short chain of amino acids. The word describes chemistry only, so it says nothing about whether a product is approved, tested or safe.",
+      "href": "/guides/what-are-peptides",
       "postType": "guide"
     }
   ]

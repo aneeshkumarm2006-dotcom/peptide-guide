@@ -1,0 +1,17 @@
+{
+  "title": "Characterization of a delta-electroencephalogram (-sleep)-inducing peptide",
+  "slug": "dsip-discovery-schoenenberger-1977",
+  "shortName": "Schoenenberger & Monnier (1977)",
+  "authors": "Schoenenberger GA, Monnier M",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 1977,
+  "type": "Animal",
+  "sampleSize": "58 rabbits (double-blind ICV infusion)",
+  "finding": "Isolated and sequenced the nonapeptide Trp-Ala-Gly-Gly-Asp-Ala-Ser-Gly-Glu from rabbits; of nine synthetic peptides infused into the brain ventricles under double-blind conditions, only the intact synthetic nonapeptide (not fragments or analogues) enhanced EEG delta waves and spindles.",
+  "pmid": "265572",
+  "doi": "10.1073/pnas.74.3.1282",
+  "peptides": [
+    "dsip"
+  ],
+  "sample": false
+}

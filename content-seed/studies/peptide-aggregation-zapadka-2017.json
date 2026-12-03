@@ -1,0 +1,15 @@
+{
+  "title": "Factors affecting the physical stability (aggregation) of peptide therapeutics",
+  "slug": "peptide-aggregation-zapadka-2017",
+  "shortName": "Zapadka et al. (Interface Focus)",
+  "authors": "Zapadka KL, Becher FJ, Gomes Dos Santos AL, et al.",
+  "journal": "Interface Focus",
+  "year": 2017,
+  "type": "Observational",
+  "sampleSize": "Biophysical review of therapeutic peptide aggregation",
+  "finding": "Reviews intrinsic sequence factors and external stresses (temperature, pH, agitation, air-water and container surfaces, impurities, and lyophilisation) that drive peptide self-association into amorphous aggregates and insoluble fibrils.",
+  "pmid": "29147559",
+  "doi": "10.1098/rsfs.2017.0030",
+  "peptides": [],
+  "sample": false
+}

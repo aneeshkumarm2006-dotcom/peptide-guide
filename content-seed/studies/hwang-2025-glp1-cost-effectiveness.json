@@ -1,0 +1,15 @@
+{
+  "title": "Lifetime Health Effects and Cost-Effectiveness of Tirzepatide and Semaglutide in US Adults",
+  "slug": "hwang-2025-glp1-cost-effectiveness",
+  "shortName": "Hwang et al. (Cost-Effectiveness)",
+  "authors": "Hwang JH, Laiteerapong N, Huang ES, et al.",
+  "journal": "JAMA Health Forum",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "4,823 (microsimulation cohort)",
+  "finding": "Lifetime economic modelling projected substantial reductions in obesity, diabetes, and cardiovascular disease with tirzepatide (+0.35 QALYs) and semaglutide (+0.25 QALYs), but incremental cost-effectiveness ratios of $197,023/QALY and $467,676/QALY exceeded standard thresholds, requiring 30.5% and 81.9% further net-price discounts to reach $100,000/QALY.",
+  "pmid": "40085108",
+  "doi": "10.1001/jamahealthforum.2024.5586",
+  "peptides": ["semaglutide", "tirzepatide"],
+  "sample": false
+}

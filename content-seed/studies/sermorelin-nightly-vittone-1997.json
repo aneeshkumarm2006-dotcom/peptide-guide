@@ -1,0 +1,15 @@
+{
+  "title": "Effects of single nightly injections of growth hormone-releasing hormone (GHRH 1-29) in healthy elderly men",
+  "slug": "sermorelin-nightly-vittone-1997",
+  "shortName": "Vittone et al. (Metabolism)",
+  "authors": "Vittone J, Blackman MR, Busby-Whitehead J, et al.",
+  "journal": "Metabolism",
+  "year": 1997,
+  "type": "Observational",
+  "sampleSize": "11",
+  "finding": "Six weeks of single nightly subcutaneous GHRH(1-29) 2 mg in 11 healthy men aged 64-76 increased nocturnal GH release and improved 2 of 6 strength tests plus abdominal crunch endurance, but did not change serum IGF-1, DEXA lean or fat mass, body weight, lipids, or oral glucose tolerance.",
+  "pmid": "9005976",
+  "doi": "10.1016/S0026-0495(97)90174-8",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

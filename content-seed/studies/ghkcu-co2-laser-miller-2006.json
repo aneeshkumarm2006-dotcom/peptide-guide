@@ -1,0 +1,17 @@
+{
+  "title": "Effects of topical copper tripeptide complex on CO2 laser-resurfaced skin",
+  "slug": "ghkcu-co2-laser-miller-2006",
+  "shortName": "Miller et al. (Post-CO2 laser RCT)",
+  "authors": "Miller TR, Wagner JD, Baack BR, et al.",
+  "journal": "Arch Facial Plast Surg",
+  "year": 2006,
+  "type": "RCT",
+  "sampleSize": "13 patients",
+  "finding": "In 13 patients randomised after circumoral CO2 laser resurfacing, topical GHK-Cu showed no statistically significant benefit over control on computer-measured erythema resolution, blinded wrinkle scoring, or objective skin quality, though patient satisfaction was higher (P = 0.04).",
+  "pmid": "16847171",
+  "doi": "10.1001/archfaci.8.4.252",
+  "peptides": [
+    "ghk-cu"
+  ],
+  "sample": false
+}

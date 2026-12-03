@@ -1,0 +1,15 @@
+{
+  "title": "Oral Semaglutide at a Dose of 25 mg in Adults with Overweight or Obesity",
+  "slug": "oasis-4-wharton-2025",
+  "shortName": "OASIS 4 (Wharton et al.)",
+  "authors": "Wharton S, Lingvay I, Bogdanski P, et al.",
+  "journal": "N Engl J Med",
+  "year": 2025,
+  "type": "RCT",
+  "sampleSize": "307",
+  "finding": "In adults with overweight or obesity without diabetes, once-daily oral semaglutide 25 mg plus lifestyle intervention produced an estimated mean body-weight change of -13.6% at 64 weeks versus -2.2% with placebo (difference -11.4 percentage points; P<0.001); gastrointestinal adverse events occurred in 74.0% versus 42.2%.",
+  "pmid": "40934115",
+  "doi": "10.1056/NEJMoa2500969",
+  "peptides": ["semaglutide"],
+  "sample": false
+}

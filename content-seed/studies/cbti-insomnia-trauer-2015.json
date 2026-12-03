@@ -1,0 +1,15 @@
+{
+  "title": "Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis",
+  "slug": "cbti-insomnia-trauer-2015",
+  "shortName": "Trauer et al. (2015)",
+  "authors": "Trauer JM, Qian MY, Doyle JS, et al.",
+  "journal": "Ann Intern Med",
+  "year": 2015,
+  "type": "RCT",
+  "sampleSize": "20 RCTs (1,162 adults with chronic insomnia)",
+  "finding": "Multimodal cognitive behavioural therapy for insomnia shortened sleep-onset latency by 19.0 minutes, cut wake after sleep onset by 26.0 minutes, and increased sleep efficiency by 9.9 percentage points versus inactive comparators, with durable post-treatment benefits and no reported adverse events.",
+  "pmid": "26054060",
+  "doi": "10.7326/M14-2841",
+  "peptides": [],
+  "sample": false
+}

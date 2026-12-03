@@ -1,0 +1,17 @@
+{
+  "title": "The Mitochondrial-Encoded Peptide MOTS-c Translocates to the Nucleus to Regulate Nuclear Gene Expression in Response to Metabolic Stress",
+  "slug": "motsc-nucleus-kim-2018",
+  "shortName": "Kim et al. (2018, Cell Metab)",
+  "authors": "Kim KH, Son JM, Benayoun BA, et al.",
+  "journal": "Cell Metab",
+  "year": 2018,
+  "type": "In vitro",
+  "sampleSize": "Cellular metabolic-stress models",
+  "finding": "Showed that under glucose restriction and metabolic stress, endogenous MOTS-c translocates to the cell nucleus in an AMPK-dependent manner and interacts with NRF2 to regulate antioxidant-response nuclear gene expression.",
+  "pmid": "29983246",
+  "doi": "10.1016/j.cmet.2018.06.008",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

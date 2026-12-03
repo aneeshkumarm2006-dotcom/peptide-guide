@@ -34,11 +34,19 @@ import {
   formatCheckedLabel,
   formatDisplayDate,
   getAutoLinkCatalog,
+  getBlendsForPeptide,
   getComparisonsForPeptide,
   getPeptideBySlug,
+  getPerVialPagesForPeptide,
+  getPostsForPeptide,
   getPublishedPeptideSlugs,
 } from "@/lib/data/index";
+import { getAlternativesSlugs } from "@/lib/data/alternatives";
+import { getResearchSummaries } from "@/lib/data/research";
 import { MarkdownContent } from "@/lib/markdown/index";
+import { costHref, hasCostExplainer } from "@/lib/peptides/cost";
+import { researchHref } from "@/lib/research/research-helpers";
+import { perVialHref } from "@/lib/peptides/per-vial";
 import {
   buildPeptideCitationTargets,
   buildPeptideQuickFactDescriptors,
@@ -53,6 +61,8 @@ import {
 } from "@/lib/peptides/profile-sections";
 import { absoluteUrl } from "@/lib/site";
 import { cn } from "@/lib/utils";
+
+export const ensureStatic = "navigation";
 
 interface PeptideProfilePageProps {
   params: Promise<{ slug: string }>;
@@ -142,7 +152,21 @@ export default async function PeptideProfilePage({
     notFound();
   }
 
-  const comparisons = await getComparisonsForPeptide(peptide.id);
+  const [comparisons, relatedPosts, blends, vialPages] = await Promise.all([
+    getComparisonsForPeptide(peptide.id),
+    getPostsForPeptide(peptide.id, 4),
+    getBlendsForPeptide(peptide.id),
+    getPerVialPagesForPeptide(peptide.slug),
+  ]);
+
+  const [alternativesSlugs, researchSummaries] = await Promise.all([
+    getAlternativesSlugs(),
+    getResearchSummaries(),
+  ]);
+  const hasAlternativesPage = alternativesSlugs.includes(peptide.slug);
+  const peptideResearch = researchSummaries.filter((item) =>
+    item.peptides.some((entry) => entry.slug === peptide.slug),
+  );
 
   // Pure section computations
   const visibleLabelDoses = getVisibleLabelDoses(peptide);
@@ -150,8 +174,14 @@ export default async function PeptideProfilePage({
   const showReconstitution = peptide.reconstitutionPreset !== null;
   const showSideEffects = hasSideEffectsSection(peptide);
   const showCost = peptide.priceRanges.length > 0;
+  const showCostExplainerLink = hasCostExplainer(peptide);
   const showLegalAccess = Boolean(peptide.legalAccessSummary?.trim());
-  const showRelated = hasRelatedSection(peptide, comparisons.length);
+  const showRelated = hasRelatedSection(
+    peptide,
+    comparisons.length,
+    relatedPosts.length,
+    blends.length,
+  );
   const showFaqs = peptide.faqs.length > 0;
 
   const references = buildPeptideReferences(peptide);
@@ -160,6 +190,8 @@ export default async function PeptideProfilePage({
 
   const toc = buildPeptideToc(peptide, {
     comparisonsCount: comparisons.length,
+    postsCount: relatedPosts.length,
+    blendsCount: blends.length,
     referencesCount: references.length,
   });
 
@@ -680,6 +712,31 @@ export default async function PeptideProfilePage({
             className="my-0"
           />
 
+          {vialPages.length > 0 ? (
+            <div
+              data-testid="per-vial-links"
+              className="card-surface space-y-3 p-5 sm:p-6"
+            >
+              <h3 className="font-sans text-[16px] font-semibold text-ink">
+                Maths for specific vial sizes
+              </h3>
+              <ul className="flex flex-wrap gap-2.5">
+                {vialPages.map((item) => (
+                  <li key={item.slug}>
+                    <Link
+                      href={perVialHref(item.peptideSlug, item.vialMg)}
+                      prefetch={false}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-4 py-2 font-mono text-[13.5px] font-medium text-ink transition-colors hover:border-primary/40 hover:bg-secondary hover:text-primary"
+                    >
+                      <span>{formatCalcNumber(item.vialMg, 3)} mg vial</span>
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+
           <div className="card-surface p-5 sm:p-6">
             <h3 className="font-sans text-[16px] font-semibold text-ink">
               Storage before and after mixing
@@ -1088,6 +1145,18 @@ export default async function PeptideProfilePage({
             sells nothing, lists no sellers, clinics, or pharmacies, and carries
             no affiliate links.
           </p>
+
+          {showCostExplainerLink ? (
+            <Link
+              href={costHref(peptide.slug)}
+              data-testid="cost-explainer-link"
+              prefetch={false}
+              className="inline-flex items-center gap-1.5 text-[14.5px] font-medium text-primary hover:text-primary-hover hover:underline underline-offset-3"
+            >
+              <span>Read the {peptide.name} cost explainer</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          ) : null}
         </section>
       ) : null}
 
@@ -1124,6 +1193,54 @@ export default async function PeptideProfilePage({
               </span>
             </div>
           </div>
+        </section>
+      ) : null}
+
+      {/* 12b. GO DEEPER: trial write-ups and alternatives (hidden when neither exists) */}
+      {hasAlternativesPage || peptideResearch.length > 0 ? (
+        <section
+          id="go-deeper"
+          aria-labelledby="go-deeper-heading"
+          className="scroll-mt-24 space-y-4"
+        >
+          <div>
+            <p className="eyebrow">Go deeper</p>
+            <h2 id="go-deeper-heading" className="heading-section mt-2">
+              Trial summaries and alternatives
+            </h2>
+          </div>
+          <ul className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+            {peptideResearch.map((item) => (
+              <li key={item.slug}>
+                <Link
+                  href={researchHref(item.slug)}
+                  data-testid="research-summary-link"
+                  prefetch={false}
+                  className="group card-interactive flex h-full items-center justify-between gap-3 p-4"
+                >
+                  <span className="font-serif text-[19px] text-ink group-hover:text-primary">
+                    {item.shortName ?? item.headline}: plain-English summary
+                  </span>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+            {hasAlternativesPage ? (
+              <li>
+                <Link
+                  href={`/peptides/${peptide.slug}/alternatives`}
+                  data-testid="alternatives-link"
+                  prefetch={false}
+                  className="group card-interactive flex h-full items-center justify-between gap-3 p-4"
+                >
+                  <span className="font-serif text-[19px] text-ink group-hover:text-primary">
+                    Alternatives to {peptide.name}
+                  </span>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                </Link>
+              </li>
+            ) : null}
+          </ul>
         </section>
       ) : null}
 
@@ -1173,6 +1290,38 @@ export default async function PeptideProfilePage({
             </div>
           ) : null}
 
+          {blends.length > 0 ? (
+            <div className="space-y-3" data-testid="blend-links">
+              <h3 className="heading-sub">Blends that contain {peptide.name}</h3>
+              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+                {blends.map((item) => (
+                  <Link
+                    key={item.id}
+                    href={`/peptides/blends/${item.slug}`}
+                    prefetch={false}
+                    className="group card-interactive flex flex-col justify-between p-4 sm:p-5"
+                  >
+                    <div>
+                      <p className="font-serif text-[20px] text-ink transition-colors group-hover:text-primary">
+                        {item.name}
+                      </p>
+                      <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
+                        {item.summary}
+                      </p>
+                    </div>
+                    <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
+                      Read blend profile
+                      <ArrowRight
+                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ) : null}
+
           {peptide.relatedPeptides.length > 0 ? (
             <div className="space-y-3">
               <h3 className="heading-sub">Related compounds</h3>
@@ -1203,13 +1352,53 @@ export default async function PeptideProfilePage({
                   <Link
                     key={goal.id}
                     href={`/goals/${goal.slug}`}
-                    prefetch={false}
                     className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-4 py-2 text-[14.5px] font-medium text-ink transition-colors hover:border-primary/40 hover:bg-secondary hover:text-primary"
                   >
                     <span>{goal.name}</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 ))}
+              </div>
+            </div>
+          ) : null}
+
+          {relatedPosts.length > 0 ? (
+            <div className="space-y-3">
+              <h3 className="heading-sub">Related guides &amp; updates</h3>
+              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+                {relatedPosts.map((post) => {
+                  const href =
+                    post.type === "news"
+                      ? `/news/${post.slug}`
+                      : `/guides/${post.slug}`;
+                  return (
+                    <Link
+                      key={post.id}
+                      href={href}
+                      className="group card-interactive flex flex-col justify-between p-4 sm:p-5"
+                    >
+                      <div>
+                        <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-primary">
+                          {post.type === "news" ? "News update" : "Guide"} ·{" "}
+                          {post.readingTimeMinutes} min read
+                        </p>
+                        <p className="mt-1.5 font-serif text-[20px] leading-[1.22] text-ink transition-colors group-hover:text-primary">
+                          {post.title}
+                        </p>
+                        <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
+                          {post.dek}
+                        </p>
+                      </div>
+                      <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
+                        {post.type === "news" ? "Read update" : "Read guide"}
+                        <ArrowRight
+                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </span>
+                    </Link>
+                  );
+                })}
               </div>
             </div>
           ) : null}

@@ -94,3 +94,42 @@ export async function getPostBySlug(
   if (!doc) return null;
   return serializePostDetail(doc);
 }
+
+export async function getPostsForPeptide(
+  peptideId: string,
+  limit?: number,
+): Promise<PostSummaryDTO[]> {
+  return getPostsForPeptides([peptideId], limit);
+}
+
+/**
+ * Returns published guides and news posts referencing any of the given
+ * peptide IDs, driving data-backed cross-links from profiles, goals, and comparisons.
+ */
+export async function getPostsForPeptides(
+  peptideIds: readonly string[],
+  limit?: number,
+): Promise<PostSummaryDTO[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CACHE_TAGS.posts, CACHE_TAGS.peptides);
+
+  const uniqueIds = Array.from(new Set(peptideIds.filter(Boolean)));
+  if (uniqueIds.length === 0) return [];
+
+  await connectToDatabase();
+  let query = PostModel.find({
+    status: "published",
+    relatedPeptides: { $in: uniqueIds },
+  })
+    .populate({ path: "author", match: { status: "published" } })
+    .populate({ path: "reviewer", match: { status: "published" } })
+    .sort({ publishedAt: -1, updatedAt: -1 });
+
+  if (typeof limit === "number" && limit > 0) {
+    query = query.limit(limit);
+  }
+
+  const docs = await query.lean();
+  return docs.map(serializePostSummary);
+}

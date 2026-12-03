@@ -1,0 +1,17 @@
+{
+  "title": "Mitochondrial-Derived Peptide MOTS-c Attenuates Vascular Calcification and Secondary Myocardial Remodeling via Adenosine Monophosphate-Activated Protein Kinase Signaling Pathway",
+  "slug": "motsc-vascular-calcification-wei-2020",
+  "shortName": "Wei et al. (2020)",
+  "authors": "Wei M, Gan L, Liu Z, et al.",
+  "journal": "Cardiorenal Med",
+  "year": 2020,
+  "type": "Animal",
+  "sampleSize": "Vitamin D3 + nicotine rat vascular-calcification model",
+  "finding": "Daily MOTS-c (5 mg/kg for 4 weeks) attenuated aortic vascular calcification and secondary myocardial remodelling in rats, increasing phosphorylated AMPK while suppressing AT-1 and ET-B receptor expression.",
+  "pmid": "31694019",
+  "doi": "10.1159/000503224",
+  "peptides": [
+    "mots-c"
+  ],
+  "sample": false
+}

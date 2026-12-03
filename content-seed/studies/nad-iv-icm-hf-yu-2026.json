@@ -1,0 +1,17 @@
+{
+  "title": "Effect of Nicotinamide Adenine Dinucleotide on Heart Failure Caused by Ischemic Cardiomyopathy: A Randomized, Placebo-Controlled Trial",
+  "slug": "nad-iv-icm-hf-yu-2026",
+  "shortName": "Yu et al. (2026, ICM HF)",
+  "authors": "Yu X, Xu J, Cao J, et al.",
+  "journal": "Am J Cardiovasc Drugs",
+  "year": 2026,
+  "type": "RCT",
+  "sampleSize": "180 adults with ischaemic cardiomyopathy (LVEF <=45%)",
+  "finding": "In a single-centre randomised placebo-controlled trial, 7 days of hospital IV NAD+ (10 mg/day) alongside guideline-directed heart-failure therapy improved 1-month LVEF (45.44% vs 42.44%, P = 0.024) without reaching statistical significance on 7-day NT-proBNP (P = 0.102) or 6-month composite MACCE (14.6% vs 24.7%, P = 0.089).",
+  "pmid": "40954388",
+  "doi": "10.1007/s40256-025-00764-7",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

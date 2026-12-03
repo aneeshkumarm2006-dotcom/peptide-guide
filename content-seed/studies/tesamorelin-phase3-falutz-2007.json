@@ -1,0 +1,15 @@
+{
+  "title": "Metabolic effects of a growth hormone-releasing factor in patients with HIV",
+  "slug": "tesamorelin-phase3-falutz-2007",
+  "shortName": "Study 1 (Falutz et al.)",
+  "authors": "Falutz J, Allas S, Blot K, et al.",
+  "journal": "N Engl J Med",
+  "year": 2007,
+  "type": "RCT",
+  "sampleSize": "412",
+  "finding": "Over 26 weeks in adults with HIV-associated abdominal fat accumulation, daily subcutaneous tesamorelin 2 mg reduced visceral adipose tissue by 15.2% versus a 5.0% increase with placebo, lowered triglycerides by 50 mg/dL versus a 9 mg/dL rise, and lowered the total-to-HDL cholesterol ratio by 0.31 versus a 0.21 rise.",
+  "pmid": "18057338",
+  "doi": "10.1056/NEJMoa072375",
+  "peptides": ["tesamorelin"],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Metabolic studies of a synthetic lipolytic domain (AOD9604) of human growth hormone",
+  "slug": "aod9604-zucker-rats-ng-2000",
+  "shortName": "Ng et al. (Horm Res)",
+  "authors": "Ng FM, Sun J, Sharma L, Libinaka R, Jiang WJ, Gianello R",
+  "journal": "Horm Res",
+  "year": 2000,
+  "type": "Animal",
+  "sampleSize": "Obese Zucker rats",
+  "finding": "Daily oral AOD9604 at 500 mcg/kg for 19 days cut body-weight gain by more than half in obese Zucker rats (15.8 vs 35.6 g) and raised adipose lipolytic activity without impairing insulin sensitivity on euglycaemic clamp testing.",
+  "pmid": "11146367",
+  "doi": "10.1159/000053183",
+  "peptides": ["aod-9604"],
+  "sample": false
+}

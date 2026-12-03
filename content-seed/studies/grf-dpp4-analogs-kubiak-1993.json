@@ -1,0 +1,15 @@
+{
+  "title": "Position 2 and position 2/Ala15-substituted analogs of bovine growth hormone-releasing factor (bGRF) with enhanced metabolic stability and improved in vivo bioactivity",
+  "slug": "grf-dpp4-analogs-kubiak-1993",
+  "shortName": "Kubiak et al. (J Med Chem)",
+  "authors": "Kubiak TM, Friedman AR, Martin RA, et al.",
+  "journal": "J Med Chem",
+  "year": 1993,
+  "type": "Animal",
+  "sampleSize": "Steers & rat pituitary cells",
+  "finding": "Showed that substituting position 2 alongside Ala15 and Leu27 in GRF(1-29)-NH2 protects the Ala2-Asp3 bond against plasma DPP-IV degradation and increases in vivo GH-releasing bioactivity compared with unmodified GRF.",
+  "pmid": "8464043",
+  "doi": "10.1021/jm00059a014",
+  "peptides": ["cjc-1295-no-dac"],
+  "sample": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Titration and discontinuation of semaglutide for weight management in commercially insured US adults",
+  "slug": "xu-semaglutide-discontinuation-2025",
+  "shortName": "Xu et al. (Obesity)",
+  "authors": "Xu Y, Carrero JJ, Chang AR, et al.",
+  "journal": "Obesity (Silver Spring)",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "15,811 commercially insured adults",
+  "finding": "Among 15,811 commercially insured adults who started semaglutide for weight management, most deviated from the recommended monthly dose-escalation schedule, and by month five 46% had stopped treatment (48% among those starting after supply stabilised). Discontinuation rose from 41% in the lowest copayment fifth to 51% in the highest, and was also higher with lower household income and education.",
+  "pmid": "40464214",
+  "doi": "10.1002/oby.24315",
+  "peptides": [
+    "semaglutide"
+  ],
+  "sample": false
+}

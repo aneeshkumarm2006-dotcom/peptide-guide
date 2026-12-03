@@ -1,0 +1,17 @@
+{
+  "title": "The Effect of Nicotinamide Mononucleotide and Riboside on Skeletal Muscle Mass and Function: A Systematic Review and Meta-Analysis",
+  "slug": "nad-muscle-meta-prokopidis-2025",
+  "shortName": "Prokopidis et al. (2025)",
+  "authors": "Prokopidis K, Moriarty F, Bahat G, et al.",
+  "journal": "J Cachexia Sarcopenia Muscle",
+  "year": 2025,
+  "type": "Observational",
+  "sampleSize": "Meta-analysis of NMN/NR RCTs (mean age 60.9-83 yr)",
+  "finding": "Pooled RCT analyses found no significant effect of oral NMN on skeletal muscle index (P = 0.14), handgrip strength (P = 0.42-0.56), gait speed (P = 0.79), or 5-time chair stand (P = 0.41), concluding current evidence does not support precursors for sarcopenia.",
+  "pmid": "40275690",
+  "doi": "10.1002/jcsm.13799",
+  "peptides": [
+    "nad-plus"
+  ],
+  "sample": false
+}

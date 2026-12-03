@@ -1,0 +1,15 @@
+{
+  "title": "Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes",
+  "slug": "leader-marso-2016",
+  "shortName": "LEADER (Marso et al.)",
+  "authors": "Marso SP, Daniels GH, Brown-Frandsen K, et al.",
+  "journal": "N Engl J Med",
+  "year": 2016,
+  "type": "RCT",
+  "sampleSize": "9,340",
+  "finding": "Over a median 3.8-year follow-up in adults with type 2 diabetes at high cardiovascular risk, once-daily liraglutide lowered major adverse cardiovascular events compared with placebo (13.0% vs 14.9%; HR 0.87, 95% CI 0.78 to 0.97; P=0.01 for superiority), cardiovascular death (4.7% vs 6.0%; HR 0.78), and all-cause death (8.2% vs 9.6%; HR 0.85).",
+  "pmid": "27295427",
+  "doi": "10.1056/NEJMoa1603827",
+  "peptides": ["liraglutide"],
+  "sample": false
+}

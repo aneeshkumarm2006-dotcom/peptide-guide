@@ -1,0 +1,15 @@
+{
+  "title": "Growth hormone releasing hormone improves the cognition of healthy older adults",
+  "slug": "sermorelin-cognition-vitiello-2006",
+  "shortName": "Vitiello et al. (Neurobiol Aging)",
+  "authors": "Vitiello MV, Moe KE, Merriam GR, et al.",
+  "journal": "Neurobiol Aging",
+  "year": 2006,
+  "type": "RCT",
+  "sampleSize": "89",
+  "finding": "Six months of daily growth hormone-releasing hormone versus placebo in 89 healthy older adults (mean age 68) improved scores on WAIS-R performance IQ, picture arrangement, verbal sets, and single-dual task testing across men and women.",
+  "pmid": "16399214",
+  "doi": "10.1016/j.neurobiolaging.2005.01.010",
+  "peptides": ["sermorelin"],
+  "sample": false
+}

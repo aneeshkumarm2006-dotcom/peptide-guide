@@ -1,0 +1,17 @@
+{
+  "title": "Pulsatile Gonadotropin-Releasing Hormone Therapy Is Associated With Better Spermatogenic Outcomes than Gonadotropin Therapy in Patients With Pituitary Stalk Interruption Syndrome",
+  "slug": "gnrh-psis-sperm-zhang-2024",
+  "shortName": "Zhang et al. (2024)",
+  "authors": "Zhang J, Zhu Y, Zhang R, et al.",
+  "journal": "Endocr Pract",
+  "year": 2024,
+  "type": "Observational",
+  "sampleSize": "119 men with PSIS (59 GnRH, 60 hMG/hCG)",
+  "finding": "In men with pituitary stalk interruption syndrome treated >=6 months, pulsatile GnRH achieved earlier spermatogenesis than hMG/hCG (median 8 vs 15 months, P = 0.019; HR 1.97, P = 0.026), though hMG/hCG yielded higher total testosterone and higher overall success (51.7% vs 33.9%).",
+  "pmid": "38029930",
+  "doi": "10.1016/j.eprac.2023.11.010",
+  "peptides": [
+    "gonadorelin"
+  ],
+  "sample": false
+}

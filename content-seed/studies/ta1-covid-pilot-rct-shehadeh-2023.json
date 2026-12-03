@@ -1,0 +1,17 @@
+{
+  "title": "A Pilot Trial of Thymalfasin (Thymosin-α-1) to Treat Hospitalized Patients With Hypoxemia and Lymphocytopenia Due to Coronavirus Disease 2019 Infection",
+  "slug": "ta1-covid-pilot-rct-shehadeh-2023",
+  "shortName": "Shehadeh et al. (2023)",
+  "authors": "Shehadeh F, Benitez G, Mylona EK, et al.",
+  "journal": "J Infect Dis",
+  "year": 2023,
+  "type": "RCT",
+  "sampleSize": "49 hospitalised hypoxaemic lymphocytopenic COVID-19 adults",
+  "finding": "Prospective open-label randomised pilot trial showed a 3.84-fold higher day-5 CD4+ T-cell recovery on low-flow oxygen (P = 0.01) but no statistically significant improvement in clinical recovery on low-flow (sHR 1.48) or high-flow oxygen (sHR 1.28); nine serious adverse events were judged unrelated.",
+  "pmid": "36056913",
+  "doi": "10.1093/infdis/jiac362",
+  "peptides": [
+    "thymosin-alpha-1"
+  ],
+  "sample": false
+}

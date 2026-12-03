@@ -8,6 +8,7 @@ export type AdminSectionKey =
   | "people"
   | "glossary"
   | "posts"
+  | "pages"
   | "corrections"
   | "redirects"
   | "messages"
@@ -72,6 +73,15 @@ export const ADMIN_SECTIONS: readonly AdminSectionMeta[] = [
     href: "/admin/posts",
     group: "content",
     description: "Editorial guides and regulatory or research news posts.",
+  },
+  {
+    key: "pages",
+    label: "Trust & Utility Pages",
+    singular: "Page",
+    href: "/admin/pages",
+    group: "content",
+    description:
+      "About, methodology, editorial policy, medical disclaimer, privacy, terms, and FAQ copy.",
   },
   {
     key: "studies",

@@ -1,0 +1,17 @@
+{
+  "title": "Pineal-regulating tetrapeptide epitalon improves eye retina condition in retinitis pigmentosa",
+  "slug": "epitalon-retinitis-khavinson-2002",
+  "shortName": "Khavinson et al. (2002, Retinitis)",
+  "authors": "Khavinson V, Razumovsky M, Trofimova S, et al.",
+  "journal": "Neuro Endocrinol Lett",
+  "year": 2002,
+  "type": "Observational",
+  "sampleSize": "Campbell rats + uncontrolled patient series",
+  "finding": "Uncontrolled single-centre report claimed improved retinal bioelectric function in Campbell rats and a positive clinical effect in 90% of treated retinitis pigmentosa patients without randomised controls or published safety reporting.",
+  "pmid": "12195242",
+  "doi": null,
+  "peptides": [
+    "epitalon"
+  ],
+  "sample": false
+}

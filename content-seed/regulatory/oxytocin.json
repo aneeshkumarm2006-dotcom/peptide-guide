@@ -1,0 +1,52 @@
+{
+  "peptide": "oxytocin",
+  "slug": "oxytocin",
+  "legalStatus": "approved",
+  "fdaStatus": "Approved prescription obstetric medicine marketed as Pitocin (NDA 018261, approved 19 Nov 1980; 10 USP units/mL sterile solution for IV infusion or IM injection) and multiple active generic Oxytocin Injection USP approvals (including NDA 018248 and ANDA 200219) for medically indicated labour induction or stimulation, postpartum uterine bleeding control, and adjunctive abortion care. Not approved for elective labour induction, and no intranasal oxytocin spray is currently approved.",
+  "approvedBrands": [
+    "Pitocin"
+  ],
+  "compounding503A": "Not on the 503A bulks list; eligible under section 503A only for patient-specific prescriptions when not essentially a copy of commercially available Oxytocin Injection USP (for example, compounded off-label intranasal sprays or sublingual troches prepared from USP-monograph oxytocin, which are not reviewed for safety or efficacy).",
+  "compounding503B": "Listed as Oxytocin (designated as a component of an approved drug) in 503B Category 1 (Bulk Drug Substances Under Evaluation) on the published 503B interim categories list (updated 21 Mar 2025), subject to restrictions against copying commercially available products outside declared shortages.",
+  "compoundingSummary": "Approved prescription injection (Pitocin and generics) for hospital obstetric use; off-label compounded nasal sprays are unapproved",
+  "rxRequired": true,
+  "wadaStatus": "Not prohibited on the 2026 WADA Prohibited List (approved prescription medicine; athletes should avoid unregulated research vials due to contamination risk)",
+  "countryNotes": [
+    {
+      "region": "United States",
+      "note": "FDA-approved sterile injectable oxytocin products include Pitocin (NDA 018261, Par Health USA, DailyMed SPL updated 21 May 2026), Fresenius Kabi Oxytocin Injection (NDA 018248), and generic ANDA 200219 (Hikma). Intranasal Syntocinon spray was historically discontinued and no intranasal oxytocin product holds FDA approval. Oxytocin** appears in FDA 503B Category 1 (updated 21 Mar 2025) as a component of an FDA-approved drug.",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018261"
+    }
+  ],
+  "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=018261",
+  "sourceTitle": "Drugs@FDA: Pitocin (Oxytocin Injection, USP, NDA 018261)",
+  "checkedDate": "2026-12-03",
+  "changeLog": [
+    {
+      "date": "2026-12-03",
+      "field": "checkedDate",
+      "from": "Initial entry",
+      "to": "Verified active Pitocin (NDA 018261) and generic approvals, May 2026 DailyMed SPL, 503B Category 1 listing, and 2026 WADA non-prohibited status",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e5a66fc-e507-497c-b5ce-44a8c95898ad",
+      "summary": "Confirmed current Pitocin 10 USP units/mL prescribing information, hospital-only IV labour administration warnings, and absence of any approved intranasal oxytocin product."
+    },
+    {
+      "date": "2025-03-21",
+      "field": "compounding503B",
+      "from": "Prior interim categories listing",
+      "to": "Retained Oxytocin in 503B Category 1 (component of an approved drug)",
+      "sourceUrl": "https://www.fda.gov/media/94164/download",
+      "summary": "Updated 503B nominated bulk drug substances list retains Oxytocin in Category 1."
+    },
+    {
+      "date": "2021-05-11",
+      "field": "fdaStatus",
+      "from": "Prior Pitocin prescribing label (SUPPL-31)",
+      "to": "Approved labeling supplement SUPPL-41 for Pitocin (NDA 018261)",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018261Orig1s041lbl.pdf",
+      "summary": "Updated Pitocin prescribing information for 1 mL, 10 mL, and 50 mL pharmacy bulk package presentations."
+    }
+  ],
+  "status": "published",
+  "sample": false
+}

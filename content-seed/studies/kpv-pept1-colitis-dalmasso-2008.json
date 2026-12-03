@@ -1,0 +1,15 @@
+{
+  "title": "PepT1-mediated tripeptide KPV uptake reduces intestinal inflammation",
+  "slug": "kpv-pept1-colitis-dalmasso-2008",
+  "shortName": "Dalmasso et al. (Gastroenterology)",
+  "authors": "Dalmasso G, Charrier-Hisamuddin L, Nguyen HT, et al.",
+  "journal": "Gastroenterology",
+  "year": 2008,
+  "type": "Animal",
+  "sampleSize": "Human cell lines & colitis mice",
+  "finding": "Showed that the di/tripeptide transporter PepT1 carries KPV into intestinal epithelial (Caco2-BBE, HT29) and T cells (Jurkat), where nanomolar KPV inhibits NF-kappaB and MAP kinase pathways, and that oral KPV in drinking water reduced DSS- and TNBS-induced colitis in mice.",
+  "pmid": "18061177",
+  "doi": "10.1053/j.gastro.2007.10.026",
+  "peptides": ["kpv"],
+  "sample": false
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Chemical Composition and Labeling of Substances Marketed as Selective Androgen Receptor Modulators and Sold via the Internet",
+  "slug": "mk677-sarms-mislabeling-van-wagoner-2017",
+  "shortName": "Van Wagoner et al. (JAMA)",
+  "authors": "Van Wagoner RM, Eichner A, Bhasin S, et al.",
+  "journal": "JAMA",
+  "year": 2017,
+  "type": "In vitro",
+  "sampleSize": "44 internet products",
+  "finding": "WADA-accredited laboratory testing of 44 internet-marketed SARM products found that 39% contained other unapproved drugs including ibutamoren (MK-677), 25% contained unlisted substances, 9% contained no active ingredient, and 59% differed substantially from label amounts.",
+  "pmid": "29183075",
+  "doi": "10.1001/jama.2017.17069",
+  "peptides": ["mk-677"],
+  "sample": false
+}
