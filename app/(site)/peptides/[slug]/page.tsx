@@ -10,6 +10,8 @@ import {
   Scale,
   ShieldAlert,
 } from "lucide-react";
+import { CollapsibleProse } from "@/components/site/collapsible-prose";
+import { ComparisonList } from "@/components/site/comparison-list";
 import { EvidenceGradeBadge } from "@/components/site/evidence-grade-badge";
 import { EvidenceLadder } from "@/components/site/evidence-ladder";
 import { FaqAccordion } from "@/components/site/faq-accordion";
@@ -25,11 +27,7 @@ import { ReferencesList } from "@/components/site/references-list";
 import { StudyTable, type StudyRow } from "@/components/site/study-table";
 import { formatCalcNumber } from "@/components/tools/calc-format";
 import { MiniReconstitutionCalculator } from "@/components/tools/mini-reconstitution-calculator";
-import {
-  calculateReconstitution,
-  serializeReconstitutionState,
-  toQueryString,
-} from "@/lib/calc";
+import { serializeReconstitutionState, toQueryString } from "@/lib/calc";
 import {
   formatCheckedLabel,
   formatDisplayDate,
@@ -106,6 +104,67 @@ const INTERACTION_BADGE: Readonly<
       "border-status-compoundable-border bg-status-compoundable-bg text-status-compoundable-fg",
   },
 };
+
+type StudyDesignSummary = ReturnType<typeof summarizeStudyDesigns>;
+
+/** "2 human RCTs · 15 animal" style summary of the study mix. */
+function formatStudyMix(summary: StudyDesignSummary): string {
+  const parts: string[] = [];
+  if (summary.rctCount > 0) {
+    parts.push(`${summary.rctCount} human ${summary.rctCount === 1 ? "RCT" : "RCTs"}`);
+  }
+  if (summary.observationalCount > 0) {
+    parts.push(`${summary.observationalCount} observational`);
+  }
+  if (summary.animalCount > 0) parts.push(`${summary.animalCount} animal`);
+  if (summary.inVitroCount > 0) parts.push(`${summary.inVitroCount} in vitro`);
+  return parts.join(" · ");
+}
+
+interface DoseListItem {
+  key: string;
+  title: string;
+  dose: string;
+  meta: string[];
+  citation: string;
+  href?: string;
+}
+
+/** Stacked dose rows: what was dosed, the dose, then schedule, route and source. */
+function DoseList({ items }: { items: readonly DoseListItem[] }) {
+  return (
+    <ul className="card-surface divide-y divide-border-subtle px-5 sm:px-6">
+      {items.map((item) => (
+        <li key={item.key} className="py-4">
+          <p className="font-medium text-[15px] leading-[1.45] text-ink">
+            {item.title}
+          </p>
+          <p className="mt-1 text-[14.5px] leading-[1.55] text-ink-2">
+            {item.dose}
+          </p>
+          <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-eyebrow">
+            {item.meta.filter(Boolean).length > 0 ? (
+              <span>{item.meta.filter(Boolean).join(" · ")}</span>
+            ) : null}
+            {item.href ? (
+              <a
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-primary hover:text-primary-hover hover:underline underline-offset-3"
+              >
+                {item.citation}
+                <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
+              </a>
+            ) : (
+              <span>{item.citation}</span>
+            )}
+          </p>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export async function generateStaticParams(): Promise<Array<{ slug: string }>> {
   try {
@@ -196,17 +255,14 @@ export default async function PeptideProfilePage({
   });
 
   // Quick facts rows
-  const quickFactRows: QuickFactRow[] = buildPeptideQuickFactDescriptors(
-    peptide,
-  ).map((desc) => ({
-    label: desc.label,
-    mono: desc.mono,
-    value: desc.isLegalStatus ? (
-      <LegalStatusBadge status={peptide.legalStatus} size="sm" />
-    ) : (
-      desc.value
-    ),
-  }));
+  // The card header already carries the legal-status badge.
+  const quickFactRows: QuickFactRow[] = buildPeptideQuickFactDescriptors(peptide)
+    .filter((desc) => !desc.isLegalStatus)
+    .map((desc) => ({
+      label: desc.label,
+      mono: desc.mono,
+      value: desc.value,
+    }));
 
   // Evidence / study table rows
   const studyDesignSummary = summarizeStudyDesigns(peptide.studies);
@@ -221,16 +277,7 @@ export default async function PeptideProfilePage({
     doi: study.doi ?? undefined,
   }));
 
-  // Worked reconstitution example computed via pure lib/calc
   const preset = peptide.reconstitutionPreset;
-  const workedRecon = preset
-    ? calculateReconstitution({
-        vial: { value: preset.vialMg, unit: "mg" },
-        waterMl: preset.waterMl,
-        dose: { value: preset.targetDoseMcg, unit: "mcg" },
-        syringe: preset.syringeType,
-      })
-    : null;
 
   const fullCalculatorHref = preset
     ? `/tools/reconstitution-calculator?${toQueryString({
@@ -263,9 +310,6 @@ export default async function PeptideProfilePage({
       headerMeta={
         <div className="space-y-2.5">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[12px] text-ink-2">
-              {peptide.category}
-            </span>
             <EvidenceGradeBadge grade={peptide.evidenceGrade} showLabel />
             <LegalStatusBadge status={peptide.legalStatus} />
             {!peptide.isPeptide ? (
@@ -348,23 +392,27 @@ export default async function PeptideProfilePage({
           </KeyTakeaways>
         ) : null}
 
-        <div className="card-surface p-5 sm:p-6 space-y-4">
-          <p className="eyebrow text-primary">How it acts</p>
-          <p className="prose-measure text-[16px] leading-[1.68] text-ink-2">
-            {peptide.mechanism}
-          </p>
-        </div>
-
-        <div className="card-surface p-5 sm:p-7">
-          <MarkdownContent
-            source={peptide.body}
-            autoLinks={autoLinks}
-            currentEntity={{ type: "peptide", slug: peptide.slug }}
-            citations={citationTargets}
-            suppressCalculatorEmbed={showReconstitution}
-            demoteHeadings
-          />
-        </div>
+        {peptide.body.trim() ? (
+          <div className="card-surface p-5 sm:p-7">
+            <CollapsibleProse>
+              <MarkdownContent
+                source={peptide.body}
+                autoLinks={autoLinks}
+                currentEntity={{ type: "peptide", slug: peptide.slug }}
+                citations={citationTargets}
+                suppressCalculatorEmbed={showReconstitution}
+                suppressTakeaways={peptide.keyTakeaways.length > 0}
+                demoteHeadings
+              />
+            </CollapsibleProse>
+          </div>
+        ) : (
+          <div className="card-surface p-5 sm:p-6">
+            <p className="prose-measure text-[16px] leading-[1.68] text-ink-2">
+              {peptide.mechanism}
+            </p>
+          </div>
+        )}
       </section>
 
       {/* 6. WHAT THE EVIDENCE SAYS */}
@@ -390,36 +438,7 @@ export default async function PeptideProfilePage({
         </div>
 
         <div className="card-surface p-5 sm:p-6 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <EvidenceGradeBadge grade={peptide.evidenceGrade} showLabel />
-            {peptide.studies.length > 0 ? (
-              <div className="flex flex-wrap items-center gap-2 font-mono text-[12px] text-eyebrow tabular-nums">
-                {studyDesignSummary.rctCount > 0 ? (
-                  <span className="rounded-md border border-border-subtle bg-paper-2 px-2.5 py-1">
-                    {studyDesignSummary.rctCount}{" "}
-                    {studyDesignSummary.rctCount === 1
-                      ? "human RCT"
-                      : "human RCTs"}
-                  </span>
-                ) : null}
-                {studyDesignSummary.observationalCount > 0 ? (
-                  <span className="rounded-md border border-border-subtle bg-paper-2 px-2.5 py-1">
-                    {studyDesignSummary.observationalCount} observational
-                  </span>
-                ) : null}
-                {studyDesignSummary.animalCount > 0 ? (
-                  <span className="rounded-md border border-border-subtle bg-paper-2 px-2.5 py-1">
-                    {studyDesignSummary.animalCount} animal
-                  </span>
-                ) : null}
-                {studyDesignSummary.inVitroCount > 0 ? (
-                  <span className="rounded-md border border-border-subtle bg-paper-2 px-2.5 py-1">
-                    {studyDesignSummary.inVitroCount} in vitro
-                  </span>
-                ) : null}
-              </div>
-            ) : null}
-          </div>
+          <EvidenceGradeBadge grade={peptide.evidenceGrade} showLabel />
 
           <EvidenceLadder
             activeGrade={peptide.evidenceGrade}
@@ -429,7 +448,12 @@ export default async function PeptideProfilePage({
 
         {studyRows.length > 0 ? (
           <div className="space-y-3">
-            <h3 className="heading-sub">Key published studies</h3>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <h3 className="heading-sub">Key published studies</h3>
+              <p className="font-mono text-[12px] tabular-nums text-eyebrow">
+                {formatStudyMix(studyDesignSummary)}
+              </p>
+            </div>
             <StudyTable
               studies={studyRows}
               caption={`Key published studies for ${peptide.name}`}
@@ -471,70 +495,21 @@ export default async function PeptideProfilePage({
                 <h3 className="heading-sub">
                   Prescribing label doses (approved medicine)
                 </h3>
-                <p className="mt-1 text-[14.5px] text-body prose-measure">
-                  Summarised from official prescribing information for approved
-                  indications. Your prescriber sets any individual schedule.
+                <p className="mt-1 text-[14px] text-eyebrow">
+                  From official prescribing information. A prescriber sets the
+                  actual schedule.
                 </p>
               </div>
-
-              <div
-                tabIndex={0}
-                className="w-full overflow-x-auto rounded-2xl border border-border bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-              >
-                <table className="w-full border-collapse text-left text-[14.5px] leading-[1.5]">
-                  <thead className="border-b border-border bg-paper-2 font-mono text-[11.5px] uppercase tracking-[0.08em] text-eyebrow">
-                    <tr>
-                      <th className="px-4 py-3 font-medium">Indication</th>
-                      <th className="px-4 py-3 font-medium">Label dose</th>
-                      <th className="px-4 py-3 font-medium whitespace-nowrap">
-                        Schedule
-                      </th>
-                      <th className="px-4 py-3 font-medium whitespace-nowrap">
-                        Route
-                      </th>
-                      <th className="px-4 py-3 font-medium whitespace-nowrap">
-                        Primary source
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-border-subtle">
-                    {visibleLabelDoses.map((item, idx) => (
-                      <tr key={`${item.indication}-${idx}`}>
-                        <td className="px-4 py-3.5 font-medium text-ink align-top min-w-[140px]">
-                          {item.indication}
-                        </td>
-                        <td className="px-4 py-3.5 text-ink-2 align-top min-w-[160px]">
-                          {item.dose}
-                        </td>
-                        <td className="px-4 py-3.5 whitespace-nowrap text-body align-top">
-                          {item.schedule}
-                        </td>
-                        <td className="px-4 py-3.5 text-body align-top min-w-[110px]">
-                          {item.route}
-                        </td>
-                        <td className="px-4 py-3.5 align-top min-w-[140px]">
-                          {item.sourceUrl ? (
-                            <a
-                              href={item.sourceUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-baseline gap-1 font-medium text-primary hover:text-primary-hover hover:underline underline-offset-3"
-                            >
-                              <span>{item.citation}</span>
-                              <ExternalLink
-                                className="h-3 w-3 shrink-0 self-center"
-                                aria-hidden="true"
-                              />
-                            </a>
-                          ) : (
-                            <span className="text-eyebrow">{item.citation}</span>
-                          )}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <DoseList
+                items={visibleLabelDoses.map((item, idx) => ({
+                  key: `${item.indication}-${idx}`,
+                  title: item.indication,
+                  dose: item.dose,
+                  meta: [item.schedule, item.route],
+                  citation: item.citation,
+                  href: item.sourceUrl ?? undefined,
+                }))}
+              />
             </div>
           ) : null}
 
@@ -543,103 +518,33 @@ export default async function PeptideProfilePage({
             <div className="space-y-3" data-testid="study-doses-section">
               <div>
                 <h3 className="heading-sub">Reported study doses</h3>
-                <p className="mt-1 text-[14.5px] text-body prose-measure">
-                  Doses reported in published studies, shown for scientific
-                  reference only. These are not prescribing instructions or
-                  personal recommendations.
+                <p className="mt-1 text-[14px] text-eyebrow">
+                  {peptide.legalStatus === "approved"
+                    ? "Trial protocols from published studies, not personal plans."
+                    : "From published experimental studies. Not prescribing instructions or recommendations."}
                 </p>
               </div>
-
-              <div
-                tabIndex={0}
-                className="w-full overflow-x-auto rounded-2xl border border-border bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-              >
-                <table className="w-full border-collapse text-left text-[14.5px] leading-[1.5]">
-                  <thead className="border-b border-border bg-paper-2 font-mono text-[11.5px] uppercase tracking-[0.08em] text-eyebrow">
-                    <tr>
-                      <th className="px-4 py-3 font-medium">Study context</th>
-                      <th className="px-4 py-3 font-medium">Reported dose</th>
-                      <th className="px-4 py-3 font-medium whitespace-nowrap">
-                        Frequency
-                      </th>
-                      <th className="px-4 py-3 font-medium whitespace-nowrap">
-                        Route
-                      </th>
-                      <th className="px-4 py-3 font-medium whitespace-nowrap">
-                        Citation
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-border-subtle">
-                    {peptide.studyDoseRanges.map((item, idx) => (
-                      <tr key={`${item.context}-${idx}`}>
-                        <td className="px-4 py-3.5 font-medium text-ink align-top min-w-[150px]">
-                          {item.context}
-                        </td>
-                        <td className="px-4 py-3.5 font-mono text-[13.5px] text-ink-2 align-top min-w-[135px]">
-                          {item.doseRange}
-                        </td>
-                        <td className="px-4 py-3.5 whitespace-nowrap text-body align-top">
-                          {item.frequency}
-                        </td>
-                        <td className="px-4 py-3.5 text-body align-top min-w-[110px]">
-                          {item.route}
-                        </td>
-                        <td className="px-4 py-3.5 align-top min-w-[140px]">
-                          {item.pmid ? (
-                            <a
-                              href={`https://pubmed.ncbi.nlm.nih.gov/${item.pmid}/`}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-baseline gap-1 font-medium text-primary hover:text-primary-hover hover:underline underline-offset-3"
-                            >
-                              <span>{item.citation}</span>
-                              <ExternalLink
-                                className="h-3 w-3 shrink-0 self-center"
-                                aria-hidden="true"
-                              />
-                            </a>
-                          ) : item.doi ? (
-                            <a
-                              href={`https://doi.org/${item.doi}`}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-baseline gap-1 font-medium text-primary hover:text-primary-hover hover:underline underline-offset-3"
-                            >
-                              <span>{item.citation}</span>
-                              <ExternalLink
-                                className="h-3 w-3 shrink-0 self-center"
-                                aria-hidden="true"
-                              />
-                            </a>
-                          ) : (
-                            <span className="text-eyebrow">{item.citation}</span>
-                          )}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <DoseList
+                items={peptide.studyDoseRanges.map((item, idx) => ({
+                  key: `${item.context}-${idx}`,
+                  title: item.context,
+                  dose: item.doseRange,
+                  meta: [item.frequency, item.route],
+                  citation: item.citation,
+                  href: item.pmid
+                    ? `https://pubmed.ncbi.nlm.nih.gov/${item.pmid}/`
+                    : item.doi
+                      ? `https://doi.org/${item.doi}`
+                      : undefined,
+                }))}
+              />
             </div>
           ) : null}
-
-          <KeyTakeaways
-            variant="note"
-            eyebrow="Maths, not prescriptions"
-            title="Reference figures only"
-          >
-            <p>
-              {peptide.legalStatus === "approved"
-                ? "Prescribing label schedules are managed by a licensed clinician and adjusted to patient tolerance. Study figures describe trial protocols, not personal plans."
-                : "Reported study doses reflect published experimental protocols, not approved clinical dosing or a recommendation for self-administration."}
-            </p>
-          </KeyTakeaways>
         </section>
       ) : null}
 
-      {/* 8. RECONSTITUTION REFERENCE (worked example + MiniReconstitutionCalculator + storage; hidden when preset is null) */}
-      {showReconstitution && preset && workedRecon ? (
+      {/* 8. RECONSTITUTION REFERENCE (MiniReconstitutionCalculator + per-vial links; hidden when preset is null) */}
+      {showReconstitution && preset ? (
         <section
           id="reconstitution"
           aria-labelledby="reconstitution-heading"
@@ -650,54 +555,6 @@ export default async function PeptideProfilePage({
             <h2 id="reconstitution-heading" className="heading-section mt-2">
               Reconstitution reference
             </h2>
-          </div>
-
-          <div className="card-surface p-5 sm:p-6 space-y-4">
-            <p className="eyebrow text-primary">Worked arithmetic example</p>
-            <p className="prose-measure text-[15.5px] leading-[1.65] text-ink-2">
-              Mixing a{" "}
-              <span className="font-mono font-medium text-ink">
-                {formatCalcNumber(preset.vialMg, 2)} mg
-              </span>{" "}
-              vial (
-              <span className="font-mono text-ink">
-                {formatCalcNumber(preset.vialMg * 1000, 0)} mcg
-              </span>
-              ) with{" "}
-              <span className="font-mono font-medium text-ink">
-                {formatCalcNumber(preset.waterMl, 2)} mL
-              </span>{" "}
-              of diluent produces a concentration of{" "}
-              <span className="font-mono font-medium text-ink">
-                {formatCalcNumber(workedRecon.concentration.mgPerMl, 2)} mg/mL
-              </span>{" "}
-              (
-              <span className="font-mono font-medium text-ink">
-                {formatCalcNumber(workedRecon.concentration.mcgPerUnit, 2)}{" "}
-                mcg per unit
-              </span>
-              ). On a{" "}
-              <span className="font-mono text-ink">{preset.syringeType}</span>{" "}
-              syringe, a sample{" "}
-              <span className="font-mono font-medium text-ink">
-                {formatCalcNumber(preset.targetDoseMcg, 2)} mcg
-              </span>{" "}
-              amount equals{" "}
-              <span className="font-mono font-semibold text-primary">
-                {formatCalcNumber(workedRecon.unitsToDraw, 2)}{" "}
-                {workedRecon.unitsToDraw === 1 ? "unit" : "units"}
-              </span>{" "}
-              ({formatCalcNumber(workedRecon.mlToDraw, 4)} mL), yielding{" "}
-              <span className="font-mono font-medium text-ink">
-                {formatCalcNumber(workedRecon.dosesPerVial, 0)}
-              </span>{" "}
-              whole doses per vial.
-            </p>
-            {preset.notes ? (
-              <p className="text-[13.5px] leading-[1.55] text-eyebrow">
-                {preset.notes}
-              </p>
-            ) : null}
           </div>
 
           <MiniReconstitutionCalculator
@@ -736,30 +593,6 @@ export default async function PeptideProfilePage({
               </ul>
             </div>
           ) : null}
-
-          <div className="card-surface p-5 sm:p-6">
-            <h3 className="font-sans text-[16px] font-semibold text-ink">
-              Storage before and after mixing
-            </h3>
-            <dl className="mt-3.5 grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <div className="rounded-xl border border-border-subtle bg-paper-2 p-4">
-                <dt className="font-mono text-[11.5px] font-medium uppercase tracking-[0.1em] text-eyebrow">
-                  Dry / unopened
-                </dt>
-                <dd className="mt-1.5 text-[14.5px] leading-[1.55] text-ink-2">
-                  {peptide.storageDry}
-                </dd>
-              </div>
-              <div className="rounded-xl border border-border-subtle bg-paper-2 p-4">
-                <dt className="font-mono text-[11.5px] font-medium uppercase tracking-[0.1em] text-eyebrow">
-                  After mixing / in use
-                </dt>
-                <dd className="mt-1.5 text-[14.5px] leading-[1.55] text-ink-2">
-                  {peptide.storageMixed}
-                </dd>
-              </div>
-            </dl>
-          </div>
         </section>
       ) : null}
 
@@ -788,35 +621,32 @@ export default async function PeptideProfilePage({
                   return (
                     <div
                       key={`${item.name}-${idx}`}
-                      className="flex flex-col gap-2 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6 sm:p-5"
+                      className="space-y-1 p-4 sm:px-5"
                     >
-                      <div className="space-y-1">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <p className="font-medium text-[15.5px] text-ink">
-                            {item.name}
-                          </p>
-                          {tone ? (
-                            <span
-                              className={cn(
-                                "inline-flex items-center rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-medium",
-                                tone.className,
-                              )}
-                            >
-                              {tone.label}
-                            </span>
-                          ) : null}
-                        </div>
-                        {item.notes ? (
-                          <p className="text-[14.5px] leading-[1.55] text-body prose-measure">
-                            {item.notes}
-                          </p>
+                      <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                        <p className="font-medium text-[15px] text-ink">
+                          {item.name}
+                        </p>
+                        {tone ? (
+                          <span
+                            className={cn(
+                              "inline-flex items-center rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-medium",
+                              tone.className,
+                            )}
+                          >
+                            {tone.label}
+                          </span>
                         ) : null}
                       </div>
-
+                      {item.notes ? (
+                        <p className="text-[14.5px] leading-[1.55] text-body">
+                          {item.notes}
+                        </p>
+                      ) : null}
                       {item.frequency ? (
-                        <span className="shrink-0 font-mono text-[12.5px] text-eyebrow sm:text-right">
+                        <p className="text-[13px] text-eyebrow">
                           {item.frequency}
-                        </span>
+                        </p>
                       ) : null}
                     </div>
                   );
@@ -833,7 +663,7 @@ export default async function PeptideProfilePage({
                   aria-hidden="true"
                 />
                 <h3 className="font-sans text-[17px] font-semibold text-ink">
-                  Who should not use it (contraindications &amp; exclusions)
+                  Who should not use it
                 </h3>
               </div>
               <ul className="space-y-2 text-[15px] leading-[1.58] text-ink-2">
@@ -1013,19 +843,19 @@ export default async function PeptideProfilePage({
           <div className="card-surface p-5 sm:p-6 space-y-3.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="font-sans text-[16px] font-semibold text-ink">
-                Recent status updates
+                Latest status update
               </h3>
               <Link
                 href="/tools/legal-status#changelog-heading"
                 className="inline-flex items-center gap-1 text-[13.5px] font-medium text-primary hover:text-primary-hover hover:underline underline-offset-3"
               >
-                <span>Full change log on tracker</span>
+                <span>Full change log</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
             </div>
 
             <ul className="divide-y divide-border-subtle">
-              {regulatory.changeLog.slice(0, 3).map((change, idx) => (
+              {regulatory.changeLog.slice(0, 1).map((change, idx) => (
                 <li
                   key={`${change.date}-${change.field}-${idx}`}
                   className="py-3 first:pt-0 last:pb-0 space-y-1 text-[14px]"
@@ -1261,64 +1091,40 @@ export default async function PeptideProfilePage({
           {comparisons.length > 0 ? (
             <div className="space-y-3">
               <h3 className="heading-sub">Compare with</h3>
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {comparisons.map((item) => (
-                  <Link
-                    key={item.id}
-                    href={`/compare/${item.slug}`}
-                    prefetch={false}
-                    className="group card-interactive flex flex-col justify-between p-4 sm:p-5"
-                  >
-                    <div>
-                      <p className="font-serif text-[20px] text-ink transition-colors group-hover:text-primary">
-                        {item.title}
-                      </p>
-                      <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
-                        {item.verdictSummary}
-                      </p>
-                    </div>
-                    <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
-                      Read comparison
-                      <ArrowRight
-                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                        aria-hidden="true"
-                      />
-                    </span>
-                  </Link>
-                ))}
-              </div>
+              <ComparisonList items={comparisons} headingLevel="h4" />
             </div>
           ) : null}
 
           {blends.length > 0 ? (
             <div className="space-y-3" data-testid="blend-links">
               <h3 className="heading-sub">Blends that contain {peptide.name}</h3>
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+              <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-[20px] border border-border bg-border-subtle md:grid-cols-2">
                 {blends.map((item) => (
-                  <Link
+                  <li
                     key={item.id}
-                    href={`/peptides/blends/${item.slug}`}
-                    prefetch={false}
-                    className="group card-interactive flex flex-col justify-between p-4 sm:p-5"
+                    className="bg-card md:[&:last-child:nth-child(odd)]:col-span-2"
                   >
-                    <div>
-                      <p className="font-serif text-[20px] text-ink transition-colors group-hover:text-primary">
-                        {item.name}
-                      </p>
-                      <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
-                        {item.summary}
-                      </p>
-                    </div>
-                    <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
-                      Read blend profile
+                    <Link
+                      href={`/peptides/blends/${item.slug}`}
+                      prefetch={false}
+                      className="group flex h-full items-start justify-between gap-3 p-4 transition-colors hover:bg-paper-2 sm:px-5"
+                    >
+                      <span className="min-w-0">
+                        <span className="block font-serif text-[18px] leading-[1.25] text-ink transition-colors group-hover:text-primary">
+                          {item.name}
+                        </span>
+                        <span className="mt-1 line-clamp-2 text-[14px] leading-[1.5] text-body">
+                          {item.summary}
+                        </span>
+                      </span>
                       <ArrowRight
-                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+                        className="mt-1 h-4 w-4 shrink-0 text-primary transition-transform group-hover:translate-x-0.5"
                         aria-hidden="true"
                       />
-                    </span>
-                  </Link>
+                    </Link>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           ) : null}
 
@@ -1336,8 +1142,6 @@ export default async function PeptideProfilePage({
                     legalStatus={related.legalStatus}
                     evidenceGrade={related.evidenceGrade}
                     isPeptide={related.isPeptide}
-                    route={related.routes[0]}
-                    halfLife={related.halfLife}
                   />
                 ))}
               </div>
@@ -1385,17 +1189,10 @@ export default async function PeptideProfilePage({
                         <p className="mt-1.5 font-serif text-[20px] leading-[1.22] text-ink transition-colors group-hover:text-primary">
                           {post.title}
                         </p>
-                        <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
+                        <p className="mt-1.5 line-clamp-2 text-[14px] leading-[1.5] text-body">
                           {post.dek}
                         </p>
                       </div>
-                      <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
-                        {post.type === "news" ? "Read update" : "Read guide"}
-                        <ArrowRight
-                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
                     </Link>
                   );
                 })}

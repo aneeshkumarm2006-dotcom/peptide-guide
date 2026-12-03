@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Calculator, ShieldCheck } from "lucide-react";
 import { CatalogBrowser } from "@/components/site/catalog-browser";
+import { ComparisonList } from "@/components/site/comparison-list";
 import { FaqAccordion } from "@/components/site/faq-accordion";
 import {
   GoalPeptidesTable,
@@ -101,7 +102,6 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
     isPeptide: peptide.isPeptide,
     evidenceGrade: peptide.evidenceGrade,
     legalStatus: peptide.legalStatus,
-    routeSummary: peptide.routes.join(" · ") || "—",
     costSummary: formatPeptideCostSummary(peptide.priceRanges),
     rxRequired: peptide.rxRequired,
   }));
@@ -136,35 +136,12 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
       title={`Peptides for ${goal.name}`}
       subtitle={goal.intro}
       headerMeta={
-        <>
-          <span
-            data-testid="goal-compound-count"
-            className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[12px] text-ink-2 tabular-nums"
-          >
-            {breakdown.total}{" "}
-            {breakdown.total === 1 ? "compound" : "compounds"} compared
-          </span>
-          {breakdown.approved > 0 ? (
-            <span className="inline-flex items-center rounded-full border border-status-approved-border bg-status-approved-bg px-3 py-1 font-mono text-[12px] text-status-approved-fg tabular-nums">
-              {breakdown.approved} approved
-            </span>
-          ) : null}
-          {breakdown.compoundable > 0 ? (
-            <span className="inline-flex items-center rounded-full border border-status-compoundable-border bg-status-compoundable-bg px-3 py-1 font-mono text-[12px] text-status-compoundable-fg tabular-nums">
-              {breakdown.compoundable} compoundable
-            </span>
-          ) : null}
-          {breakdown.researchOnly > 0 ? (
-            <span className="inline-flex items-center rounded-full border border-status-research-border bg-status-research-bg px-3 py-1 font-mono text-[12px] text-status-research-fg tabular-nums">
-              {breakdown.researchOnly} research only
-            </span>
-          ) : null}
-          {breakdown.restricted > 0 ? (
-            <span className="inline-flex items-center rounded-full border border-status-restricted-border bg-status-restricted-bg px-3 py-1 font-mono text-[12px] text-status-restricted-fg tabular-nums">
-              {breakdown.restricted} restricted
-            </span>
-          ) : null}
-        </>
+        <span
+          data-testid="goal-compound-count"
+          className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[12px] text-ink-2 tabular-nums"
+        >
+          {breakdown.total} {breakdown.total === 1 ? "compound" : "compounds"}
+        </span>
       }
       variant="health"
       author={goal.author}
@@ -177,7 +154,6 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
         catalogItems.length > 0 ? (
           <CatalogBrowser
             items={catalogItems}
-            currentCategory={goal.slug}
             label={`Peptides for ${goal.name.toLowerCase()}`}
           />
         ) : undefined
@@ -210,12 +186,6 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
           </div>
 
           <GoalPeptidesTable rows={tableRows} goalName={goal.name} />
-
-          <p className="text-[13.5px] leading-[1.55] text-eyebrow">
-            Approved prescription medicines are listed before compoundable,
-            research-only, and restricted substances. Cost ranges reflect
-            neutral market figures with no seller links.
-          </p>
         </section>
       ) : null}
 
@@ -244,31 +214,7 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
         {relatedComparisons.length > 0 ? (
           <div className="space-y-3">
             <h3 className="heading-sub">Head-to-head comparisons</h3>
-            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-              {relatedComparisons.map((item) => (
-                <Link
-                  key={item.id}
-                  href={`/compare/${item.slug}`}
-                  className="group card-interactive flex flex-col justify-between p-4 sm:p-5"
-                >
-                  <div>
-                    <p className="font-serif text-[20px] text-ink transition-colors group-hover:text-primary">
-                      {item.title}
-                    </p>
-                    <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
-                      {item.verdictSummary}
-                    </p>
-                  </div>
-                  <span className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
-                    Read comparison
-                    <ArrowRight
-                      className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                  </span>
-                </Link>
-              ))}
-            </div>
+            <ComparisonList items={relatedComparisons} headingLevel="h4" />
           </div>
         ) : null}
 
@@ -295,7 +241,7 @@ export default async function GoalDetailPage({ params }: GoalDetailPageProps) {
                       <p className="mt-1.5 font-serif text-[20px] leading-[1.22] text-ink transition-colors group-hover:text-primary">
                         {post.title}
                       </p>
-                      <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
+                      <p className="mt-1.5 line-clamp-2 text-[14px] leading-[1.5] text-body">
                         {post.dek}
                       </p>
                     </div>

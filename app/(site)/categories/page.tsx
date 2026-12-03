@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Scale, ShieldCheck } from "lucide-react";
 import { AllPeptidesCard, CategoryCard } from "@/components/site/category-card";
 import { PageShell } from "@/components/site/page-shell";
 import {
@@ -30,14 +29,13 @@ export default async function GoalsIndexPage() {
 
   const updatedLabel = formatUpdatedLabel(stats.latestUpdatedAt);
   const ordered = sortCatalog(items, "approved-first");
-  const allRefs = ordered.map((p) => ({ name: p.name, legalStatus: p.legalStatus }));
 
   return (
     <PageShell
       breadcrumbs={[{ label: "Home", href: "/" }, { label: "Categories" }]}
       eyebrow="Browse by category"
       title="Peptide categories"
-      subtitle="Pick the area you are reading about. Each category lists approved prescription medicines first, then compoundable, research-only and restricted compounds, with the evidence grade on every one."
+      subtitle="Pick the area you are reading about. Approved medicines are listed first in every category."
       headerMeta={
         <>
           <span
@@ -45,10 +43,6 @@ export default async function GoalsIndexPage() {
             className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 font-mono text-[12px] text-ink-2 tabular-nums"
           >
             {goals.length} {goals.length === 1 ? "category" : "categories"}
-          </span>
-          <span className="inline-flex items-center rounded-full border border-border bg-paper-2 px-3 py-1 font-mono text-[12px] text-eyebrow tabular-nums">
-            {stats.totalPeptides}{" "}
-            {stats.totalPeptides === 1 ? "peptide" : "peptides"} profiled
           </span>
           {updatedLabel ? (
             <span className="inline-flex items-center rounded-full border border-border bg-paper-2 px-3 py-1 font-mono text-[12px] text-eyebrow">
@@ -61,8 +55,8 @@ export default async function GoalsIndexPage() {
     >
       {goals.length > 0 ? (
         <section aria-label="Peptide categories">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
-            <AllPeptidesCard peptides={allRefs} categoryCount={goals.length} />
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <AllPeptidesCard count={stats.totalPeptides} />
             {goals.map((goal) => {
               const members = ordered
                 .filter((item) => item.categories.some((c) => c.slug === goal.slug))
@@ -72,7 +66,6 @@ export default async function GoalsIndexPage() {
                   key={goal.id}
                   name={goal.name}
                   slug={goal.slug}
-                  intro={goal.intro}
                   peptides={members}
                 />
               );
@@ -91,30 +84,6 @@ export default async function GoalsIndexPage() {
           in the meantime.
         </div>
       )}
-
-      <section
-        aria-label="Related sections"
-        className="card-surface p-5 sm:p-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
-      >
-        <div className="space-y-1 max-w-xl">
-          <p className="eyebrow">Approved medicines first</p>
-          <p className="text-[15px] leading-[1.58] text-ink-2">
-            Inside every category, approved medicines come ahead of
-            compoundable and experimental compounds, so the strength of the
-            human evidence is clear before you read further.
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2.5 shrink-0">
-          <Link href="/compare" className="btn btn-light btn-sm">
-            <Scale className="h-4 w-4" aria-hidden="true" />
-            Compare pairs
-          </Link>
-          <Link href="/tools/legal-status" className="btn btn-dark btn-sm">
-            <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-            Legal-status tracker
-          </Link>
-        </div>
-      </section>
     </PageShell>
   );
 }

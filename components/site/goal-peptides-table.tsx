@@ -15,7 +15,6 @@ export interface GoalPeptideTableRow {
   isPeptide: boolean;
   evidenceGrade: EvidenceGrade;
   legalStatus: LegalStatus;
-  routeSummary: string;
   costSummary: string;
   rxRequired: boolean;
 }
@@ -101,21 +100,11 @@ export function GoalPeptidesTable({
         ),
       },
       {
-        accessorKey: "routeSummary",
-        header: "Route",
-        enableSorting: false,
-        cell: ({ row }) => (
-          <span className="block min-w-[115px] text-[14px] text-ink-2">
-            {row.original.routeSummary}
-          </span>
-        ),
-      },
-      {
         accessorKey: "costSummary",
         header: "Cost range",
         enableSorting: false,
         cell: ({ row }) => (
-          <span className="block min-w-[96px] whitespace-nowrap font-mono text-[13px] text-ink-2 tabular-nums">
+          <span className="block min-w-[140px] max-w-[280px] font-mono text-[13px] leading-[1.5] text-ink-2 tabular-nums">
             {row.original.costSummary}
           </span>
         ),

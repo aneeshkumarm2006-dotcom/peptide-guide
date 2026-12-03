@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
   Calculator,
-  Check,
   Clock,
   Scale,
-  ShieldAlert,
   ShieldCheck,
   Syringe,
 } from "lucide-react";
@@ -19,6 +18,7 @@ import {
 } from "@/components/site/legal-status-badge";
 import { CatalogCard } from "@/components/site/catalog-card";
 import { CategoryCard } from "@/components/site/category-card";
+import { ComparisonList } from "@/components/site/comparison-list";
 import { SearchCombobox } from "@/components/site/search-combobox";
 import { SiteImage } from "@/components/site/site-image";
 import { SourceMarquee } from "@/components/site/source-marquee";
@@ -50,21 +50,28 @@ export const metadata: Metadata = {
 };
 
 const STATUS_GLANCE_NOTES: Readonly<Record<LegalStatus, string>> = {
-  approved: "Marketing approval granted for defined clinical indications.",
-  compoundable:
-    "Eligible for patient-specific prescription compounding under statutory rules.",
-  "research-only":
-    "Not approved for human use; sold outside regulated clinical supply chains.",
-  restricted:
-    "Placed on compounding safety-risk lists or subject to active restriction notices.",
+  approved: "Approved for defined medical uses",
+  compoundable: "Can be compounded on prescription",
+  "research-only": "Not approved for use in people",
+  restricted: "On a safety-risk or restriction list",
 };
 
-const HOME_FAQS: readonly FaqItem[] = [
+const STANDARDS = [
   {
-    question: "Is a peptide the same as a protein?",
-    answer:
-      "Both are chains of amino acids joined by peptide bonds. Peptides are the shorter chains, usually up to about 50 amino acids, though the exact cut-off differs between textbooks and regulators.",
+    title: "Primary sources only",
+    text: "Trials, drug labels and regulator notices. Never vendor pages.",
   },
+  {
+    title: "Maths, not prescriptions",
+    text: "Calculators do arithmetic. We never suggest a dose.",
+  },
+  {
+    title: "Dated and corrected",
+    text: "Every check shows its date, and fixes are logged in public.",
+  },
+] as const;
+
+const HOME_FAQS: readonly FaqItem[] = [
   {
     question: "Are peptides legal?",
     answer:
@@ -100,11 +107,6 @@ const HOME_FAQS: readonly FaqItem[] = [
     answer:
       "No. Davnoot runs the site as an information-only reference. We sell nothing, list no sellers, clinics or pharmacies, carry no affiliate links and take no commissions. Outbound links go to primary sources.",
   },
-  {
-    question: "Are health pages medically reviewed?",
-    answer:
-      "Not yet. Pages are written from primary trials, prescribing labels and regulator notices, but we have not appointed a medical reviewer. Each health page shows a \"Medical review pending\" note and makes no claim of review. When a licensed clinician signs a page, their name and review date will appear on it.",
-  },
 ];
 
 export default async function HomePage() {
@@ -118,7 +120,7 @@ export default async function HomePage() {
     stats,
     catalog,
   ] = await Promise.all([
-    getPopularPeptides(8),
+    getPopularPeptides(4),
     getPublishedGoals(),
     getPublishedComparisons(6),
     getPublishedPeople("reviewer"),
@@ -128,7 +130,7 @@ export default async function HomePage() {
     getCatalogData(),
   ]);
 
-  const visibleGoals = goals.slice(0, 11);
+  const visibleGoals = goals.slice(0, 8);
   const catalogById = new Map(catalog.items.map((item) => [item.id, item]));
   const popularItems = popularPeptides.flatMap((peptide) => {
     const item = catalogById.get(peptide.id);
@@ -142,53 +144,28 @@ export default async function HomePage() {
   const trackerUpdatedLabel = formatUpdatedLabel(
     stats.latestRegulatoryCheckedDate ?? stats.latestUpdatedAt,
   );
-  const trackedRegulatoryCount = Object.values(stats.legalStatusCounts).reduce(
-    (sum, n) => sum + n,
-    0,
-  );
-
-  const popularGridCols =
-    popularItems.length <= 6 && popularItems.length % 3 === 0
-      ? "sm:grid-cols-2 lg:grid-cols-3"
-      : "sm:grid-cols-2 lg:grid-cols-4";
-
   const tools = [
     {
-      index: "01",
       title: "Reconstitution calculator",
-      description:
-        "Convert vial mg, water mL, and target dose into syringe units, concentration, and doses per vial.",
-      meta: "Free entry · Blend mode · U-100 / U-50 / U-30",
+      description: "Vial, water and target dose into syringe units.",
       href: "/tools/reconstitution-calculator",
       Icon: Calculator,
     },
     {
-      index: "02",
       title: "Dose-to-units calculator",
-      description:
-        "Find syringe markings from a known solution strength, with warnings under 2 units or over capacity.",
-      meta: "Error-prevention checks · Browser only",
+      description: "Syringe markings from a known strength.",
       href: "/tools/dose-calculator",
       Icon: Syringe,
     },
     {
-      index: "03",
       title: "Unit converter",
-      description:
-        "Convert mcg, mg, and IU using cited biological reference factors where IU applies.",
-      meta: "mcg ↔ mg ↔ IU · Cited standards",
+      description: "mcg, mg and IU, with cited conversion factors.",
       href: "/tools/unit-converter",
       Icon: Scale,
     },
     {
-      index: "04",
       title: "Legal-status tracker",
-      description:
-        "Filter compounds by approval status, compounding rules, WADA status, and dated source changes.",
-      meta:
-        trackedRegulatoryCount > 0
-          ? `${trackedRegulatoryCount} tracked ${trackedRegulatoryCount === 1 ? "compound" : "compounds"}`
-          : "Primary records · Dated change log",
+      description: "Approval and compounding status, with dates.",
       href: "/tools/legal-status",
       Icon: ShieldCheck,
     },
@@ -230,40 +207,26 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 2. POPULAR PEPTIDES (up to 8; renders only what exists in DB) */}
+      {/* 2. POPULAR PEPTIDES (one row; renders only what exists in DB) */}
       {popularItems.length > 0 ? (
         <section
           aria-labelledby="popular-peptides-heading"
           className="sec-tight"
         >
           <div className="wrap">
-            <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-              <div>
-                <p className="eyebrow">Peptide index</p>
-                <h2
-                  id="popular-peptides-heading"
-                  className="heading-section mt-2.5"
-                >
-                  Popular peptides
-                </h2>
-                <p className="sub mt-2.5 max-w-[54ch]">
-                  Plain-English profiles with A–D evidence grades, primary-source
-                  legal status, and clear labelling for non-peptide compounds.
-                </p>
-              </div>
-              <Link href="/peptides" className="btn btn-light btn-sm shrink-0">
-                Browse all {stats.totalPeptides}{" "}
-                {stats.totalPeptides === 1 ? "peptide" : "peptides"}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
+            <SectionHead
+              eyebrow="Peptide index"
+              title="Popular peptides"
+              headingId="popular-peptides-heading"
+              action={
+                <Link href="/peptides" className="btn btn-light btn-sm shrink-0">
+                  Browse all {stats.totalPeptides}
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              }
+            />
 
-            <div
-              className={cn(
-                "mt-8 grid grid-cols-1 gap-4 sm:gap-5",
-                popularGridCols,
-              )}
-            >
+            <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
               {popularItems.map((item) => (
                 <CatalogCard key={item.id} item={item} />
               ))}
@@ -272,38 +235,32 @@ export default async function HomePage() {
         </section>
       ) : null}
 
-      {/* 3. BROWSE BY CATEGORY (goal hubs, counts computed from DB) */}
+      {/* 3. BROWSE BY CATEGORY (compact tiles, counts computed from DB) */}
       {visibleGoals.length > 0 ? (
         <section aria-labelledby="goals-heading" className="sec-tight">
           <div className="wrap">
-            <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-              <div>
-                <p className="eyebrow">Browse by category</p>
-                <h2 id="goals-heading" className="heading-section mt-2.5">
-                  Start with what you are reading about
-                </h2>
-                <p className="sub mt-2.5 max-w-[54ch]">
-                  Each category lists the relevant compounds with approved
-                  medicines first and research compounds marked clearly.
-                </p>
-              </div>
-              <Link
-                href="/categories"
-                prefetch={false}
-                className="btn btn-light btn-sm shrink-0"
-              >
-                All categories
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
+            <SectionHead
+              eyebrow="Browse by category"
+              title="Start with what you are reading about"
+              headingId="goals-heading"
+              action={
+                <Link
+                  href="/categories"
+                  prefetch={false}
+                  className="btn btn-light btn-sm shrink-0"
+                >
+                  All {goals.length} categories
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              }
+            />
 
-            <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
+            <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {visibleGoals.map((goal) => (
                 <CategoryCard
                   key={goal.id}
                   name={goal.name}
                   slug={goal.slug}
-                  intro={goal.intro}
                   peptides={goalMembers(goal.slug)}
                   headingLevel="h3"
                 />
@@ -316,226 +273,89 @@ export default async function HomePage() {
       {/* 4. TOOLS STRIP */}
       <section aria-labelledby="tools-strip-heading" className="sec-tight">
         <div className="wrap">
-          <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <p className="eyebrow">Reference instruments</p>
-              <h2 id="tools-strip-heading" className="heading-section mt-2.5">
-                Maths, not prescriptions.
-              </h2>
-              <p className="sub mt-2.5 max-w-[56ch]">
-                Browser-only dosing calculators and a live regulatory table.
-                Every calculation stays on your device; nothing is stored or
-                sent.
-              </p>
-            </div>
-            <Link href="/tools" className="btn btn-light btn-sm shrink-0">
-              All tools
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
+          <SectionHead
+            eyebrow="Tools"
+            title="Maths, not prescriptions."
+            headingId="tools-strip-heading"
+            sub="They run in your browser. Nothing you enter is stored."
+            action={
+              <Link href="/tools" className="btn btn-light btn-sm shrink-0">
+                All tools
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            }
+          />
 
-          <div className="mt-7 card-surface overflow-hidden">
-            <div className="grid grid-cols-1 divide-y divide-border md:grid-cols-2 md:divide-y-0 lg:grid-cols-4 lg:divide-x">
-              {tools.map(({ index, title, description, meta, href, Icon }, i) => (
-                <Link
-                  key={href}
-                  href={href}
-                  className={cn(
-                    "group flex flex-col justify-between p-5 sm:p-6 transition-colors hover:bg-paper-2",
-                    i >= 2 && "md:border-t md:border-border lg:border-t-0",
-                    i % 2 === 1 && "md:border-l md:border-border lg:border-l-0",
-                  )}
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-[12px] font-medium tracking-[0.12em] text-primary">
-                        {index}
-                      </span>
-                      <Icon
-                        className="h-4.5 w-4.5 text-eyebrow transition-colors group-hover:text-primary"
-                        aria-hidden="true"
-                      />
-                    </div>
-                    <h3 className="mt-3.5 font-serif text-[21px] font-normal leading-[1.2] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
-                      {title}
-                    </h3>
-                    <p className="mt-2 text-[14.5px] leading-[1.55] text-body">
-                      {description}
-                    </p>
-                  </div>
-
-                  <div className="mt-5 space-y-2 border-t border-border-subtle pt-3">
-                    <p className="font-mono text-[11.5px] text-eyebrow">
-                      {meta}
-                    </p>
-                    <span className="inline-flex items-center gap-1 text-[13.5px] font-medium text-primary">
-                      Open tool
-                      <ArrowRight
-                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                        aria-hidden="true"
-                      />
-                    </span>
-                  </div>
-                </Link>
-              ))}
-            </div>
+          <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {tools.map(({ title, description, href, Icon }) => (
+              <Link
+                key={href}
+                href={href}
+                className="group card-interactive flex flex-col p-5"
+              >
+                <Icon
+                  className="h-5 w-5 text-primary"
+                  aria-hidden="true"
+                />
+                <h3 className="mt-4 font-serif text-[20px] font-normal leading-[1.2] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
+                  {title}
+                </h3>
+                <p className="mt-1.5 text-[14px] leading-[1.5] text-body">
+                  {description}
+                </p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 5. LEGAL STATUS AT A GLANCE (computed counts + Updated {date} + V3 rule cards) */}
+      {/* 5. LEGAL STATUS AT A GLANCE (computed counts + Updated {date}) */}
       <section aria-labelledby="legal-glance-heading" className="sec-tight">
         <div className="wrap">
-          <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <p className="eyebrow">Know the rules</p>
-              <h2 id="legal-glance-heading" className="heading-section mt-2.5">
-                Legal status at a glance
-              </h2>
-              <p className="sub mt-2.5 max-w-[56ch]">
-                What is approved, what can be compounded on prescription, and
-                where safety-risk notices apply. Every status links to a primary
-                record.
-              </p>
-            </div>
-            <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-              {trackerUpdatedLabel ? (
-                <span
-                  data-testid="home-legal-updated"
-                  className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1.5 font-mono text-[12px] text-eyebrow"
-                >
-                  {trackerUpdatedLabel}
-                </span>
-              ) : null}
-              <Link
-                href="/tools/legal-status"
-                className="btn btn-dark btn-sm"
-              >
-                Open tracker
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
+          <SectionHead
+            eyebrow="Know the rules"
+            title="Legal status at a glance"
+            headingId="legal-glance-heading"
+            action={
+              <div className="flex shrink-0 flex-wrap items-center gap-2.5">
+                {trackerUpdatedLabel ? (
+                  <span
+                    data-testid="home-legal-updated"
+                    className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1.5 font-mono text-[12px] text-eyebrow"
+                  >
+                    {trackerUpdatedLabel}
+                  </span>
+                ) : null}
+                <Link href="/tools/legal-status" className="btn btn-dark btn-sm">
+                  Open tracker
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+            }
+          />
 
-          {/* Computed D7 status totals */}
           <div className="mt-7 grid grid-cols-2 gap-3 lg:grid-cols-4">
             {LEGAL_STATUSES.map((status) => (
               <Link
                 key={status}
                 href="/tools/legal-status"
                 data-home-status-count={status}
-                className="card-interactive flex flex-col justify-between gap-2.5 p-4 sm:p-5"
+                className="card-interactive flex flex-col gap-3 p-4 sm:p-5"
               >
                 <div>
                   <LegalStatusBadge status={status} size="sm" />
                 </div>
                 <div>
-                  <p className="font-mono text-[32px] font-medium leading-none text-ink tabular-nums">
+                  <p className="font-mono text-[30px] font-medium leading-none text-ink tabular-nums">
                     {stats.legalStatusCounts[status]}
                   </p>
-                  <p className="mt-2 text-[13px] leading-[1.48] text-eyebrow">
+                  <p className="mt-2 text-[13px] leading-[1.45] text-eyebrow">
                     {STATUS_GLANCE_NOTES[status]}
                   </p>
                 </div>
               </Link>
             ))}
           </div>
-
-          {/* Two V3-style rule cards (D7 + D9 wording) */}
-          <div className="mt-5 grid grid-cols-1 gap-4 lg:grid-cols-2">
-            <article className="rounded-[24px] border border-border bg-card p-6 sm:p-8">
-              <div className="flex items-center gap-3">
-                <ShieldCheck
-                  className="h-5 w-5 shrink-0 text-primary"
-                  aria-hidden="true"
-                />
-                <h3 className="font-sans text-[20px] font-medium leading-[1.25] text-ink">
-                  Approved &amp; compoundable pathways
-                </h3>
-              </div>
-              <ul className="mt-5 space-y-3 text-[15px] leading-[1.55] text-ink-2">
-                <li className="flex items-start gap-3">
-                  <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-primary"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Approved peptide medicines are prescription-only and tested
-                    in people for defined medical indications.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-primary"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Compounded preparations (503A or 503B) are not evaluated by
-                    regulators in the same way as commercial approved drugs.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-primary"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Confirm prescribing and dispensing status with a licensed
-                    pharmacist or clinician before acting on any label.
-                  </span>
-                </li>
-              </ul>
-            </article>
-
-            <article className="rounded-[24px] border border-border bg-card p-6 sm:p-8">
-              <div className="flex items-center gap-3">
-                <ShieldAlert
-                  className="h-5 w-5 shrink-0 text-status-research-fg"
-                  aria-hidden="true"
-                />
-                <h3 className="font-sans text-[20px] font-medium leading-[1.25] text-ink">
-                  Spotting unsafe products
-                </h3>
-              </div>
-              <ul className="mt-5 space-y-3 text-[15px] leading-[1.55] text-ink-2">
-                <li className="flex items-start gap-3">
-                  <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-status-research-fg"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    &ldquo;Research use only&rdquo; means the substance is not
-                    intended or reviewed for human administration.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-status-research-fg"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    Unregulated vials bypass batch inspection for sterility,
-                    endotoxins, salt form, and accurate peptide fill weight.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-status-research-fg"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    We never give buying advice or name sellers. Check the
-                    tracker&apos;s change log for primary safety notices.
-                  </span>
-                </li>
-              </ul>
-            </article>
-          </div>
-
-          <p className="mt-4 text-center text-[13px] text-eyebrow">
-            Rules change and details differ by product. General educational
-            information only, not legal or medical advice.
-          </p>
         </div>
       </section>
 
@@ -548,8 +368,7 @@ export default async function HomePage() {
               A peptide, from chain to cell.
             </h2>
             <p className="sub mt-2.5">
-              Drag the chain length slider, test real examples, or watch how a
-              peptide docks onto a cell-surface receptor.
+              Drag the slider or pick a real example.
             </p>
           </div>
 
@@ -568,154 +387,47 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 7. POPULAR COMPARISONS (up to 6; hidden when 0 published comparisons exist) */}
+      {/* 7. POPULAR COMPARISONS (compact list; hidden when none are published) */}
       {comparisons.length > 0 ? (
         <section aria-labelledby="comparisons-heading" className="sec-tight">
           <div className="wrap">
-            <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-              <div>
-                <p className="eyebrow">Side-by-side analysis</p>
-                <h2
-                  id="comparisons-heading"
-                  className="heading-section mt-2.5"
-                >
-                  Popular comparisons
-                </h2>
-                <p className="sub mt-2.5 max-w-[54ch]">
-                  Direct answers up front, followed by mechanism, evidence
-                  grade, legal status, and study-dose comparisons.
-                </p>
-              </div>
-              <Link
-                href="/compare"
-                prefetch={false}
-                className="btn btn-light btn-sm shrink-0"
-              >
-                All comparisons
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-
-            <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {comparisons.map((item) => (
+            <SectionHead
+              eyebrow="Side by side"
+              title="Popular comparisons"
+              headingId="comparisons-heading"
+              action={
                 <Link
-                  key={item.id}
-                  href={`/compare/${item.slug}`}
+                  href="/compare"
                   prefetch={false}
-                  className="group card-interactive flex flex-col justify-between p-5 sm:p-6"
+                  className="btn btn-light btn-sm shrink-0"
                 >
-                  <div>
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <LegalStatusBadge
-                        status={item.peptideA.legalStatus}
-                        size="sm"
-                      />
-                      <span className="font-mono text-[11.5px] text-eyebrow">
-                        vs
-                      </span>
-                      <LegalStatusBadge
-                        status={item.peptideB.legalStatus}
-                        size="sm"
-                      />
-                    </div>
-                    <h3 className="mt-3 font-serif text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
-                      {item.title}
-                    </h3>
-                    <p className="mt-2 text-[14.5px] leading-[1.55] text-body">
-                      {item.verdictSummary}
-                    </p>
-                  </div>
-                  <span className="mt-4 inline-flex items-center gap-1.5 border-t border-border-subtle pt-3 text-[13.5px] font-medium text-primary">
-                    Read comparison
-                    <ArrowRight
-                      className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                  </span>
+                  All comparisons
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-              ))}
-            </div>
+              }
+            />
+
+            <ComparisonList items={comparisons} className="mt-7" />
           </div>
         </section>
       ) : null}
 
-      {/* 8. OUR STANDARDS (D2 honest review status — zero invented reviewers/photos) */}
+      {/* 8. OUR STANDARDS (D2 honest review status, no invented reviewers) */}
       <section aria-labelledby="standards-heading" className="sec-tight">
         <div className="wrap">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-start lg:gap-12">
-            <div>
-              <p className="eyebrow">Our standards</p>
-              <h2 id="standards-heading" className="heading-section mt-2.5">
-                Built to be straight with you.
-              </h2>
-              <p className="sub mt-3 prose-measure">
-                {SITE_NAME} is operated by Davnoot as an information-only
-                reference. We do not sell peptides, list sellers, clinics, or
-                pharmacies, or take referral commissions.
-              </p>
-
-              <ul className="mt-7 space-y-5">
-                <li className="grid grid-cols-[24px_minmax(0,1fr)] items-start gap-3.5">
-                  <Check
-                    className="mt-1 h-5 w-5 text-status-approved-fg"
-                    aria-hidden="true"
-                  />
-                  <div>
-                    <p className="text-[17px] font-medium text-ink">
-                      Primary sources only
-                    </p>
-                    <p className="mt-1 text-[15px] leading-[1.58] text-body">
-                      Every evidence grade, study row, and status badge links
-                      directly to peer-reviewed trials, prescribing labels, or
-                      published regulatory notices. Never vendor pages or social
-                      posts.
-                    </p>
-                  </div>
-                </li>
-
-                <li className="grid grid-cols-[24px_minmax(0,1fr)] items-start gap-3.5">
-                  <Check
-                    className="mt-1 h-5 w-5 text-status-approved-fg"
-                    aria-hidden="true"
-                  />
-                  <div>
-                    <p className="text-[17px] font-medium text-ink">
-                      Maths, not prescriptions
-                    </p>
-                    <p className="mt-1 text-[15px] leading-[1.58] text-body">
-                      Approved medicines list prescribing label doses; research
-                      compounds list cited study doses clearly separated from
-                      recommendations. Calculators do arithmetic only.
-                    </p>
-                  </div>
-                </li>
-
-                <li className="grid grid-cols-[24px_minmax(0,1fr)] items-start gap-3.5">
-                  <Check
-                    className="mt-1 h-5 w-5 text-status-approved-fg"
-                    aria-hidden="true"
-                  />
-                  <div>
-                    <p className="text-[17px] font-medium text-ink">
-                      Dated checks and public corrections
-                    </p>
-                    <p className="mt-1 text-[15px] leading-[1.58] text-body">
-                      Regulatory checks and price ranges show the date they were
-                      verified. Every page includes a &ldquo;Report an
-                      error&rdquo; link, and logged fixes appear on our
-                      corrections page.
-                    </p>
-                  </div>
-                </li>
-              </ul>
-
-              <div className="mt-7 flex flex-wrap gap-3">
+          <SectionHead
+            eyebrow="Our standards"
+            title="Built to be straight with you."
+            headingId="standards-heading"
+            sub="We sell nothing and list no sellers, clinics or pharmacies."
+            action={
+              <div className="flex shrink-0 flex-wrap gap-2.5">
                 <Link
                   href="/methodology"
                   prefetch={false}
-                  className="btn btn-dark btn-sm"
+                  className="btn btn-light btn-sm"
                 >
-                  Read our methodology
+                  Our methodology
                 </Link>
                 <Link
                   href="/editorial-policy"
@@ -725,145 +437,60 @@ export default async function HomePage() {
                   Editorial policy
                 </Link>
               </div>
-            </div>
+            }
+          />
 
-            {/* Right panel: real reviewers when linked, otherwise honest D2 review-process card */}
-            <aside
-              aria-label="Clinical review process"
-              className="rounded-[24px] border border-border bg-card p-6 sm:p-7 space-y-5"
+          <ul className="mt-7 grid grid-cols-1 gap-4 md:grid-cols-3">
+            {STANDARDS.map((point) => (
+              <li key={point.title} className="card-surface p-5">
+                <p className="text-[16px] font-medium text-ink">{point.title}</p>
+                <p className="mt-1 text-[14px] leading-[1.5] text-body">
+                  {point.text}
+                </p>
+              </li>
+            ))}
+          </ul>
+
+          {reviewers.length > 0 ? (
+            <div
+              aria-label="Clinical reviewers"
+              className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border border-border bg-paper-2 px-5 py-4"
             >
-              {reviewers.length > 0 ? (
-                <div className="space-y-4">
-                  <div>
-                    <p className="eyebrow text-primary">Clinical reviewers</p>
-                    <h3 className="mt-2 font-serif text-[23px] font-normal leading-[1.2] text-ink">
-                      Named clinical review
-                    </h3>
-                  </div>
-
-                  <ul className="divide-y divide-border-subtle">
-                    {reviewers.map((person) => (
-                      <li key={person.id} className="flex items-center gap-3.5 py-3.5 first:pt-0 last:pb-0">
-                        {person.photo ? (
-                          <SiteImage
-                            src={person.photo.publicId}
-                            alt={person.photo.alt}
-                            width={48}
-                            height={48}
-                            className="h-12 w-12 shrink-0 rounded-full border border-border object-cover"
-                          />
-                        ) : null}
-                        <div className="min-w-0">
-                          <Link
-                            href={`/reviewers/${person.slug}`}
-                            prefetch={false}
-                            className="font-medium text-ink hover:text-primary hover:underline underline-offset-3"
-                          >
-                            {person.name}
-                            {person.credentials
-                              ? `, ${person.credentials}`
-                              : ""}
-                          </Link>
-                          {person.jobTitle ? (
-                            <p className="text-[13.5px] text-eyebrow">
-                              {person.jobTitle}
-                            </p>
-                          ) : null}
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ) : (
-                <div className="space-y-4">
-                  <div className="flex items-start gap-3 rounded-2xl border border-border bg-paper-2 p-4">
-                    <Clock
-                      className="mt-0.5 h-4.5 w-4.5 shrink-0 text-primary"
-                      aria-hidden="true"
+              <p className="text-[14px] font-semibold text-ink">Reviewed by</p>
+              {reviewers.map((person) => (
+                <Link
+                  key={person.id}
+                  href={`/reviewers/${person.slug}`}
+                  prefetch={false}
+                  className="inline-flex items-center gap-2.5 text-[14px] font-medium text-ink hover:text-primary hover:underline underline-offset-3"
+                >
+                  {person.photo ? (
+                    <SiteImage
+                      src={person.photo.publicId}
+                      alt={person.photo.alt}
+                      width={32}
+                      height={32}
+                      className="h-8 w-8 shrink-0 rounded-full border border-border object-cover"
                     />
-                    <div className="space-y-1">
-                      <p className="text-[14.5px] font-semibold text-ink">
-                        No medical reviewer yet
-                      </p>
-                      <p className="text-[13.5px] leading-[1.55] text-body">
-                        No licensed clinician (MD, PharmD, or NP) has been
-                        linked to review health pages, so we do not claim
-                        clinical sign-off. Until one is, health pages display a
-                        neutral &ldquo;Medical review pending&rdquo; notice.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div>
-                    <p className="eyebrow">How review works</p>
-                    <ol className="mt-3 space-y-2.5 text-[14.5px] leading-[1.55] text-ink-2">
-                      <li className="flex items-start gap-2.5">
-                        <span className="font-mono text-[12px] font-medium text-primary pt-0.5">
-                          01
-                        </span>
-                        <span>
-                          Drafted directly from PubMed trials, drug labels, and
-                          published regulatory notices.
-                        </span>
-                      </li>
-                      <li className="flex items-start gap-2.5">
-                        <span className="font-mono text-[12px] font-medium text-primary pt-0.5">
-                          02
-                        </span>
-                        <span>
-                          Every PMID, DOI, and regulatory URL is checked against
-                          its primary record before publishing.
-                        </span>
-                      </li>
-                      <li className="flex items-start gap-2.5">
-                        <span className="font-mono text-[12px] font-medium text-primary pt-0.5">
-                          03
-                        </span>
-                        <span>
-                          A named, licence-verified clinician signs off health
-                          pages and records the review date.
-                        </span>
-                      </li>
-                      <li className="flex items-start gap-2.5">
-                        <span className="font-mono text-[12px] font-medium text-primary pt-0.5">
-                          04
-                        </span>
-                        <span>
-                          Health pages are scheduled for re-review every 6
-                          months, or within 7 days of a regulatory change.
-                        </span>
-                      </li>
-                    </ol>
-                  </div>
-                </div>
-              )}
-
-              <dl className="divide-y divide-border-subtle border-t border-border pt-1 text-[14.5px]">
-                <div className="flex items-baseline justify-between gap-4 py-2.5">
-                  <dt className="text-eyebrow">Evidence scale</dt>
-                  <dd className="font-serif text-[18px] text-ink">
-                    Grades A–D
-                  </dd>
-                </div>
-                <div className="flex items-baseline justify-between gap-4 py-2.5">
-                  <dt className="text-eyebrow">Sources cited</dt>
-                  <dd className="font-serif text-[18px] text-ink">
-                    Primary only
-                  </dd>
-                </div>
-                <div className="flex items-baseline justify-between gap-4 py-2.5">
-                  <dt className="text-eyebrow">Re-review cycle</dt>
-                  <dd className="font-serif text-[18px] text-ink">
-                    Every 6 months
-                  </dd>
-                </div>
-                <div className="flex items-baseline justify-between gap-4 py-2.5 pb-0">
-                  <dt className="text-eyebrow">Sellers we link to</dt>
-                  <dd className="font-serif text-[18px] text-ink">None</dd>
-                </div>
-              </dl>
-            </aside>
-          </div>
+                  ) : null}
+                  {person.name}
+                  {person.credentials ? `, ${person.credentials}` : ""}
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <div className="mt-4 flex items-start gap-3 rounded-2xl border border-border bg-paper-2 px-5 py-4">
+              <Clock
+                className="mt-0.5 h-4.5 w-4.5 shrink-0 text-primary"
+                aria-hidden="true"
+              />
+              <p className="text-[14px] leading-[1.55] text-body">
+                <span className="font-semibold text-ink">Medical review pending.</span>{" "}
+                No licensed clinician has signed off our health pages yet, so
+                we don&apos;t claim one has.
+              </p>
+            </div>
+          )}
         </div>
       </section>
 
@@ -873,99 +500,37 @@ export default async function HomePage() {
           <div className="wrap space-y-10">
             {latestGuides.length > 0 ? (
               <div>
-                <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-                  <div>
-                    <p className="eyebrow">Learn</p>
-                    <h2
-                      id="guides-news-heading"
-                      className="heading-section mt-2.5"
+                <SectionHead
+                  eyebrow="Learn"
+                  title="Latest guides"
+                  headingId="guides-news-heading"
+                  action={
+                    <Link
+                      href="/guides"
+                      prefetch={false}
+                      className="btn btn-light btn-sm shrink-0"
                     >
-                      Latest guides
-                    </h2>
-                    <p className="sub mt-2.5 max-w-[54ch]">
-                      Evergreen explainers written in plain English and updated
-                      when evidence or rules shift.
-                    </p>
-                  </div>
-                  <Link
-                    href="/guides"
-                    prefetch={false}
-                    className="btn btn-light btn-sm shrink-0"
-                  >
-                    View all guides
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                </div>
+                      All guides
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  }
+                />
 
                 <div
                   className={cn(
-                    "mt-7 grid grid-cols-1 gap-5",
+                    "mt-7 grid grid-cols-1 gap-4",
                     latestGuides.length === 2 && "md:grid-cols-2",
                     latestGuides.length >= 3 && "md:grid-cols-3",
                   )}
                 >
                   {latestGuides.map((post) => (
-                    <Link
+                    <PostTeaser
                       key={post.id}
                       href={`/guides/${post.slug}`}
-                      prefetch={false}
-                      className={cn(
-                        "group card-interactive overflow-hidden flex flex-col",
-                        latestGuides.length === 1 &&
-                          "md:grid md:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]",
-                      )}
-                    >
-                      {post.coverImage ? (
-                        <div
-                          className={cn(
-                            "flex items-center justify-center border-border-subtle bg-paper-2 p-5",
-                            latestGuides.length === 1
-                              ? "border-b md:border-b-0 md:border-r"
-                              : "border-b",
-                          )}
-                        >
-                          <SiteImage
-                            src={post.coverImage.publicId}
-                            alt={post.coverImage.alt}
-                            width={post.coverImage.width ?? 720}
-                            height={post.coverImage.height ?? 220}
-                            className="h-auto w-full rounded-lg"
-                          />
-                        </div>
-                      ) : null}
-
-                      <div className="flex flex-1 flex-col justify-between p-6">
-                        <div>
-                          <div className="flex items-center justify-between gap-3 font-mono text-[12px] uppercase tracking-[0.1em] text-eyebrow">
-                            <span>Guide</span>
-                            <span>{post.readingTimeMinutes} min read</span>
-                          </div>
-                          <h3 className="mt-3 font-serif text-[24px] font-normal leading-[1.2] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
-                            {post.title}
-                          </h3>
-                          <p className="mt-2.5 text-[15px] leading-[1.58] text-body">
-                            {post.dek}
-                          </p>
-                        </div>
-
-                        <div className="mt-5 flex items-center justify-between gap-3 border-t border-border-subtle pt-3.5 text-[14px]">
-                          {post.publishedAt ? (
-                            <span className="font-mono text-[12px] text-eyebrow">
-                              {formatDisplayDate(post.publishedAt)}
-                            </span>
-                          ) : (
-                            <span />
-                          )}
-                          <span className="inline-flex items-center gap-1.5 font-medium text-primary">
-                            Read guide
-                            <ArrowRight
-                              className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                              aria-hidden="true"
-                            />
-                          </span>
-                        </div>
-                      </div>
-                    </Link>
+                      kicker={`Guide · ${post.readingTimeMinutes} min read`}
+                      title={post.title}
+                      dek={post.dek}
+                    />
                   ))}
                 </div>
               </div>
@@ -973,20 +538,17 @@ export default async function HomePage() {
 
             {latestNews.length > 0 ? (
               <div>
-                <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-                  <div>
-                    <p className="eyebrow">Regulatory &amp; research updates</p>
-                    <h3
-                      id={
-                        latestGuides.length === 0
-                          ? "guides-news-heading"
-                          : "latest-news-heading"
-                      }
-                      className="heading-sub mt-2"
-                    >
-                      Latest news
-                    </h3>
-                  </div>
+                <div className="flex items-end justify-between gap-4">
+                  <h3
+                    id={
+                      latestGuides.length === 0
+                        ? "guides-news-heading"
+                        : "latest-news-heading"
+                    }
+                    className="heading-sub"
+                  >
+                    Latest news
+                  </h3>
                   <Link
                     href="/news"
                     prefetch={false}
@@ -999,34 +561,17 @@ export default async function HomePage() {
 
                 <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
                   {latestNews.map((post) => (
-                    <Link
+                    <PostTeaser
                       key={post.id}
                       href={`/news/${post.slug}`}
-                      prefetch={false}
-                      className="group card-interactive flex flex-col justify-between p-5"
-                    >
-                      <div>
-                        <div className="flex items-center justify-between gap-2 font-mono text-[11.5px] uppercase tracking-[0.1em] text-eyebrow">
-                          <span>Update</span>
-                          {post.publishedAt ? (
-                            <span>{formatDisplayDate(post.publishedAt)}</span>
-                          ) : null}
-                        </div>
-                        <h4 className="mt-2.5 font-serif text-[20px] font-normal leading-[1.22] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
-                          {post.title}
-                        </h4>
-                        <p className="mt-2 text-[14.5px] leading-[1.55] text-body">
-                          {post.dek}
-                        </p>
-                      </div>
-                      <span className="mt-4 inline-flex items-center gap-1.5 text-[13.5px] font-medium text-primary">
-                        Read update
-                        <ArrowRight
-                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                    </Link>
+                      kicker={
+                        post.publishedAt
+                          ? `Update · ${formatDisplayDate(post.publishedAt)}`
+                          : "Update"
+                      }
+                      title={post.title}
+                      dek={post.dek}
+                    />
                   ))}
                 </div>
               </div>
@@ -1035,7 +580,7 @@ export default async function HomePage() {
         </section>
       ) : null}
 
-      {/* 10. FAQ (V3 2-column split, 9 questions) */}
+      {/* 10. FAQ (V3 2-column split, 7 questions) */}
       <section aria-labelledby="home-faq-heading" className="sec-tight">
         <div className="wrap">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
@@ -1044,10 +589,6 @@ export default async function HomePage() {
               <h2 id="home-faq-heading" className="heading-section mt-2.5">
                 Questions people ask first.
               </h2>
-              <p className="sub mt-3 max-w-[30ch]">
-                Short answers here, deeper references inside every profile and
-                methodology page.
-              </p>
               <div className="mt-6">
                 <Link
                   href="/faq"
@@ -1072,5 +613,62 @@ export default async function HomePage() {
         </div>
       </section>
     </div>
+  );
+}
+
+function SectionHead({
+  eyebrow,
+  title,
+  headingId,
+  sub,
+  action,
+}: {
+  eyebrow: string;
+  title: string;
+  headingId: string;
+  sub?: string;
+  action?: ReactNode;
+}) {
+  return (
+    <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p className="eyebrow">{eyebrow}</p>
+        <h2 id={headingId} className="heading-section mt-2.5">
+          {title}
+        </h2>
+        {sub ? <p className="sub mt-2.5 max-w-[54ch]">{sub}</p> : null}
+      </div>
+      {action}
+    </div>
+  );
+}
+
+function PostTeaser({
+  href,
+  kicker,
+  title,
+  dek,
+}: {
+  href: string;
+  kicker: string;
+  title: string;
+  dek: string;
+}) {
+  return (
+    <Link
+      href={href}
+      prefetch={false}
+      className="group card-interactive flex flex-col p-5"
+    >
+      <p className="font-mono text-[11.5px] uppercase tracking-[0.1em] text-eyebrow">
+        {kicker}
+      </p>
+      <h3 className="mt-2.5 font-serif text-[21px] font-normal leading-[1.22] tracking-[-0.02em] text-ink transition-colors group-hover:text-primary">
+        {title}
+      </h3>
+      <p className="mt-2 line-clamp-2 text-[14px] leading-[1.55] text-body">
+        {dek}
+      </p>
+    </Link>
   );
 }

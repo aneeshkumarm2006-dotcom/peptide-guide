@@ -26,8 +26,6 @@ export interface CatalogBrowserProps {
   items: readonly CatalogItem[];
   /** Pass to show the category facet (the all-peptides page). */
   categories?: readonly CatalogCategoryRef[];
-  /** Set on a category page so cards skip the chip for it. */
-  currentCategory?: string;
   defaultSort?: CatalogSort;
   /** Accessible name for the results region. */
   label: string;
@@ -39,6 +37,9 @@ interface FacetOption {
 }
 
 const COLLAPSED_LIMIT = 6;
+
+/** Short lists (a single category) read better as a plain grid with no filter panel. */
+const FILTER_MIN_ITEMS = 13;
 
 function FacetGroup({
   title,
@@ -128,7 +129,6 @@ function FacetGroup({
 export function CatalogBrowser({
   items,
   categories,
-  currentCategory,
   defaultSort = "approved-first",
   label,
 }: CatalogBrowserProps) {
@@ -205,9 +205,16 @@ export function CatalogBrowser({
   );
 
   const selectedCount = activeChips.length + (filters.query.trim() ? 1 : 0);
+  const showFilters = items.length >= FILTER_MIN_ITEMS;
 
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[264px_minmax(0,1fr)] lg:gap-8">
+    <div
+      className={cn(
+        "grid grid-cols-1 gap-6",
+        showFilters && "lg:grid-cols-[264px_minmax(0,1fr)] lg:gap-8",
+      )}
+    >
+      {showFilters ? (
       <aside aria-label="Filter peptides" className="lg:self-start lg:sticky lg:top-[92px]">
         <button
           type="button"
@@ -306,6 +313,7 @@ export function CatalogBrowser({
           </div>
         </div>
       </aside>
+      ) : null}
 
       <section aria-label={label} className="min-w-0">
         <h2 className="sr-only">{label}</h2>
@@ -378,10 +386,13 @@ export function CatalogBrowser({
         {visible.length > 0 ? (
           <div
             data-testid="peptide-index-grid"
-            className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3"
+            className={cn(
+              "mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5",
+              showFilters ? "xl:grid-cols-3" : "lg:grid-cols-3",
+            )}
           >
             {visible.map((item) => (
-              <CatalogCard key={item.id} item={item} currentCategory={currentCategory} />
+              <CatalogCard key={item.id} item={item} />
             ))}
           </div>
         ) : (

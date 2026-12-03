@@ -217,8 +217,6 @@ export async function PostDetailView({ post }: PostDetailViewProps) {
                     legalStatus={peptide.legalStatus}
                     evidenceGrade={peptide.evidenceGrade}
                     isPeptide={peptide.isPeptide}
-                    route={peptide.routes[0]}
-                    halfLife={peptide.halfLife}
                   />
                 ))}
               </div>

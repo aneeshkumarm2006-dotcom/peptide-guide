@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import {
   EvidenceGradeBadge,
   type EvidenceGrade,
@@ -18,8 +17,6 @@ export interface PeptideCardProps {
   legalStatus: LegalStatus;
   evidenceGrade: EvidenceGrade;
   isPeptide?: boolean;
-  route?: string;
-  halfLife?: string;
   className?: string;
 }
 
@@ -31,15 +28,13 @@ export function PeptideCard({
   legalStatus,
   evidenceGrade,
   isPeptide = true,
-  route,
-  halfLife,
   className,
 }: PeptideCardProps) {
   return (
     <Link
       href={`/peptides/${slug}`}
       className={cn(
-        "group card-interactive flex flex-col justify-between p-5 sm:p-6",
+        "group card-interactive flex flex-col justify-between p-5",
         className,
       )}
     >
@@ -55,31 +50,18 @@ export function PeptideCard({
           ) : null}
         </div>
 
-        <h3 className="mt-2.5 font-serif text-[23px] font-normal leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-primary transition-colors">
+        <h3 className="mt-1.5 font-serif text-[22px] font-normal leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-primary transition-colors">
           {name}
         </h3>
 
-        <p className="mt-2 text-[14.5px] leading-[1.55] text-body">{summary}</p>
+        <p className="mt-2 line-clamp-2 text-[14.5px] leading-[1.55] text-body">
+          {summary}
+        </p>
       </div>
 
-      <div className="mt-5 space-y-3.5">
-        <div className="flex flex-wrap items-center gap-2">
-          <LegalStatusBadge status={legalStatus} size="sm" />
-          <EvidenceGradeBadge grade={evidenceGrade} size="sm" />
-        </div>
-
-        <div className="flex items-center justify-between gap-3 border-t border-border-subtle pt-3 text-[13px]">
-          <span className="truncate font-mono text-[12px] text-eyebrow">
-            {[route, halfLife].filter(Boolean).join(" · ") || "Profile"}
-          </span>
-          <span className="inline-flex shrink-0 items-center gap-1 font-medium text-primary-hover">
-            Read profile
-            <ArrowRight
-              className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
-              aria-hidden="true"
-            />
-          </span>
-        </div>
+      <div className="mt-4 flex flex-wrap items-center gap-1.5">
+        <LegalStatusBadge status={legalStatus} size="sm" />
+        <EvidenceGradeBadge grade={evidenceGrade} size="sm" />
       </div>
     </Link>
   );

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Calculator, Compass } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { EvidenceGradeBadge } from "@/components/site/evidence-grade-badge";
 import { LegalStatusBadge } from "@/components/site/legal-status-badge";
 import { PageShell } from "@/components/site/page-shell";
@@ -37,7 +37,7 @@ export default async function CompareIndexPage() {
       ]}
       eyebrow="Side-by-side analysis"
       title="Peptide comparisons"
-      subtitle="Head-to-head breakdowns of commonly compared compounds. Every published comparison opens with a direct answer, includes a structured comparison table, and meets our written-analysis minimum."
+      subtitle="Commonly compared pairs, side by side. Each one opens with a direct answer."
       headerMeta={
         <>
           <span
@@ -46,9 +46,6 @@ export default async function CompareIndexPage() {
           >
             {comparisons.length}{" "}
             {comparisons.length === 1 ? "comparison" : "comparisons"}
-          </span>
-          <span className="inline-flex items-center rounded-full border border-border bg-paper-2 px-3 py-1 font-mono text-[12px] text-eyebrow tabular-nums">
-            {COMPARISON_MIN_WORDS}+ word prose bar
           </span>
           {updatedLabel ? (
             <span className="inline-flex items-center rounded-full border border-border bg-paper-2 px-3 py-1 font-mono text-[12px] text-eyebrow">
@@ -88,32 +85,27 @@ export default async function CompareIndexPage() {
                     {item.title}
                   </h2>
 
-                  <p className="mt-2 text-[14.5px] leading-[1.58] text-body">
+                  <p className="mt-2 line-clamp-3 text-[14.5px] leading-[1.58] text-body">
                     {item.verdictSummary}
                   </p>
                 </div>
 
-                <div className="mt-5 space-y-3 border-t border-border-subtle pt-3">
-                  <div className="flex flex-wrap items-center gap-2">
+                <div className="mt-5 flex items-center justify-between gap-3 border-t border-border-subtle pt-3.5">
+                  <div className="flex items-center gap-1.5">
                     <EvidenceGradeBadge
                       grade={item.peptideA.evidenceGrade}
                       size="sm"
                     />
-                    <span className="font-mono text-[11px] text-eyebrow">
-                      {item.peptideA.name} · {item.peptideB.name}
-                    </span>
+                    <span className="font-mono text-[11px] text-eyebrow">vs</span>
                     <EvidenceGradeBadge
                       grade={item.peptideB.evidenceGrade}
                       size="sm"
                     />
                   </div>
-                  <span className="inline-flex items-center gap-1.5 text-[13.5px] font-medium text-primary">
-                    Read comparison
-                    <ArrowRight
-                      className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                  </span>
+                  <ArrowRight
+                    className="h-4 w-4 shrink-0 text-eyebrow transition-[color,transform] group-hover:translate-x-0.5 group-hover:text-primary"
+                    aria-hidden="true"
+                  />
                 </div>
               </Link>
             ))}
@@ -138,33 +130,6 @@ export default async function CompareIndexPage() {
           </p>
         </div>
       )}
-
-      <section
-        aria-label="Explore related hubs"
-        className="card-surface p-5 sm:p-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
-      >
-        <div className="space-y-1 max-w-xl">
-          <p className="eyebrow">No thin auto-generated tables</p>
-          <p className="text-[15px] leading-[1.58] text-ink-2">
-            Comparisons stay in draft until written analysis reaches{" "}
-            {COMPARISON_MIN_WORDS} words backed by primary trials or regulatory
-            records.
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2.5 shrink-0">
-          <Link href="/categories" className="btn btn-light btn-sm">
-            <Compass className="h-4 w-4" aria-hidden="true" />
-            Browse by category
-          </Link>
-          <Link
-            href="/tools/reconstitution-calculator"
-            className="btn btn-dark btn-sm"
-          >
-            <Calculator className="h-4 w-4" aria-hidden="true" />
-            Peptide calculator
-          </Link>
-        </div>
-      </section>
     </PageShell>
   );
 }

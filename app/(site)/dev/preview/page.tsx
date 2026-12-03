@@ -438,8 +438,6 @@ export default async function DevPreviewPage() {
             summary="Prescription GLP-1 receptor agonist studied in large human trials for type 2 diabetes and weight management."
             legalStatus="approved"
             evidenceGrade="A"
-            route="Subcutaneous / Oral"
-            halfLife="~7 days"
           />
           <PeptideCard
             name="BPC-157"
@@ -448,8 +446,6 @@ export default async function DevPreviewPage() {
             summary="Synthetic 15-amino-acid fragment studied mainly in rodent tendon and gut models, with very limited human trial data."
             legalStatus="research-only"
             evidenceGrade="D"
-            route="Studied injectable / oral"
-            halfLife="Unknown in humans"
           />
           <PeptideCard
             name="MK-677"
@@ -459,8 +455,6 @@ export default async function DevPreviewPage() {
             legalStatus="research-only"
             evidenceGrade="C"
             isPeptide={false}
-            route="Oral"
-            halfLife="~24 hours"
           />
         </div>
       </section>

@@ -327,8 +327,6 @@ export default async function DevDataTestPage() {
                   legalStatus={item.legalStatus}
                   evidenceGrade={item.evidenceGrade}
                   isPeptide={item.isPeptide}
-                  route={item.routes.join(" / ")}
-                  halfLife={item.halfLife}
                 />
               ))}
             </div>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpenCheck, Landmark, Layers, Scale } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Breadcrumb } from "@/components/site/breadcrumb";
 import { CatalogBrowser } from "@/components/site/catalog-browser";
 import { PageDisclaimer } from "@/components/site/page-shell";
@@ -19,29 +19,6 @@ export const metadata: Metadata = {
     canonical: absoluteUrl("/peptides"),
   },
 };
-
-const TRUST_POINTS = [
-  {
-    Icon: BookOpenCheck,
-    title: "Graded A to D",
-    text: "By the strength of human trial data",
-  },
-  {
-    Icon: Landmark,
-    title: "Status from the record",
-    text: "Linked to the regulator's own page",
-  },
-  {
-    Icon: Layers,
-    title: "Cited studies",
-    text: "PubMed or DOI link for each claim",
-  },
-  {
-    Icon: Scale,
-    title: "No sellers",
-    text: "No shop links or affiliate codes",
-  },
-] as const;
 
 export default async function PeptidesIndexPage() {
   const [{ items, categories }, stats] = await Promise.all([
@@ -86,10 +63,8 @@ export default async function PeptidesIndexPage() {
                 Every peptide, <span className="text-primary">graded</span>
               </h1>
               <p className="lede mt-4 max-w-[60ch]">
-                Each profile gives an evidence grade, a legal status taken from
-                the regulator&rsquo;s own record, the route used in studies and
-                the trials behind it. Filter the list by category, status or
-                grade.
+                Each profile shows an evidence grade and a legal status taken
+                from the regulator&rsquo;s own record.
               </p>
             </div>
             <Link
@@ -126,36 +101,6 @@ export default async function PeptidesIndexPage() {
             ))}
           </ul>
         </header>
-
-        {/* What every profile carries */}
-        <ul
-          aria-label="What every profile includes"
-          className="mt-4 hidden rounded-2xl border border-border bg-card sm:grid sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-border"
-        >
-          {TRUST_POINTS.map(({ Icon, title, text }, index) => (
-            <li
-              key={title}
-              className={
-                "flex items-start gap-3 px-5 py-4 " +
-                (index >= 2 ? "sm:border-t sm:border-border lg:border-t-0" : "") +
-                (index % 2 === 1 ? " sm:border-l sm:border-border" : "")
-              }
-            >
-              <Icon
-                className="mt-0.5 h-[18px] w-[18px] shrink-0 text-primary"
-                aria-hidden="true"
-              />
-              <div>
-                <p className="text-[14px] font-semibold leading-snug text-ink">
-                  {title}
-                </p>
-                <p className="mt-0.5 text-[13px] leading-snug text-eyebrow">
-                  {text}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ul>
 
         {updatedLabel ? (
           <p className="mt-3 font-mono text-[12px] text-eyebrow">{updatedLabel}</p>

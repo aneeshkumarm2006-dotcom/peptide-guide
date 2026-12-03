@@ -37,6 +37,8 @@ export interface RenderMarkdownOptions {
   suppressCalculatorEmbed?: boolean;
   /** When true, shifts Markdown H1/H2 down to H3 (and H3 to H4) for nesting under a parent section H2. */
   demoteHeadings?: boolean;
+  /** When true, drops `:::takeaways` blocks (used when the page already shows its own takeaways). */
+  suppressTakeaways?: boolean;
 }
 
 /**
@@ -81,14 +83,17 @@ export function renderMarkdownToReact(
   const mdast = processor.parse(source);
   const hast = processor.runSync(mdast) as HastRoot;
 
-  const components = options.demoteHeadings
-    ? {
-        ...markdownComponents,
-        h1: markdownComponents.h3,
-        h2: markdownComponents.h3,
-        h3: markdownComponents.h4,
-      }
-    : markdownComponents;
+  const components = {
+    ...markdownComponents,
+    ...(options.demoteHeadings
+      ? {
+          h1: markdownComponents.h3,
+          h2: markdownComponents.h3,
+          h3: markdownComponents.h4,
+        }
+      : {}),
+    ...(options.suppressTakeaways ? { "mpg-takeaways": () => null } : {}),
+  };
 
   return toJsxRuntime(hast, {
     Fragment,
@@ -144,6 +149,7 @@ export function MarkdownContent({
   citations,
   suppressCalculatorEmbed,
   demoteHeadings,
+  suppressTakeaways,
   className,
 }: MarkdownContentProps) {
   return (
@@ -154,6 +160,7 @@ export function MarkdownContent({
         citations,
         suppressCalculatorEmbed,
         demoteHeadings,
+        suppressTakeaways,
       })}
     </div>
   );

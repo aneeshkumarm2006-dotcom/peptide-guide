@@ -207,7 +207,9 @@ test.describe("Peptide profile (/peptides/{slug})", () => {
       page.locator('[data-calculator-embed="true"] output'),
     ).toHaveText("10");
 
-    // Inline citation converted cleanly (no raw [^pmid-...] text)
+    // Inline citation converted cleanly (no raw [^pmid-...] text). The long
+    // write-up starts folded, so open it first.
+    await page.getByRole("button", { name: "Read the full write-up" }).click();
     await expect(page.locator('a[data-citation-link="pmid-33567185"]')).toBeVisible();
     await expect(page.locator("body")).not.toContainText("[^pmid-");
 
@@ -270,8 +272,9 @@ test.describe("Peptide profile (/peptides/{slug})", () => {
 
     // Reconstitution calculator + related TB-500 visible
     await expect(page.locator('[data-calculator-embed="true"]')).toHaveCount(1);
+    // The comparison and blend links also mention TB-500; target the profile.
     await expect(
-      page.locator("#related").getByRole("link", { name: /TB-500/i }),
+      page.locator('#related a[href="/peptides/tb-500"]'),
     ).toBeVisible();
 
     expect(consoleErrors).toEqual([]);
