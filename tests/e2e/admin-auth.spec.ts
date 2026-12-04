@@ -73,7 +73,7 @@ test("wrong password and unknown email are rejected with the same generic error"
 
   await page.goto("/admin/login");
   await page.getByLabel(/Email/i).fill(fixture.email);
-  await page.getByLabel(/Password/i).fill("definitely-the-wrong-password-123");
+  await page.getByLabel("Password", { exact: true }).fill("definitely-the-wrong-password-123");
   await page.getByRole("button", { name: "Sign in" }).click();
 
   const wrongPasswordAlert = page.getByTestId("login-error");
@@ -84,7 +84,7 @@ test("wrong password and unknown email are rejected with the same generic error"
   // Unknown email produces the exact same generic error (no user enumeration)
   await page.goto("/admin/login");
   await page.getByLabel(/Email/i).fill("nonexistent-user@localhost.test");
-  await page.getByLabel(/Password/i).fill("some-arbitrary-password-123");
+  await page.getByLabel("Password", { exact: true }).fill("some-arbitrary-password-123");
   await page.getByRole("button", { name: "Sign in" }).click();
 
   const unknownEmailAlert = page.getByTestId("login-error");
@@ -113,7 +113,7 @@ test("admin logs in with password alone, views computed dashboard, and logs out"
 
   // Email + password is enough (no authenticator code)
   await page.getByLabel(/Email/i).fill(fixture.email);
-  await page.getByLabel(/Password/i).fill(fixture.password);
+  await page.getByLabel("Password", { exact: true }).fill(fixture.password);
   await page.getByRole("button", { name: "Sign in" }).click();
 
   // Lands on Dashboard

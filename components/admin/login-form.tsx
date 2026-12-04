@@ -1,7 +1,7 @@
 "use client";
 
-import { useActionState } from "react";
-import { Lock } from "lucide-react";
+import { useActionState, useState } from "react";
+import { Eye, EyeOff, Lock } from "lucide-react";
 import {
   adminLoginAction,
   type AdminLoginActionState,
@@ -20,6 +20,7 @@ export function AdminLoginForm({ nextPath }: AdminLoginFormProps) {
     AdminLoginActionState,
     FormData
   >(adminLoginAction, { error: null });
+  const [showPassword, setShowPassword] = useState(false);
 
   return (
     <div className="space-y-4">
@@ -46,14 +47,32 @@ export function AdminLoginForm({ nextPath }: AdminLoginFormProps) {
         </FormField>
 
         <FormField id="admin-password" label="Password">
-          <Input
-            id="admin-password"
-            name="password"
-            type="password"
-            compact
-            autoComplete="current-password"
-            disabled={isPending}
-          />
+          <div className="relative">
+            <Input
+              id="admin-password"
+              name="password"
+              type={showPassword ? "text" : "password"}
+              compact
+              autoComplete="current-password"
+              // Hide Edge's built-in reveal icon so only one eye shows.
+              className="pr-10 [&::-ms-reveal]:hidden"
+              disabled={isPending}
+            />
+            <button
+              type="button"
+              onClick={() => setShowPassword((shown) => !shown)}
+              aria-label={showPassword ? "Hide password" : "Show password"}
+              aria-pressed={showPassword}
+              disabled={isPending}
+              className="absolute inset-y-0 right-0 flex w-10 items-center justify-center rounded-r-lg text-eyebrow hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:opacity-50"
+            >
+              {showPassword ? (
+                <EyeOff className="h-4 w-4" aria-hidden="true" />
+              ) : (
+                <Eye className="h-4 w-4" aria-hidden="true" />
+              )}
+            </button>
+          </div>
         </FormField>
 
         <div
