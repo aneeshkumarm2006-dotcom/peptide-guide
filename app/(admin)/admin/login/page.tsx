@@ -9,10 +9,6 @@ import {
   getAuthenticatedAdmin,
   sanitizeAdminNextPath,
 } from "@/lib/admin/auth";
-import {
-  extractValidPendingMfa,
-  getAdminSession,
-} from "@/lib/admin/session";
 import { SITE_NAME } from "@/lib/site";
 
 export const instant = false;
@@ -40,11 +36,7 @@ export default async function AdminLoginPage({
     redirect("/admin");
   }
 
-  const [session, resolvedParams] = await Promise.all([
-    getAdminSession(),
-    searchParams,
-  ]);
-  const pendingMfa = extractValidPendingMfa(session);
+  const resolvedParams = await searchParams;
   const rawNext = Array.isArray(resolvedParams.next)
     ? resolvedParams.next[0]
     : resolvedParams.next;
@@ -71,15 +63,12 @@ export default async function AdminLoginPage({
               Admin sign in
             </h1>
             <p className="text-[13px] text-eyebrow">
-              Restricted to the site editor. Password and authenticator code
-              required.
+              Restricted to the site editors. Sign in with your password or
+              an authenticator code.
             </p>
           </CardHeader>
           <CardContent>
-            <AdminLoginForm
-              initialStep={pendingMfa ? "totp" : "credentials"}
-              nextPath={nextPath}
-            />
+            <AdminLoginForm nextPath={nextPath} />
           </CardContent>
         </Card>
 

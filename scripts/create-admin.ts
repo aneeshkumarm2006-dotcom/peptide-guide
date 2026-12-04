@@ -10,7 +10,6 @@ import { connectToDatabase, disconnectFromDatabase } from "@/lib/db";
 import { AdminModel, RateLimitModel } from "@/lib/models/operations";
 import { adminSchema } from "@/lib/schemas/operations";
 import {
-  MIN_ADMIN_PASSWORD_LENGTH,
   adminEmailInputSchema,
   adminPasswordInputSchema,
   assertSafeForDevFixture,
@@ -203,9 +202,7 @@ async function runInteractiveMode(): Promise<void> {
       throw new Error(emailResult.error.issues[0]?.message ?? "Invalid email.");
     }
 
-    const password = await promptSecret(
-      `Admin password (min ${MIN_ADMIN_PASSWORD_LENGTH} characters): `,
-    );
+    const password = await promptSecret("Admin password: ");
     const passwordResult = adminPasswordInputSchema.safeParse(password);
     if (!passwordResult.success) {
       throw new Error(

@@ -5,61 +5,41 @@ import {
   getRequestClientIp,
   requireAdmin,
   sanitizeAdminNextPath,
-  verifyAdminCredentialsStep,
-  verifyAdminTotpStep,
+  verifyAdminCodeLogin,
+  verifyAdminPasswordLogin,
 } from "@/lib/admin/auth";
 import { getAdminSession } from "@/lib/admin/session";
 
 export interface AdminLoginActionState {
-  step: "credentials" | "totp";
   error: string | null;
 }
 
+/** Signs in with email plus either the password or the authenticator code. */
 export async function adminLoginAction(
-  prevState: AdminLoginActionState,
+  _prevState: AdminLoginActionState,
   formData: FormData,
 ): Promise<AdminLoginActionState> {
-  const step = String(formData.get("step") ?? prevState.step);
-  const ip = await getRequestClientIp();
-
-  if (step === "totp") {
-    const code = String(formData.get("code") ?? "");
-    const nextPath = sanitizeAdminNextPath(
-      formData.get("next") ? String(formData.get("next")) : null,
-    );
-
-    const result = await verifyAdminTotpStep({ code, ip });
-    if (!result.ok) {
-      return {
-        step: result.step,
-        error: result.error,
-      };
-    }
-
-    redirect(nextPath);
-  }
-
   const email = String(formData.get("email") ?? "");
   const password = String(formData.get("password") ?? "");
-  const result = await verifyAdminCredentialsStep({ email, password, ip });
+  const code = String(formData.get("code") ?? "").trim();
+  const nextPath = sanitizeAdminNextPath(
+    formData.get("next") ? String(formData.get("next")) : null,
+  );
 
-  if (!result.ok) {
-    return {
-      step: result.step,
-      error: result.error,
-    };
+  if (!password && !code) {
+    return { error: "Enter your password or an authenticator code." };
   }
 
-  return {
-    step: "totp",
-    error: null,
-  };
-}
+  const ip = await getRequestClientIp();
+  const result = password
+    ? await verifyAdminPasswordLogin({ email, password, ip })
+    : await verifyAdminCodeLogin({ email, code, ip });
 
-export async function resetLoginStepAction(): Promise<void> {
-  const session = await getAdminSession();
-  session.destroy();
-  redirect("/admin/login");
+  if (!result.ok) {
+    return { error: result.error };
+  }
+
+  redirect(nextPath);
 }
 
 export async function logoutAdminAction(): Promise<void> {

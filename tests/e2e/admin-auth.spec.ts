@@ -74,7 +74,7 @@ test("wrong password and unknown email are rejected with the same generic error"
   await page.goto("/admin/login");
   await page.getByLabel(/Email/i).fill(fixture.email);
   await page.getByLabel(/Password/i).fill("definitely-the-wrong-password-123");
-  await page.getByRole("button", { name: "Continue" }).click();
+  await page.getByRole("button", { name: "Sign in" }).click();
 
   const wrongPasswordAlert = page.getByTestId("login-error");
   await expect(wrongPasswordAlert).toBeVisible();
@@ -85,14 +85,14 @@ test("wrong password and unknown email are rejected with the same generic error"
   await page.goto("/admin/login");
   await page.getByLabel(/Email/i).fill("nonexistent-user@localhost.test");
   await page.getByLabel(/Password/i).fill("some-arbitrary-password-123");
-  await page.getByRole("button", { name: "Continue" }).click();
+  await page.getByRole("button", { name: "Sign in" }).click();
 
   const unknownEmailAlert = page.getByTestId("login-error");
   await expect(unknownEmailAlert).toBeVisible();
   await expect(unknownEmailAlert).toHaveText(wrongPasswordText ?? "");
 });
 
-test("admin logs in with password + TOTP, views computed dashboard, and logs out", async ({
+test("admin logs in with password alone, views computed dashboard, and logs out", async ({
   page,
   context,
 }) => {
@@ -111,22 +111,9 @@ test("admin logs in with password + TOTP, views computed dashboard, and logs out
   await page.setViewportSize({ width: 1280, height: 860 });
   await page.goto("/admin/login");
 
-  // Step 1: email + password
+  // Email + password is enough (no authenticator code)
   await page.getByLabel(/Email/i).fill(fixture.email);
   await page.getByLabel(/Password/i).fill(fixture.password);
-  await page.getByRole("button", { name: "Continue" }).click();
-
-  // Arrives at Step 2: TOTP authenticator code
-  const totpInput = page.getByLabel(/Authenticator code/i);
-  await expect(totpInput).toBeVisible();
-
-  // Pending MFA alone must not grant access to /admin or /api/admin/session
-  const pendingApiRes = await page.request.get("/api/admin/session");
-  expect(pendingApiRes.status()).toBe(401);
-
-  // Step 2: generate live TOTP with otplib and sign in
-  const totpCode = await generate({ secret: fixture.totpSecret });
-  await totpInput.fill(totpCode);
   await page.getByRole("button", { name: "Sign in" }).click();
 
   // Lands on Dashboard
@@ -220,4 +207,21 @@ test("admin logs in with password + TOTP, views computed dashboard, and logs out
   expect(postLogoutRes.status()).toBe(401);
 
   expect(consoleErrors).toEqual([]);
+});
+
+test("admin logs in with an authenticator code alone", async ({ page }) => {
+  const fixture = loadDevAdminFixture();
+
+  await page.goto("/admin/login");
+  await page.getByLabel(/Email/i).fill(fixture.email);
+  await page
+    .getByLabel(/Authenticator code/i)
+    .fill(await generate({ secret: fixture.totpSecret }));
+  await page.getByRole("button", { name: "Sign in" }).click();
+
+  await expect(page).toHaveURL(/\/admin$/);
+  await expect(page.getByTestId("admin-email")).toHaveText(fixture.email);
+
+  await page.getByRole("button", { name: "Log out" }).click();
+  await expect(page).toHaveURL(/\/admin\/login$/);
 });

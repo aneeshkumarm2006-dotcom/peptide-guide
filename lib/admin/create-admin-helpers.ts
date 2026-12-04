@@ -1,7 +1,5 @@
 import { z } from "zod";
 
-export const MIN_ADMIN_PASSWORD_LENGTH = 12;
-
 const LOCALHOST_HOSTS = new Set(["localhost", "127.0.0.1", "::1", "[::1]"]);
 
 export const adminEmailInputSchema = z
@@ -12,10 +10,7 @@ export const adminEmailInputSchema = z
 
 export const adminPasswordInputSchema = z
   .string()
-  .min(
-    MIN_ADMIN_PASSWORD_LENGTH,
-    `Password must be at least ${MIN_ADMIN_PASSWORD_LENGTH} characters`,
-  )
+  .min(1, "Password cannot be empty")
   .max(256, "Password must be at most 256 characters");
 
 /**

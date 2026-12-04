@@ -17,9 +17,7 @@ import {
 } from "@/lib/admin/rate-limit";
 import {
   ADMIN_SESSION_TTL_SECONDS,
-  PENDING_MFA_TTL_MS,
   extractValidAdminSession,
-  extractValidPendingMfa,
   getAdminSession,
   type ValidAdminSession,
 } from "@/lib/admin/session";
@@ -27,7 +25,7 @@ import { verifyTotpCode } from "@/lib/admin/totp";
 
 /** Single generic authentication error to prevent user enumeration. */
 export const GENERIC_LOGIN_ERROR =
-  "Invalid credentials. Check your email, password, and authenticator code.";
+  "Invalid credentials. Check your email and your password or authenticator code.";
 
 export const RATE_LIMIT_LOGIN_ERROR =
   "Too many failed sign-in attempts. Wait before trying again.";
@@ -48,7 +46,8 @@ const credentialsInputSchema = z.object({
   password: z.string().min(1).max(256),
 });
 
-const totpInputSchema = z.object({
+const codeInputSchema = z.object({
+  email: z.string().trim().toLowerCase().pipe(z.email()),
   code: z.string().trim().min(1).max(32),
 });
 
@@ -134,16 +133,37 @@ export async function requireAdminPage(): Promise<AuthenticatedAdmin> {
   return admin;
 }
 
-export type LoginStepResult =
-  | { ok: true; step: "totp" }
-  | { ok: true; step: "authenticated" }
-  | { ok: false; step: "credentials" | "totp"; error: string };
+export type LoginResult = { ok: true } | { ok: false; error: string };
 
-export async function verifyAdminCredentialsStep(input: {
+/** Signs the admin in: one factor (password or authenticator code) is enough. */
+async function startAdminSession(admin: {
+  _id: Types.ObjectId;
+  email: string;
+}): Promise<void> {
+  const now = Date.now();
+  const session = await getAdminSession();
+  session.authenticated = true;
+  session.adminId = admin._id.toHexString();
+  session.email = admin.email;
+  session.issuedAt = now;
+  session.expiresAt = now + ADMIN_SESSION_TTL_SECONDS * 1000;
+  session.pendingMfa = undefined;
+  await session.save();
+
+  await Promise.all([
+    AdminModel.updateOne(
+      { _id: admin._id },
+      { $set: { lastLoginAt: new Date(now) } },
+    ),
+    clearEmailLoginFailures(admin.email),
+  ]);
+}
+
+export async function verifyAdminPasswordLogin(input: {
   email: string;
   password: string;
   ip: string;
-}): Promise<LoginStepResult> {
+}): Promise<LoginResult> {
   const normalizedEmail = normalizeLoginEmail(input.email);
   const parsed = credentialsInputSchema.safeParse({
     email: normalizedEmail,
@@ -156,11 +176,7 @@ export async function verifyAdminCredentialsStep(input: {
   });
 
   if (!rateLimit.allowed) {
-    return {
-      ok: false,
-      step: "credentials",
-      error: RATE_LIMIT_LOGIN_ERROR,
-    };
+    return { ok: false, error: RATE_LIMIT_LOGIN_ERROR };
   }
 
   if (!parsed.success) {
@@ -169,11 +185,7 @@ export async function verifyAdminCredentialsStep(input: {
       ip: input.ip,
       email: normalizedEmail || "invalid",
     });
-    return {
-      ok: false,
-      step: "credentials",
-      error: GENERIC_LOGIN_ERROR,
-    };
+    return { ok: false, error: GENERIC_LOGIN_ERROR };
   }
 
   await connectToDatabase();
@@ -196,125 +208,59 @@ export async function verifyAdminCredentialsStep(input: {
       ip: input.ip,
       email: parsed.data.email,
     });
-    return {
-      ok: false,
-      step: "credentials",
-      error: GENERIC_LOGIN_ERROR,
-    };
+    return { ok: false, error: GENERIC_LOGIN_ERROR };
   }
 
-  const session = await getAdminSession();
-  session.authenticated = false;
-  session.adminId = undefined;
-  session.email = undefined;
-  session.issuedAt = undefined;
-  session.expiresAt = undefined;
-  session.pendingMfa = {
-    adminId: admin._id.toHexString(),
-    email: admin.email,
-    expiresAt: Date.now() + PENDING_MFA_TTL_MS,
-  };
-  await session.save();
-
-  return { ok: true, step: "totp" };
+  await startAdminSession(admin);
+  return { ok: true };
 }
 
-export async function verifyAdminTotpStep(input: {
+export async function verifyAdminCodeLogin(input: {
+  email: string;
   code: string;
   ip: string;
-}): Promise<LoginStepResult> {
-  const session = await getAdminSession();
-  const pending = extractValidPendingMfa(session);
+}): Promise<LoginResult> {
+  const normalizedEmail = normalizeLoginEmail(input.email);
+  const parsed = codeInputSchema.safeParse({
+    email: normalizedEmail,
+    code: input.code,
+  });
 
-  if (!pending) {
-    session.destroy();
-    return {
-      ok: false,
-      step: "credentials",
-      error: GENERIC_LOGIN_ERROR,
-    };
-  }
-
+  // Rate limit is the only brake on guessing a 6-digit code: never skip it.
   const rateLimit = await checkAdminLoginRateLimit({
     ip: input.ip,
-    email: pending.email,
+    email: normalizedEmail || "invalid",
   });
 
   if (!rateLimit.allowed) {
-    session.destroy();
-    return {
-      ok: false,
-      step: "credentials",
-      error: RATE_LIMIT_LOGIN_ERROR,
-    };
+    return { ok: false, error: RATE_LIMIT_LOGIN_ERROR };
   }
 
-  const parsed = totpInputSchema.safeParse({ code: input.code });
-  if (!parsed.success || !Types.ObjectId.isValid(pending.adminId)) {
-    await recordAdminLoginFailure({ ip: input.ip, email: pending.email });
-    return {
-      ok: false,
-      step: "totp",
-      error: GENERIC_LOGIN_ERROR,
-    };
+  if (!parsed.success) {
+    await recordAdminLoginFailure({
+      ip: input.ip,
+      email: normalizedEmail || "invalid",
+    });
+    return { ok: false, error: GENERIC_LOGIN_ERROR };
   }
 
   await connectToDatabase();
-  const admin = await AdminModel.findOne({
-    _id: pending.adminId,
-    email: pending.email,
-  })
+  const admin = await AdminModel.findOne({ email: parsed.data.email })
     .select({ _id: 1, email: 1, totpSecret: 1 })
     .lean();
 
-  if (!admin) {
-    session.destroy();
-    await recordAdminLoginFailure({ ip: input.ip, email: pending.email });
-    return {
-      ok: false,
-      step: "credentials",
-      error: GENERIC_LOGIN_ERROR,
-    };
-  }
+  const codeValid = admin
+    ? await verifyTotpCode(admin.totpSecret, parsed.data.code)
+    : false;
 
-  const codeValid = await verifyTotpCode(admin.totpSecret, parsed.data.code);
-  if (!codeValid) {
-    await recordAdminLoginFailure({ ip: input.ip, email: admin.email });
-    const postCheck = await checkAdminLoginRateLimit({
+  if (!admin || !codeValid) {
+    await recordAdminLoginFailure({
       ip: input.ip,
-      email: admin.email,
+      email: parsed.data.email,
     });
-    if (!postCheck.allowed) {
-      session.destroy();
-      return {
-        ok: false,
-        step: "credentials",
-        error: RATE_LIMIT_LOGIN_ERROR,
-      };
-    }
-    return {
-      ok: false,
-      step: "totp",
-      error: GENERIC_LOGIN_ERROR,
-    };
+    return { ok: false, error: GENERIC_LOGIN_ERROR };
   }
 
-  const now = Date.now();
-  session.authenticated = true;
-  session.adminId = admin._id.toHexString();
-  session.email = admin.email;
-  session.issuedAt = now;
-  session.expiresAt = now + ADMIN_SESSION_TTL_SECONDS * 1000;
-  session.pendingMfa = undefined;
-  await session.save();
-
-  await Promise.all([
-    AdminModel.updateOne(
-      { _id: admin._id },
-      { $set: { lastLoginAt: new Date(now) } },
-    ),
-    clearEmailLoginFailures(admin.email),
-  ]);
-
-  return { ok: true, step: "authenticated" };
+  await startAdminSession(admin);
+  return { ok: true };
 }
