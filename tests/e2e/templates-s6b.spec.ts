@@ -185,7 +185,7 @@ test.describe("Stage 6b public page templates", () => {
 
     // Weight loss goal: approved compounds listed first, inline citations converted, related links present
     await page.goto("/categories/weight-loss");
-    await expect(page.getByText("Medical review pending")).toBeVisible();
+    await expect(page.getByText("Medical review pending")).toHaveCount(0);
     await expect(page.getByTestId("goal-compound-count")).toContainText(
       `${wlCount} ${wlCount === 1 ? "compound" : "compounds"} compared`,
     );
@@ -249,7 +249,7 @@ test.describe("Stage 6b public page templates", () => {
     await page.goto("/compare/tirzepatide-vs-semaglutide");
     await expect(page).toHaveURL(/\/compare\/semaglutide-vs-tirzepatide$/);
     await expect(page.locator("h1")).toHaveCount(1);
-    await expect(page.getByText("Medical review pending")).toBeVisible();
+    await expect(page.getByText("Medical review pending")).toHaveCount(0);
 
     // Direct answer sits strictly above the side-by-side table in document order
     const directAnswerBox = await page
@@ -317,7 +317,7 @@ test.describe("Stage 6b public page templates", () => {
     );
     await expect(page.getByTestId("post-updated-date")).toContainText("Updated");
     await expect(page.getByTestId("post-read-time")).toContainText(/min read/i);
-    await expect(page.getByText("Medical review pending")).toBeVisible();
+    await expect(page.getByText("Medical review pending")).toHaveCount(0);
     await expect(page.locator("#tldr")).toBeVisible();
     await expect(
       page.getByRole("navigation", { name: "On this page" }),

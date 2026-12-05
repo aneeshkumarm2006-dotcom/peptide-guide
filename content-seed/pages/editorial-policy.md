@@ -36,7 +36,7 @@ We do not cite product pages, social media threads, podcasts or blogs as evidenc
 
 The plan is for a licensed clinician (MD, PharmD or NP) to check each health page for pharmacological accuracy, safety warnings and contraindications. Once a page is signed off, the reviewer's name, credentials and review date are shown on it.
 
-We have not appointed a medical reviewer yet, so no page has this sign-off. Until that changes, health pages show a Medical review pending note and nothing on the site claims clinical review. We will not invent reviewer names, photos or credentials. The [reviewers page](/reviewers) shows the current position.
+We have not appointed a medical reviewer yet, so no page has this sign-off. Until that changes, nothing on the site claims clinical review. We will not invent reviewer names, photos or credentials. The [reviewers page](/reviewers) shows the current position.
 
 ## Dosing and claims
 

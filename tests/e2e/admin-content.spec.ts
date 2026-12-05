@@ -164,7 +164,7 @@ test("admin creates a draft glossary term, checks pre-publish guardrails, publis
   await expect(page.locator("h1")).toHaveCount(1);
   await expect(page.locator("h1")).toHaveText(termTitle);
   await expect(page.locator('[data-md-block="takeaways"]')).toBeVisible();
-  await expect(page.getByText("Medical review pending")).toBeVisible();
+  await expect(page.getByText("Medical review pending")).toHaveCount(0);
 
   // 4. Edit the slug and verify an automatic 301 redirect is created and works
   await page.goto(editUrl);

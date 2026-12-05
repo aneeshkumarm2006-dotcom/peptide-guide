@@ -46,7 +46,7 @@ test("dev data-test page renders seeded MongoDB docs, Markdown custom blocks, au
   ).toBeVisible();
 
   // D2: medical review pending notice (no invented reviewer)
-  await expect(page.getByText("Medical review pending")).toBeVisible();
+  await expect(page.getByText("Medical review pending")).toHaveCount(0);
 
   // Markdown custom blocks rendered into V3 components (including live Stage 5 mini calculator)
   await expect(

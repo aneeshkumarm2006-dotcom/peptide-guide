@@ -32,7 +32,7 @@ Editorial decisions here are not tied to sales, because there are no sales. We a
 
 ## Clinical review
 
-Health pages are drafted from primary sources by the [editorial team](/authors/editorial-team) and checked as set out in the [editorial policy](/editorial-policy) and the [methodology](/methodology). We have not appointed a medical reviewer yet, so no page has clinical sign-off. Until one does, health pages carry a Medical review pending note and make no claim of review. The [reviewers page](/reviewers) shows where this stands.
+Health pages are drafted from primary sources by the [editorial team](/authors/editorial-team) and checked as set out in the [editorial policy](/editorial-policy) and the [methodology](/methodology). We have not appointed a medical reviewer yet, so no page has clinical sign-off. The [reviewers page](/reviewers) shows where this stands.
 
 ## Corrections and feedback
 

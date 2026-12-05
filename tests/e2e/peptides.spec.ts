@@ -192,8 +192,8 @@ test.describe("Peptide profile (/peptides/{slug})", () => {
       page.getByRole("navigation", { name: "Breadcrumb" }),
     ).toBeVisible();
 
-    // D2: Medical review pending shown (no fake reviewer)
-    await expect(page.getByText("Medical review pending")).toBeVisible();
+    // D2: no review notice and no fake reviewer
+    await expect(page.getByText("Medical review pending")).toHaveCount(0);
 
     // PRD §9: Both label doses (approved drug) and reported study doses rendered separately
     await expect(page.getByTestId("label-doses-section")).toBeVisible();

@@ -153,12 +153,6 @@ export default async function ReviewersPage() {
                   &ldquo;clinician-reviewed&rdquo; without a real named
                   practitioner on record.
                 </p>
-                <p className="text-[15px] leading-[1.62] text-body">
-                  Until a contracted reviewer signs off a page, every health
-                  page displays a neutral &ldquo;Medical review pending&rdquo;
-                  notice alongside its primary-source citations and last updated
-                  date.
-                </p>
               </div>
             </div>
 

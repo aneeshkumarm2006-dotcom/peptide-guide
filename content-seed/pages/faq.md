@@ -62,7 +62,7 @@ faqs:
       No. Davnoot runs the site as an information-only reference. We sell nothing, list no sellers, clinics or pharmacies, carry no product ads and take no commissions. Outbound links go to primary sources such as journals, prescribing labels and regulator pages.
   - question: Are the pages medically reviewed?
     answer: >-
-      Not yet. Pages are written from primary trials, prescribing labels and regulator notices, but we have not appointed a medical reviewer, so no page has clinical sign-off. Each health page says Medical review pending and makes no claim of review. When a licensed clinician signs a page, their name, credentials and review date will appear on it.
+      Not yet. Pages are written from primary trials, prescribing labels and regulator notices, but we have not appointed a medical reviewer, so no page has clinical sign-off. When a licensed clinician signs a page, their name, credentials and review date will appear on it.
   - question: Why do most profiles show no price?
     answer: >-
       A range appears only for approved medicines that have a public price, taken from manufacturer list prices, price-transparency filings and government acquisition-cost data. Compounded, research-only and restricted compounds have no approved product and no public benchmark. The only prices published for them are advertised by the businesses that supply them, and we do not use advertising. A missing range means no usable source, not a low price.

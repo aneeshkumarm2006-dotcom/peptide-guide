@@ -4,7 +4,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   Calculator,
-  Clock,
   Scale,
   ShieldCheck,
   Syringe,
@@ -478,19 +477,7 @@ export default async function HomePage() {
                 </Link>
               ))}
             </div>
-          ) : (
-            <div className="mt-4 flex items-start gap-3 rounded-2xl border border-border bg-paper-2 px-5 py-4">
-              <Clock
-                className="mt-0.5 h-4.5 w-4.5 shrink-0 text-primary"
-                aria-hidden="true"
-              />
-              <p className="text-[14px] leading-[1.55] text-body">
-                <span className="font-semibold text-ink">Medical review pending.</span>{" "}
-                No licensed clinician has signed off our health pages yet, so
-                we don&apos;t claim one has.
-              </p>
-            </div>
-          )}
+          ) : null}
         </div>
       </section>
 

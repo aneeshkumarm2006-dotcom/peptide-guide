@@ -147,9 +147,8 @@ export function MedicalReviewPending({
           aria-hidden="true"
         />
         <div className="space-y-0.5">
-          <p className="font-medium text-ink">Medical review pending</p>
           <p className="text-[13px] text-eyebrow">
-            Drafted from primary sources and queued for clinical sign-off.{" "}
+            Written from primary sources.{" "}
             {author ? (
               <>
                 Written by{" "}

@@ -71,6 +71,6 @@ Totals shown on the site, such as the number of compounds in each legal-status g
 
 Each page shows when it was last updated, and each legal record shows when it was last checked. We re-check health pages at least every six months from those dates, and sooner when a regulator notice, a label change or a major trial changes what a page says. For those events our aim is seven days.
 
-No medical reviewer has signed off any page yet. When one does, their name and the review date will appear on the page. Until then, health pages carry a Medical review pending note and make no claim of clinical review.
+No medical reviewer has signed off any page yet. When one does, their name and the review date will appear on the page. Until then, no page claims clinical review.
 
 If you spot a mistake, use the Report an error link on any page. Fixes are logged on the [corrections page](/corrections), and the full sourcing rules are in the [editorial policy](/editorial-policy).
