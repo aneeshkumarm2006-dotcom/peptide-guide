@@ -24,6 +24,9 @@ function invalidateTags(
       revalidateTag(tag, "max");
     }
   }
+  // Every content save can add, remove or re-date a URL.
+  revalidatePath("/sitemap.xml");
+  revalidatePath("/llms.txt");
 }
 
 export function revalidatePeptide(
